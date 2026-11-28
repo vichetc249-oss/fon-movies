@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795908346,
+ "updated": 1795908575,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -14,7 +14,7 @@
    "intro": "",
    "tab": "ancient",
    "poster": "posters/S19.jpg?v=1795907358",
-   "eps": 77,
+   "eps": 96,
    "free_eps": null,
    "price": null,
    "free_on": null,
@@ -48,6 +48,12 @@
      "n": 4,
      "eps": "59-77",
      "min": 22,
+     "locked": false
+    },
+    {
+     "n": 5,
+     "eps": "78-96",
+     "min": 21,
      "locked": false
     }
    ]
@@ -219,7 +225,7 @@
    "added": 1795871820,
    "show": "S17",
    "season": 1,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "post": 24,
