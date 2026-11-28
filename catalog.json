@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795886064,
+ "updated": 1795886185,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S35",
+   "title": "ទាហ៊ានពិសេស ចូលនិវត្តន៍",
+   "title_en": "",
+   "intro": "张雨涵终于看清发小肖凯的真面目，在失落之际，陈云东帮助她走出低落。随后，陈云东决定开一家属于自己的早餐店，在柳若云的帮助下筹备店铺。之后“包子铺”开张，生意逐渐步入正轨，柳若云、张雨涵接连到访，几人之间也产生了微妙的互动。与此同时，陈云东与李欣保持联系，协助她调查案件。事业起步、旧事渐了，陈云东的生活也迎来了新的变化。",
+   "tab": "modern",
+   "poster": "posters/S35.jpg?v=1795886064",
+   "eps": 100,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795886063,
+   "show": "S18",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S27",
    "title": "ទាហ៊ានពិសេស ចូលនិវត្តន៍",
@@ -3453,7 +3480,7 @@
    "added": 1795588729,
    "show": "S32",
    "season": 6,
-   "views": 243,
+   "views": 244,
    "likes": 6,
    "comments": 0,
    "post": 5,
