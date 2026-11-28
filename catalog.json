@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795907358,
+ "updated": 1795907555,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S19",
+   "title": "អាល្ងង់មហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "poster": "posters/S19.jpg?v=1795907358",
+   "eps": 20,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795907358,
+   "show": "S19",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 31,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S35",
    "title": "ទាហ៊ានពិសេស ចូលនិវត្តន៍",
