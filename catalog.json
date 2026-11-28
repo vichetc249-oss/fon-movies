@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795872095,
+ "updated": 1795872378,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S17",
+   "title": "សម្លាប់ទេវតា",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "poster": "posters/S17.jpg?v=1795871820",
+   "eps": 20,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795871820,
+   "show": "S17",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 35,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S16",
    "title": "អធិរាជ|ពិតប្រាកដ",
