@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="4de6c6bd02">
+<meta name="pv" content="fcb57275d9">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -106,6 +106,7 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .part small{color:var(--mut);font-size:11px}
   .nums{margin-top:6px;font-size:13px;color:#f3d38a}
   .e.st{color:#e9c46a}
+  .cmt{display:inline-block;padding:1px 7px;margin-left:2px;border-radius:999px;background:#2a1d10;border:1px solid #6b4f1d;cursor:pointer}
   #members{color:#e9c46a;margin-top:2px}
   .talk{margin-top:10px;width:100%;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:12px;font:inherit;font-size:15px;cursor:pointer}
   .shr.top{position:absolute;right:14px;top:calc(14px + var(--top,0px));border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:10px;padding:6px 10px;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:inherit}
@@ -189,7 +190,7 @@ function grid(){
     return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h ? `<div class="hot">🔥 រដូវកាលទី ${khnum(h.season || seasonsOf(s).length)} ទើបចេញ!</div>` : '')(hotOf(s))}</div>
       ${s.tab==='new' ? `<span class="badge">ថ្មី</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
-        s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => t ? `<div class="e st">${t}</div>` : '')(stats(total(s)))}</div></div>`; }).join('');
+        s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => (t[0] || t[1]) ? `<div class="e st">${t[0]}${t[0] && t[1] ? ' · ' : ''}${t[1]}</div>` : '')([stats(total(s)), cmt(s, total(s).comments)])}</div></div>`; }).join('');
   document.querySelectorAll('.card').forEach(c => c.onclick = () => sheet(c.dataset.c));
 }
 const ssn = s => {                      // the seasons of the whole show on its poster: រដូវកាល ១-៣
@@ -201,8 +202,11 @@ const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date
 const hotOf = s => seasonsOf(s).find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
-const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '', s.comments ? '💬 '+fmt(s.comments) : '']
+const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '']
                     .filter(Boolean).join(' · ');
+const postOf = s => { const x = seasonsOf(s).slice().reverse().find(y => y.post); return x ? x.post : 0; };   // newest season's channel post
+const cmt = (s, n) => postOf(s) && DATA.channel
+  ? `<span class="cmt" onclick="event.stopPropagation();comments(${postOf(s)})">💬 ${fmt(n || 0)}</span>` : '';
 const total = s => seasonsOf(s).reduce((t, x) => ({views: t.views + (x.views||0), likes: t.likes + (x.likes||0),
                                                    comments: t.comments + (x.comments||0)}), {views: 0, likes: 0, comments: 0});   // the whole show on its card
 // ---------- sharing: a link that shows the poster + title on Facebook / Messenger / Telegram, then opens this app
@@ -258,7 +262,7 @@ function sheet(code){
     ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
     ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
-    ${s.post && DATA.channel ? `<button class="talk" onclick="comments(${s.post})">💬 មតិយោបល់${s.comments ? ' ('+fmt(s.comments)+')' : ''} — សរសេរមតិ</button>` : ''}`;
+    `;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
     const p = s.parts.find(x => x.n == b.dataset.n);
     openBot(p.locked ? `buy_${s.code}` : `w_${s.code}_${p.n}`);
