@@ -146,12 +146,17 @@ function grid(){
   const list = Object.values(best).sort((a,b) => (total(b).views - total(a).views) || (b.added - a.added));   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
-    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${(n > 1 || s.season > 1) ? `<div class="ssn">រដូវកាលទី ${khnum(s.season || n)}</div>` : ''}</div>
+    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}</div>
       ${s.tab==='new' ? `<span class="badge">ថ្មី</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
         s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => t ? `<div class="e st">${t}</div>` : '')(stats(total(s)))}</div></div>`; }).join('');
   document.querySelectorAll('.card').forEach(c => c.onclick = () => sheet(c.dataset.c));
 }
+const ssn = s => {                      // the seasons of the whole show on its poster: រដូវកាល ១-៣
+  const ns = seasonsOf(s).map((x, i) => x.season || i + 1), lo = Math.min(...ns), hi = Math.max(...ns);
+  if (ns.length < 2 && hi < 2) return '';
+  return `<div class="ssn">${lo === hi ? 'រដូវកាលទី ' + khnum(hi) : 'រដូវកាល ' + khnum(lo) + '-' + khnum(hi)}</div>`;
+};
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '', s.comments ? '💬 '+fmt(s.comments) : '']
