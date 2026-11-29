@@ -2,19 +2,27 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="4973a1e798">
+<meta name="pv" content="8655122940">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
-(function(){ try {
+/* also while the app stays OPEN for days: checked again when the user comes back to it and every 10 minutes */
+function pvCheck(){ try {
   var me = document.querySelector('meta[name=pv]').content;
+  if (me === 'dev') return;
+  var box = document.getElementById('chatin');
+  if (box && box.value && document.activeElement === box) return;      // not while someone is typing a chat message
   fetch('index.html?_=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(t){
     var m = t.match(/<meta name="pv" content="([^"]+)">/);
     if (!m || m[1] === me || m[1] === 'dev') return;
     try { if (sessionStorage.getItem('pv' + m[1])) return; sessionStorage.setItem('pv' + m[1], '1'); } catch (e) {}
     location.replace(location.pathname + '?v=' + m[1] + location.hash);
   }).catch(function(){});
-} catch (e) {} })();
+} catch (e) {} }
+pvCheck();
+document.addEventListener('visibilitychange', function(){ if (!document.hidden) pvCheck(); });
+try { window.Telegram && Telegram.WebApp && Telegram.WebApp.onEvent && Telegram.WebApp.onEvent('activated', pvCheck); } catch (e) {}
+setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>FON Movies App</title>
