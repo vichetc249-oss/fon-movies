@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795916150,
+ "updated": 1795916363,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S44",
+   "title": "អាល្ងង់មហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "poster": "posters/S44.jpg?v=1795916111",
+   "eps": 19,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795916111,
+   "show": "S19",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 29,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S36",
    "title": "អាល្ងង់មហាកម្លាំង",
@@ -1929,7 +1956,7 @@
    "added": 1795716859,
    "show": "S56",
    "season": 2,
-   "views": 57,
+   "views": 58,
    "likes": 1,
    "comments": 0,
    "post": 6,
@@ -3357,7 +3384,7 @@
    "added": 1795597690,
    "show": "S7",
    "season": 1,
-   "views": 87,
+   "views": 88,
    "likes": 3,
    "comments": 0,
    "post": 6,
