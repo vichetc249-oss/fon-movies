@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="8655122940">
+<meta name="pv" content="4de6c6bd02">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -144,8 +144,9 @@ if (tg && tg.isVersionAtLeast && tg.isVersionAtLeast('8.0') && tg.requestFullscr
   try { tg.requestFullscreen(); } catch(e) {}
   topRoom();
 }
-let DATA = {series:[], tabs:{}}, TAB = 'new';
-const ORDER = ['new','ancient','modern'];
+let DATA = {series:[], tabs:{}}, TAB = 'all';
+const ORDER = ['all','ancient','modern'];
+const inTab = (s, t) => t === 'all' || (s.cat || s.tab) === t;   // 'all' = every movie (new seasons go on top by themselves)
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -167,10 +168,10 @@ function poster(s, cls){
                   : `<div class="ph">${esc(s.title)}</div>`;
 }
 function tabs(){
-  const n = t => new Set(DATA.series.filter(s => s.tab === t).map(s => s.show || s.code)).size;   // shows, not seasons
-  if (!n(TAB)) TAB = ORDER.find(t => n(t)) || 'new';
+  const n = t => new Set(DATA.series.filter(s => inTab(s, t)).map(s => s.show || s.code)).size;   // shows, not seasons
+  if (!n(TAB)) TAB = 'all';
   $('#tabs').innerHTML = ORDER.map(t => `<button class="${t===TAB?'on':''}" data-t="${t}">${
-    t==='new'?'🔥 ':t==='ancient'?'🏯 ':'🏙 '}${esc(DATA.tabs[t]||t)}<span class="n">${n(t)}</span></button>`).join('');
+    t==='all'?'🎬 ':t==='ancient'?'🏯 ':'🏙 '}${esc(t==='all' ? 'ទាំងអស់' : (DATA.tabs[t]||t))}<span class="n">${n(t)}</span></button>`).join('');
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => { TAB = b.dataset.t; tabs(); grid(); scrollTo(0,0); });
 }
 const showOf = s => s.show || s.code;
@@ -178,7 +179,7 @@ const seasonsOf = s => DATA.series.filter(x => showOf(x) === showOf(s)).sort((a,
 const sname = (s, i) => `រដូវកាលទី ${s.season || i + 1}`;
 function grid(){
   const q = $('#q').value.trim().toLowerCase();
-  const hits = DATA.series.filter(s => q ? (s.title+' '+s.title_en).toLowerCase().includes(q) : s.tab === TAB);
+  const hits = DATA.series.filter(s => q ? (s.title+' '+s.title_en).toLowerCase().includes(q) : inTab(s, TAB));
   const best = {};                       // one card per show: its newest season here
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
   const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
@@ -284,7 +285,7 @@ function load(first){
     DATA = d;
     if (first) {
       const s0 = DATA.series.find(x => x.code === START);
-      if (s0) TAB = s0.tab;
+      TAB = 'all';                                  // the app always opens on ទាំងអស់
       tabs(); grid();
       if (s0) sheet(s0.code);
     } else {
