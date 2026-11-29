@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="38c94a6abb">
+<meta name="pv" content="5f44109651">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -84,6 +84,13 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     2px 0 0 #000,0 0 10px #ff7a00,0 0 18px #ff7a00,0 0 26px rgba(255,122,0,.7);pointer-events:none}
   .badge{position:absolute;top:6px;left:6px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--red);color:#fff}
   .badge.free{background:#1f7a3a}
+  /* a new release: a bigger, pulsing "ថ្មី!" + the released season just above the season line (small, red, still) */
+  .badge.newb{font-size:14px;font-weight:900;padding:3px 11px;border-radius:8px;background:linear-gradient(90deg,#b0001a,#ff2d3f,#b0001a);
+    background-size:200% 100%;box-shadow:0 0 10px rgba(255,45,63,.8);animation:hotpulse 1.4s ease-in-out infinite,hotslide 3s linear infinite;
+    transform-origin:left top;z-index:2}
+  .rel{position:absolute;left:50%;transform:translateX(-50%);bottom:36px;font-size:11px;font-weight:800;color:#fff;background:#d0021b;
+    padding:1px 8px;border-radius:6px;white-space:nowrap;pointer-events:none}
+  .rel.low{bottom:8px}
   .empty{color:var(--mut);text-align:center;padding:60px 20px;font-size:14px}
   /* series sheet */
   .sheet{position:fixed;inset:0;z-index:20;background:#000c;display:none;align-items:flex-end;padding-top:var(--top,0px)}
@@ -187,8 +194,8 @@ function grid(){
   const list = Object.values(best).sort((a,b) => (hot(b) - hot(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
-    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h ? `<div class="hot">🔥 រដូវកាលទី ${khnum(h.season || seasonsOf(s).length)} ទើបចេញ!</div>` : '')(hotOf(s))}</div>
-      ${s.tab==='new' ? `<span class="badge">ថ្មី</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
+    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h ? `<div class="rel${ssn(s) ? '' : ' low'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s))}</div>
+      ${(s.tab==='new' || hotOf(s)) ? `<span class="badge newb">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
         s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => (t[0] || t[1]) ? `<div class="e st">${t[0]}${t[0] && t[1] ? ' · ' : ''}${t[1]}</div>` : '')([stats(total(s)), cmt(s, total(s).comments)])}</div></div>`; }).join('');
   document.querySelectorAll('.card').forEach(c => c.onclick = () => sheet(c.dataset.c));
