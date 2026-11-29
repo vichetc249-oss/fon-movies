@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795933971,
+ "updated": 1795934057,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -14,7 +14,7 @@
    "intro": "",
    "tab": "modern",
    "poster": "posters/S110.jpg?v=1795933500",
-   "eps": 72,
+   "eps": 90,
    "free_eps": null,
    "price": null,
    "free_on": null,
@@ -48,6 +48,12 @@
      "n": 4,
      "eps": "55-72",
      "min": 20,
+     "locked": false
+    },
+    {
+     "n": 5,
+     "eps": "73-90",
+     "min": 18,
      "locked": false
     }
    ]
@@ -4257,7 +4263,7 @@
    "added": 1795582426,
    "show": "S32",
    "season": 3,
-   "views": 42,
+   "views": 43,
    "likes": 1,
    "comments": 0,
    "post": 5,
