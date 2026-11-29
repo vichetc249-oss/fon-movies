@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="cacd53ca63">
+<meta name="pv" content="93b2106189">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -60,6 +60,14 @@
   .meta .t{font-size:12.5px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .meta .e{font-size:11px;color:var(--mut);margin-top:2px}
   .pw{position:relative}
+  /* a new season still locked: red, pulsing ribbon */
+  .hot{position:absolute;left:6px;right:6px;top:30px;text-align:center;font-size:11.5px;font-weight:800;color:#fff;padding:3px 4px;
+    border-radius:7px;background:linear-gradient(90deg,#b0001a,#ff2d3f,#b0001a);background-size:200% 100%;
+    box-shadow:0 0 10px rgba(255,45,63,.75);animation:hotpulse 1.6s ease-in-out infinite,hotslide 3s linear infinite;pointer-events:none}
+  @keyframes hotpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  @keyframes hotslide{to{background-position:200% 0}}
+  .buy{display:flex!important;flex-direction:column;align-items:center;gap:1px}
+  .buy .b1{font-size:16px;font-weight:800}.buy .b2{font-size:12px;opacity:.85;font-weight:600}
   /* season on the poster: white, black outline, orange glow ("My style") */
   .ssn{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-weight:900;font-size:19px;line-height:1.25;color:#fff;
     padding:0 4px;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px 0 0 #000,
@@ -163,10 +171,11 @@ function grid(){
   const hits = DATA.series.filter(s => q ? (s.title+' '+s.title_en).toLowerCase().includes(q) : s.tab === TAB);
   const best = {};                       // one card per show: its newest season here
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
-  const list = Object.values(best).sort((a,b) => (total(b).views - total(a).views) || (b.added - a.added));   // most viewed first (the whole show), then newest
+  const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
+  const list = Object.values(best).sort((a,b) => (hot(b) - hot(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
-    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}</div>
+    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h ? `<div class="hot">🔥 រដូវកាលទី ${khnum(h.season || seasonsOf(s).length)} ទើបចេញ!</div>` : '')(hotOf(s))}</div>
       ${s.tab==='new' ? `<span class="badge">ថ្មី</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
         s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => t ? `<div class="e st">${t}</div>` : '')(stats(total(s)))}</div></div>`; }).join('');
@@ -177,6 +186,8 @@ const ssn = s => {                      // the seasons of the whole show on its 
   if (ns.length < 2 && hi < 2) return '';
   return `<div class="ssn">${lo === hi ? 'រដូវកាលទី ' + khnum(hi) : 'រដូវកាល ' + khnum(lo) + '-' + khnum(hi)}</div>`;
 };
+const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
+const hotOf = s => seasonsOf(s).find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '', s.comments ? '💬 '+fmt(s.comments) : '']
@@ -228,12 +239,12 @@ function sheet(code){
     <div class="top">${poster(s)}<div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
       <div class="nums">${stats(s)}</div>
       <div class="info">${s.eps ? '🎞 '+s.eps+' ភាគ · ' : ''}${s.parts.length} វីដេអូ<br>${
-        s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>⏳ មើលទាំងអស់ឥតគិតថ្លៃពីថ្ងៃ ${esc(s.free_on)}` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
+        s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
     ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons">${ss.map((x, i) =>
         `<button class="${x.code===s.code?'on':''}" onclick="sheet('${esc(x.code)}')">${sname(x, i)}</button>`).join('')}</div>` : ''; })()}
     <div class="parts">${s.parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
-    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')">🔓 មើលទាំងអស់ឥឡូវនេះ — ${esc(s.price)} (KHQR)</button>` : ''}
+    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 មើលឥឡូវ · ${esc(s.price)}</span><span class="b2">${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
     ${s.post && DATA.channel ? `<button class="talk" onclick="comments(${s.post})">💬 មតិយោបល់${s.comments ? ' ('+fmt(s.comments)+')' : ''} — សរសេរមតិ</button>` : ''}`;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
