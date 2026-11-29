@@ -2,6 +2,20 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
+<meta name="pv" content="524aecbd33">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+/* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
+(function(){ try {
+  var me = document.querySelector('meta[name=pv]').content;
+  fetch('index.html?_=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(t){
+    var m = t.match(/<meta name="pv" content="([^"]+)">/);
+    if (!m || m[1] === me || m[1] === 'dev') return;
+    try { if (sessionStorage.getItem('pv' + m[1])) return; sessionStorage.setItem('pv' + m[1], '1'); } catch (e) {}
+    location.replace(location.pathname + '?v=' + m[1] + location.hash);
+  }).catch(function(){});
+} catch (e) {} })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>FON Movies App</title>
 <meta name="description" content="រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃលើ Telegram — Chinese dramas dubbed in Khmer">
