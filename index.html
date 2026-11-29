@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="2049071021">
+<meta name="pv" content="4973a1e798">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -43,7 +43,6 @@
   #chatform{margin:6px 0 8px}
   .cm .adm{color:#ff6b6b}.cm .del{color:var(--mut);margin-left:6px;cursor:pointer;font-size:11px}.cm .tm{color:var(--mut);font-size:10.5px;margin-left:4px}
   .send{background:var(--gold2);color:#1a0f10;border:0;border-radius:8px;padding:0 12px;font-size:15px;cursor:pointer}
-  .vipbtn{margin-left:10px;background:linear-gradient(180deg,#f3cf6b,#c8952e);color:#1b0f05;border:0;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 0 10px #e9c46a66}
   .shr.fb{background:#1877f2;border-color:#1877f2;color:#fff;font-size:13px;font-weight:700}
   nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
   nav button{flex:1;min-width:max-content;border:1px solid var(--line);background:#160f11;color:var(--mut);padding:9px 12px;
@@ -115,7 +114,7 @@
 <body>
 <header>
   <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>ចែករំលែក/Share</span></button>
-  <div class="brand"><div><b>FON App</b></div><button id="vipbtn" class="vipbtn" onclick="openBot('buy_VIP')" hidden>⭐ VIP</button></div>
+  <div class="brand"><div><b>FON App</b></div></div>
   <div id="chat"><div id="chatlist"><div class="cm sys">💬 ឆាត — Admin និង VIP</div></div>
     <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form></div>
   <input id="q" type="hidden" value="">
@@ -247,8 +246,8 @@ function sheet(code){
         `<button class="${x.code===s.code?'on':''}" onclick="sheet('${esc(x.code)}')">${sname(x, i)}</button>`).join('')}</div>` : ''; })()}
     <div class="parts">${s.parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
-    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 មើលឥឡូវ · ${esc(s.price)}</span><span class="b2">${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
-    ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿង + ជជែក</span></button>` : ''}
+    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
+    ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
     ${s.post && DATA.channel ? `<button class="talk" onclick="comments(${s.post})">💬 មតិយោបល់${s.comments ? ' ('+fmt(s.comments)+')' : ''} — សរសេរមតិ</button>` : ''}`;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
@@ -275,7 +274,6 @@ function load(first){
   return fetch('catalog.json?v=' + Date.now()).then(r => r.json()).then(d => {
     if (!first && d.updated === DATA.updated) return;
     DATA = d;
-    if (DATA.vip) { const vb = $('#vipbtn'); vb.hidden = false; vb.textContent = '⭐ VIP ' + DATA.vip; }
     if (first) {
       const s0 = DATA.series.find(x => x.code === START);
       if (s0) TAB = s0.tab;
