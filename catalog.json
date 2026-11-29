@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795957370,
+ "updated": 1795957743,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -2496,7 +2496,7 @@
    "added": 1795712294,
    "show": "S58",
    "season": 0,
-   "views": 111,
+   "views": 112,
    "likes": 8,
    "comments": 0,
    "post": 10,
@@ -2560,8 +2560,8 @@
    "added": 1795710277,
    "show": "S57",
    "season": 1,
-   "views": 91,
-   "likes": 2,
+   "views": 92,
+   "likes": 3,
    "comments": 0,
    "post": 9,
    "parts": [
@@ -4687,5 +4687,6 @@
   }
  ],
  "members": 3,
- "channel": "fonmovieskh"
+ "channel": "fonmovieskh",
+ "vip": "$5.00/ខែ"
 }
