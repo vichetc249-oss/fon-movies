@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795933500,
+ "updated": 1795933645,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S110",
+   "title": "ខ្ញុំប្រើផ្សារទំនិញចិញ្ចឹមពិភពលោកទាំងមូល",
+   "title_en": "",
+   "intro": "",
+   "tab": "modern",
+   "poster": "posters/S110.jpg?v=1795933500",
+   "eps": 18,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795933500,
+   "show": "S110",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 31,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S519",
    "title": "អាល្ងង់មហាកម្លាំង",
