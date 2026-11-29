@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="93b2106189">
+<meta name="pv" content="90a6e0a5f7">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -41,6 +41,7 @@
   #chatlist{height:88px;overflow-y:auto;background:#160f11;border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:12.5px;line-height:1.55}
   .cm b{color:var(--gold2);font-weight:700;margin-right:4px}.cm.sys{color:var(--mut)}.cm .vip{color:#e9c46a}
   #chatform{margin:6px 0 8px}
+  .cm .adm{color:#ff6b6b}.cm .del{color:var(--mut);margin-left:6px;cursor:pointer;font-size:11px}.cm .tm{color:var(--mut);font-size:10.5px;margin-left:4px}
   .send{background:var(--gold2);color:#1a0f10;border:0;border-radius:8px;padding:0 12px;font-size:15px;cursor:pointer}
   .shr.fb{background:#1877f2;border-color:#1877f2;color:#fff;font-size:13px;font-weight:700}
   nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
@@ -258,13 +259,11 @@ function hide(){ SHEET = ''; $('#sheet').classList.remove('on'); if (tg && tg.Ba
 $('#sheet').onclick = e => { if (e.target.id === 'sheet') hide(); };
 $('#share').onclick = e => { if (e.target.id === 'share') $('#share').classList.remove('on'); };
 // a link straight to one series: t.me/<bot>?startapp=S1 (inside Telegram) or ...github.io/fon-movies/?s=S1 (any browser)
-// chat: the list shows messages; sending needs the chat server (not connected yet -- admin and VIP only, rules later)
-const CHAT_URL = '';
+// chat: Firebase (the module script below) -- everyone reads; admin and VIP write; others can ask the admin to chat
 function chatSend(e){
   e.preventDefault();
-  const t = $('#chatin').value.trim();
-  if (!t) return false;
-  if (!CHAT_URL) { (tg && tg.showAlert) ? tg.showAlert('ឆាតនឹងបើកឆាប់ៗនេះ') : alert('ឆាតនឹងបើកឆាប់ៗនេះ'); return false; }
+  if (window.FC_send) window.FC_send();
+  else (tg && tg.showAlert) ? tg.showAlert('ឆាតកំពុងភ្ជាប់... សូមរង់ចាំបន្តិច') : alert('ឆាតកំពុងភ្ជាប់...');
   return false;
 }
 const START = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || new URLSearchParams(location.search).get('s') || '').toUpperCase();
@@ -290,6 +289,78 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) load
 window.addEventListener('focus', () => load(false));
 try { if (tg && tg.onEvent) tg.onEvent('activated', () => load(false)); } catch (e) {}
 setInterval(() => { if (!document.hidden) load(false); }, 60000);
+</script>
+<script type="module">
+// v1 chat: Firebase project fon-app (this config is public by design; the Firestore rules + the bot on the PC keep it safe)
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, collection, query, orderBy, limit, onSnapshot, doc, setDoc, addDoc, deleteDoc, serverTimestamp }
+  from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+const app = initializeApp({
+  apiKey: "AIzaSyCCSGTjc304W6Sdxvbr0QarQreWgNYDdCY",
+  authDomain: "fon-app-d8278.firebaseapp.com",
+  projectId: "fon-app-d8278",
+  storageBucket: "fon-app-d8278.firebasestorage.app",
+  messagingSenderId: "211651495328",
+  appId: "1:211651495328:web:bc43f0bddc0debe46fd0c5"
+});
+const auth = getAuth(app), fdb = getFirestore(app);
+const TG = window.Telegram && Telegram.WebApp;
+const say = t => (TG && TG.showAlert) ? TG.showAlert(t) : alert(t);
+const list = document.getElementById('chatlist'), box = document.getElementById('chatin');
+let ME = null, UID = '', LINKED = false;
+const esc = t => String(t || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function hhmm(ts){ try { const d = ts.toDate(); return d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); } catch(e) { return ''; } }
+function draw(docs){
+  const atEnd = list.scrollTop + list.clientHeight >= list.scrollHeight - 20;
+  list.innerHTML = '<div class="cm sys">💬 ឆាត — Admin និង VIP</div>' + docs.map(d => {
+    const m = d.data(), badge = m.role === 'admin' ? '<span class="adm">👑</span>' : (m.role === 'vip' ? '<span class="vip">⭐</span>' : '');
+    const del = ME && ME.role === 'admin' ? `<span class="del" data-id="${d.id}">✕</span>` : '';
+    return `<div class="cm">${badge}<b>${esc(m.name)}</b>${esc(m.text)}<span class="tm">${hhmm(m.t)}</span>${del}</div>`;
+  }).join('');
+  if (atEnd || docs.length < 3) list.scrollTop = list.scrollHeight;
+}
+list.addEventListener('click', e => {
+  const id = e.target && e.target.dataset && e.target.dataset.id;
+  if (id && ME && ME.role === 'admin') deleteDoc(doc(fdb, 'msgs', id)).catch(err => say('✕ ' + err.code));
+});
+onSnapshot(query(collection(fdb, 'msgs'), orderBy('t', 'desc'), limit(30)),
+           snap => draw(snap.docs.slice().reverse()), err => console.log('chat read', err.code));
+function hint(){
+  box.placeholder = ME && (ME.role === 'admin' || ME.role === 'vip') ? 'សរសេរសារ...'
+    : (ME ? 'ចុច ➤ ដើម្បីសុំសិទ្ធិជជែក (VIP)' : 'ឆាតសម្រាប់ Admin និង VIP');
+}
+onAuthStateChanged(auth, user => {
+  if (!user) return;
+  UID = user.uid;
+  onSnapshot(doc(fdb, 'members', UID), s => {
+    ME = s.exists() ? s.data() : null; hint();
+    const fresh = ME && ME.t && (Date.now() / 1000 - ME.t < 7 * 86400);
+    if (!fresh && !LINKED && TG && TG.initData) {          // the bot on the PC checks this proof and makes us a member
+      LINKED = true;
+      setDoc(doc(fdb, 'inbox', UID), { k: 'link', d: TG.initData, t: serverTimestamp() }).catch(err => console.log('link', err.code));
+    }
+  }, err => console.log('me', err.code));
+});
+signInAnonymously(auth).catch(err => console.log('auth', err.code));
+window.FC_send = async function(){
+  const text = box.value.trim();
+  if (!UID) return say('ឆាតកំពុងភ្ជាប់... សូមរង់ចាំបន្តិច');
+  if (ME && (ME.role === 'admin' || ME.role === 'vip')) {
+    if (!text) return;
+    try { await addDoc(collection(fdb, 'msgs'), { uid: UID, name: ME.name, role: ME.role, text: text.slice(0, 300), t: serverTimestamp() });
+          box.value = ''; }
+    catch (err) { say('មិនអាចផ្ញើបាន (' + err.code + ')'); }
+    return;
+  }
+  if (!ME) return say(TG && TG.initData ? 'កំពុងផ្ទៀងផ្ទាត់គណនី Telegram របស់អ្នក... សូមព្យាយាមម្តងទៀតក្នុង ១៥ វិនាទី'
+                                         : 'សូមបើក FON App ក្នុង Telegram ដើម្បីជជែក');
+  const ask = () => setDoc(doc(fdb, 'inbox', UID), { k: 'ask', d: '', t: serverTimestamp() })
+    .then(() => say('✅ បានផ្ញើសំណើទៅ Admin ហើយ។ អ្នកនឹងទទួលសារពី bot ពេល Admin អនុញ្ញាត។'))
+    .catch(err => say('មិនអាចផ្ញើសំណើបាន (' + err.code + ')'));
+  if (TG && TG.showConfirm) TG.showConfirm('ឆាតនេះសម្រាប់ Admin និង VIP។ សុំសិទ្ធិជជែកពី Admin?', ok => ok && ask());
+  else if (confirm('ឆាតនេះសម្រាប់ Admin និង VIP។ សុំសិទ្ធិជជែកពី Admin?')) ask();
+};
 </script>
 </body>
 </html>
