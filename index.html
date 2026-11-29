@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="fcb57275d9">
+<meta name="pv" content="38c94a6abb">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -243,7 +243,11 @@ function share(code){
 }
 function comments(post){                     // the channel post's comment thread (Telegram's own comments)
   const url = `https://t.me/${DATA.channel}/${post}?comment=1`;
-  if (tg && tg.openTelegramLink) tg.openTelegramLink(url); else location.href = url;
+  if (tg && tg.openTelegramLink) {
+    tg.openTelegramLink(url);
+    // the comments open BEHIND the app: step aside so they are on screen (minimize where Telegram has it, else close)
+    setTimeout(() => { try { if (typeof tg.minimize === 'function') tg.minimize(); else tg.close(); } catch (e) { try { tg.close(); } catch (e2) {} } }, 300);
+  } else location.href = url;
 }
 let SHEET = '';                          // the series open now (kept open when the list refreshes)
 function sheet(code){
