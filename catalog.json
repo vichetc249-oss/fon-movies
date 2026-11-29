@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795956470,
+ "updated": 1795956536,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -4687,5 +4687,6 @@
   }
  ],
  "members": 3,
- "channel": "fonmovieskh"
+ "channel": "fonmovieskh",
+ "vip": "$5.00/ខែ"
 }
