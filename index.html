@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="90a6e0a5f7">
+<meta name="pv" content="989d04b6a0">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -69,6 +69,7 @@
   @keyframes hotslide{to{background-position:200% 0}}
   .buy{display:flex!important;flex-direction:column;align-items:center;gap:1px}
   .buy .b1{font-size:16px;font-weight:800}.buy .b2{font-size:12px;opacity:.85;font-weight:600}
+  .buy.vipb{margin-top:8px;background:linear-gradient(180deg,#3a2a10,#22180a);color:#f3cf6b;border:1px solid #b8892d}
   /* season on the poster: white, black outline, orange glow ("My style") */
   .ssn{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-weight:900;font-size:19px;line-height:1.25;color:#fff;
     padding:0 4px;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px 0 0 #000,
@@ -246,6 +247,7 @@ function sheet(code){
     <div class="parts">${s.parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
     ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 មើលឥឡូវ · ${esc(s.price)}</span><span class="b2">${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
+    ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿង + ជជែក</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
     ${s.post && DATA.channel ? `<button class="talk" onclick="comments(${s.post})">💬 មតិយោបល់${s.comments ? ' ('+fmt(s.comments)+')' : ''} — សរសេរមតិ</button>` : ''}`;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
@@ -328,7 +330,7 @@ onSnapshot(query(collection(fdb, 'msgs'), orderBy('t', 'desc'), limit(30)),
            snap => draw(snap.docs.slice().reverse()), err => console.log('chat read', err.code));
 function hint(){
   box.placeholder = ME && (ME.role === 'admin' || ME.role === 'vip') ? 'សរសេរសារ...'
-    : (ME ? 'ចុច ➤ ដើម្បីសុំសិទ្ធិជជែក (VIP)' : 'ឆាតសម្រាប់ Admin និង VIP');
+    : (ME ? '⭐ ជជែកសម្រាប់ VIP — ចុច ➤ ដើម្បីទិញ VIP' : 'ឆាតសម្រាប់ Admin និង VIP');
 }
 onAuthStateChanged(auth, user => {
   if (!user) return;
@@ -355,11 +357,11 @@ window.FC_send = async function(){
   }
   if (!ME) return say(TG && TG.initData ? 'កំពុងផ្ទៀងផ្ទាត់គណនី Telegram របស់អ្នក... សូមព្យាយាមម្តងទៀតក្នុង ១៥ វិនាទី'
                                          : 'សូមបើក FON App ក្នុង Telegram ដើម្បីជជែក');
-  const ask = () => setDoc(doc(fdb, 'inbox', UID), { k: 'ask', d: '', t: serverTimestamp() })
-    .then(() => say('✅ បានផ្ញើសំណើទៅ Admin ហើយ។ អ្នកនឹងទទួលសារពី bot ពេល Admin អនុញ្ញាត។'))
-    .catch(err => say('មិនអាចផ្ញើសំណើបាន (' + err.code + ')'));
-  if (TG && TG.showConfirm) TG.showConfirm('ឆាតនេះសម្រាប់ Admin និង VIP។ សុំសិទ្ធិជជែកពី Admin?', ok => ok && ask());
-  else if (confirm('ឆាតនេះសម្រាប់ Admin និង VIP។ សុំសិទ្ធិជជែកពី Admin?')) ask();
+  const price = (typeof DATA !== 'undefined' && DATA.vip) || '';
+  const q = `💬 ឆាតសម្រាប់ VIP។ ទិញ ⭐ VIP ${price} — មើលគ្រប់រឿង + ជជែក?`;
+  const go = () => window.openBot && openBot('buy_VIP');
+  if (TG && TG.showConfirm) TG.showConfirm(q, ok => ok && go());
+  else if (confirm(q)) go();
 };
 </script>
 </body>
