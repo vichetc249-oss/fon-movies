@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795918155,
+ "updated": 1795918408,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -14,7 +14,7 @@
    "intro": "",
    "tab": "ancient",
    "poster": "posters/S44.jpg?v=1795916111",
-   "eps": 190,
+   "eps": 209,
    "free_eps": null,
    "price": null,
    "free_on": null,
@@ -83,6 +83,12 @@
     {
      "n": 10,
      "eps": "172-190",
+     "min": 24,
+     "locked": false
+    },
+    {
+     "n": 11,
+     "eps": "191-209",
      "min": 24,
      "locked": false
     }
@@ -507,7 +513,7 @@
    "added": 1795863785,
    "show": "S518",
    "season": 1,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "post": 26,
@@ -4050,7 +4056,7 @@
    "added": 1795583813,
    "show": "S32",
    "season": 1,
-   "views": 53,
+   "views": 54,
    "likes": 1,
    "comments": 0,
    "post": 5,
