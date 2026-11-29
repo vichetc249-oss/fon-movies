@@ -1,12 +1,39 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1795912059,
+ "updated": 1795912261,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S36",
+   "title": "អាល្ងង់មហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "poster": "posters/S36.jpg?v=1795912059",
+   "eps": 20,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "added": 1795912059,
+   "show": "S19",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 35,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S28",
    "title": "អាល្ងង់មហាកម្លាំង",
@@ -1854,7 +1881,7 @@
    "added": 1795716859,
    "show": "S56",
    "season": 2,
-   "views": 52,
+   "views": 53,
    "likes": 1,
    "comments": 0,
    "post": 6,
