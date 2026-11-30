@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796081472,
+ "updated": 1796081586,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S72",
+   "title": "អ្នកប្រុសទី៤",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S72.jpg?v=1796081472",
+   "eps": 409,
+   "free_eps": 40,
+   "price": "$0.25",
+   "free_on": "08/12",
+   "free_at": 1796686272,
+   "added": 1796081472,
+   "show": "S32",
+   "season": 7,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 21,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S68",
    "title": "អាល្ងង់មហាកម្លាំង",
@@ -3753,7 +3782,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 964,
+   "views": 965,
    "likes": 31,
    "comments": 0,
    "post": 74,
