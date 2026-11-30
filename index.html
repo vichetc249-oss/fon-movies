@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="eac53a469b">
+<meta name="pv" content="c685625a43">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -348,6 +348,13 @@ const TG = window.Telegram && Telegram.WebApp;
 const say = t => (TG && TG.showAlert) ? TG.showAlert(t) : alert(t);
 const list = document.getElementById('chatlist'), box = document.getElementById('chatin');
 let ME = null, UID = '', LINKED = false;
+// what this Telegram user bought: own/<telegram id>, written by the bot -- works even before the chat sign-in is linked
+try {
+  const tgid = TG && TG.initDataUnsafe && TG.initDataUnsafe.user && TG.initDataUnsafe.user.id;
+  if (tgid) onSnapshot(doc(fdb, 'own', String(tgid)), s => {
+    if (s.exists() && window.OWN_UPDATE) { const d = s.data(); window.OWN_UPDATE({ owned: d.c || [], vip_until: d.v || 0 }); }
+  }, err => console.log('own', err.code));
+} catch (e) { console.log('own', e); }
 const esc = t => String(t || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function hhmm(ts){ try { const d = ts.toDate(); return d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); } catch(e) { return ''; } }
 function draw(docs){
@@ -374,7 +381,7 @@ onAuthStateChanged(auth, user => {
   UID = user.uid;
   onSnapshot(doc(fdb, 'members', UID), s => {
     ME = s.exists() ? s.data() : null; hint();
-    if (window.OWN_UPDATE) window.OWN_UPDATE(ME);
+    if (window.OWN_UPDATE && ME && (ME.owned || ME.vip_until)) window.OWN_UPDATE(ME);
     const fresh = ME && ME.t && (Date.now() / 1000 - ME.t < 7 * 86400);
     if (!fresh && !LINKED && TG && TG.initData) {          // the bot on the PC checks this proof and makes us a member
       LINKED = true;
