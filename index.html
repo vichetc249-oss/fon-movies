@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="0013027194">
+<meta name="pv" content="df227f93af">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -215,9 +215,10 @@ const ssn = s => {                      // the seasons of the whole show on its 
 };
 const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
 const hotOf = s => seasonsOf(s).find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
-const FRESH_DAYS = 7;                   // a new season released free shows the green "ថ្មី!" for this many days after it was added
+const FRESH_DAYS = 2;                   // a new season released free shows the green "ថ្មី!" for this many days after it was added
+const FRESH_FROM = 1796058000;          // only seasons added from 01/12/2026 on (older ones never get the green mark)
 const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (not the show's first) added in the last FRESH_DAYS days
-  return ss.slice(1).reverse().find(x => x.tab !== 'new' && x.added && Date.now() - x.added * 1000 < FRESH_DAYS * 864e5); };
+  return ss.slice(1).reverse().find(x => x.tab !== 'new' && x.added >= FRESH_FROM && Date.now() - x.added * 1000 < FRESH_DAYS * 864e5); };
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '']
