@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="0051715058">
+<meta name="pv" content="6f45a461fa">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -95,14 +95,16 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   /* series sheet */
   .sheet{position:fixed;inset:0;z-index:20;background:#000c;display:none;align-items:flex-end;padding-top:var(--top,0px)}
   .sheet.on{display:flex}
-  .box{width:100%;max-height:88vh;overflow:auto;background:#140d0f;border-top:1px solid var(--gold);border-radius:18px 18px 0 0;padding:16px 14px 26px}
+  .box{width:100%;height:88vh;display:flex;flex-direction:column;overflow:hidden;background:#140d0f;border-top:1px solid var(--gold);border-radius:18px 18px 0 0;padding:16px 14px 26px}
   .top{display:flex;gap:12px}
   .top img,.top .ph{width:96px;flex:none;border-radius:10px}
   .top h2{font-size:16px;margin:2px 0 4px;line-height:1.5}
   .top .en{color:var(--mut);font-size:12px}
   .info{font-size:12.5px;color:var(--gold2);margin-top:8px;line-height:1.6}
   .seasons{margin-top:14px}
-  .seasons .sl{font-size:14px;color:var(--gold2);margin-bottom:8px;font-weight:700}
+  .seasons .sl{font-size:19px;color:var(--gold2);margin-bottom:8px;font-weight:700;line-height:1.4}
+  .shead{flex:none}
+  .sbody{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -14px;padding:0 14px 4px}
   .seasons .sb{display:flex;flex-wrap:wrap;gap:10px}
   .seasons button{flex:none;width:52px;height:52px;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;font:inherit;font-size:22px;font-weight:700;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
   .seasons button.on{background:linear-gradient(180deg,#d9a441,#b37a1c);color:#1b0f05;border-color:#e8be5c}
@@ -258,14 +260,16 @@ function comments(post){                     // the channel post's comment threa
     setTimeout(() => { try { if (typeof tg.minimize === 'function') tg.minimize(); else tg.close(); } catch (e) { try { tg.close(); } catch (e2) {} } }, 300);
   } else location.href = url;
 }
-let SHEET = '';                          // the series open now (kept open when the list refreshes)
+let SHEET = '', SHEET_SHOWN = '';                          // the series open now (kept open when the list refreshes)
 function sheet(code){
   SHEET = code;
   const s = DATA.series.find(x => x.code === code); if (!s) return;
   const own = owns(s.code);                                // bought this series (or VIP): every Part open
   const parts = s.parts.map(p => own ? Object.assign({}, p, {locked: false}) : p);
   const anyLock = parts.some(p => p.locked);
-  $('#box').innerHTML = `<button class="close" onclick="hide()">✕</button>
+  const keep = SHEET_SHOWN === code && $('.sbody') ? $('.sbody').scrollTop : 0;   // same season re-drawn: keep the scroll
+  SHEET_SHOWN = code;
+  $('#box').innerHTML = `<div class="shead"><button class="close" onclick="hide()">✕</button>
     <div class="top">${poster(s)}<div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
       <div class="nums">${stats(s)}</div>
       <div class="info">${s.eps ? '🎞 '+s.eps+' ភាគ · ' : ''}${s.parts.length} វីដេអូ<br>${
@@ -273,12 +277,14 @@ function sheet(code){
     ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons"><div class="sl">រដូវកាល</div><div class="sb">${ss.map((x, i) =>
         `<button class="${x.code===s.code?'on':''}" title="${sname(x, i)}" onclick="sheet('${esc(x.code)}')">${x.season || i + 1}</button>`).join('')}</div></div>` : ''; })()}
     ${own ? `<div class="info" style="color:#7bd389;margin:6px 0">✅ អ្នកបានទិញរឿងនេះហើយ — មើលបានគ្រប់ភាគ</div>` : ''}
+    </div><div class="sbody">
     <div class="parts">${parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
     ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
     ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
-    `;
+    </div>`;
+  $('.sbody').scrollTop = keep;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
     const p = parts.find(x => x.n == b.dataset.n);
     // a locked Part asks the bot for the Part itself: the bot sends it when this user bought the series, else offers to buy
@@ -296,7 +302,7 @@ window.OWN_UPDATE = function(m){
   window.OWN = { codes: new Set(o.map(x => String(x).toUpperCase())), vip: Number((m && m.vip_until) || 0) };
   if (SHEET) sheet(SHEET);
 };
-function hide(){ SHEET = ''; $('#sheet').classList.remove('on'); if (tg && tg.BackButton) tg.BackButton.hide(); }
+function hide(){ SHEET = ''; SHEET_SHOWN = ''; $('#sheet').classList.remove('on'); if (tg && tg.BackButton) tg.BackButton.hide(); }
 $('#sheet').onclick = e => { if (e.target.id === 'sheet') hide(); };
 $('#share').onclick = e => { if (e.target.id === 'share') $('#share').classList.remove('on'); };
 // a link straight to one series: t.me/<bot>?startapp=S1 (inside Telegram) or ...github.io/fon-movies/?s=S1 (any browser)
