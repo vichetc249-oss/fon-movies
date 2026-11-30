@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="c685625a43">
+<meta name="pv" content="0051715058">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -101,9 +101,11 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .top h2{font-size:16px;margin:2px 0 4px;line-height:1.5}
   .top .en{color:var(--mut);font-size:12px}
   .info{font-size:12.5px;color:var(--gold2);margin-top:8px;line-height:1.6}
-  .seasons{display:flex;gap:6px;overflow-x:auto;margin-top:14px;padding-bottom:2px}
-  .seasons button{flex:none;border:1px solid var(--line);background:#160f11;color:var(--mut);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
-  .seasons button.on{background:linear-gradient(180deg,#d9a441,#b37a1c);color:#1b0f05;border-color:#e8be5c;font-weight:700}
+  .seasons{margin-top:14px}
+  .seasons .sl{font-size:14px;color:var(--gold2);margin-bottom:8px;font-weight:700}
+  .seasons .sb{display:flex;flex-wrap:wrap;gap:10px}
+  .seasons button{flex:none;width:52px;height:52px;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;font:inherit;font-size:22px;font-weight:700;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .seasons button.on{background:linear-gradient(180deg,#d9a441,#b37a1c);color:#1b0f05;border-color:#e8be5c}
   .parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:14px}
   .part{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#1d1416;border-radius:10px;padding:10px;cursor:pointer;
     font:inherit;color:var(--txt);text-align:left}
@@ -268,8 +270,8 @@ function sheet(code){
       <div class="nums">${stats(s)}</div>
       <div class="info">${s.eps ? '🎞 '+s.eps+' ភាគ · ' : ''}${s.parts.length} វីដេអូ<br>${
         s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
-    ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons">${ss.map((x, i) =>
-        `<button class="${x.code===s.code?'on':''}" onclick="sheet('${esc(x.code)}')">${sname(x, i)}</button>`).join('')}</div>` : ''; })()}
+    ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons"><div class="sl">រដូវកាល</div><div class="sb">${ss.map((x, i) =>
+        `<button class="${x.code===s.code?'on':''}" title="${sname(x, i)}" onclick="sheet('${esc(x.code)}')">${x.season || i + 1}</button>`).join('')}</div></div>` : ''; })()}
     ${own ? `<div class="info" style="color:#7bd389;margin:6px 0">✅ អ្នកបានទិញរឿងនេះហើយ — មើលបានគ្រប់ភាគ</div>` : ''}
     <div class="parts">${parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
