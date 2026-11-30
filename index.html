@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="3c883850b6">
+<meta name="pv" content="eac53a469b">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -289,7 +289,9 @@ function sheet(code){
 window.OWN = { codes: new Set(), vip: 0 };
 function owns(code){ return window.OWN.vip * 1000 > Date.now() || window.OWN.codes.has(String(code).toUpperCase()); }
 window.OWN_UPDATE = function(m){
-  window.OWN = { codes: new Set(((m && m.owned) || []).map(x => String(x).toUpperCase())), vip: Number((m && m.vip_until) || 0) };
+  let o = (m && m.owned) || [];
+  if (!Array.isArray(o)) o = String(o).toUpperCase().match(/[A-Z0-9_]+/g) || [];     // an older record holds it as text
+  window.OWN = { codes: new Set(o.map(x => String(x).toUpperCase())), vip: Number((m && m.vip_until) || 0) };
   if (SHEET) sheet(SHEET);
 };
 function hide(){ SHEET = ''; $('#sheet').classList.remove('on'); if (tg && tg.BackButton) tg.BackButton.hide(); }
