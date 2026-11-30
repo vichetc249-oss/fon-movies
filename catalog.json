@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796076001,
+ "updated": 1796076487,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -825,7 +825,7 @@
   },
   {
    "code": "S16",
-   "title": "អធិរាជ|ពិតប្រាកដ",
+   "title": "អធិរាជពិតប្រាកដ",
    "title_en": "",
    "intro": "",
    "tab": "ancient",
@@ -896,7 +896,7 @@
   },
   {
    "code": "S518",
-   "title": "អធិរាជ|ពិតប្រាកដ",
+   "title": "អធិរាជពិតប្រាកដ",
    "title_en": "",
    "intro": "",
    "tab": "ancient",
