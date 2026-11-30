@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="9017c63685">
+<meta name="pv" content="3c883850b6">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -260,7 +260,9 @@ let SHEET = '';                          // the series open now (kept open when 
 function sheet(code){
   SHEET = code;
   const s = DATA.series.find(x => x.code === code); if (!s) return;
-  const anyLock = s.parts.some(p => p.locked);
+  const own = owns(s.code);                                // bought this series (or VIP): every Part open
+  const parts = s.parts.map(p => own ? Object.assign({}, p, {locked: false}) : p);
+  const anyLock = parts.some(p => p.locked);
   $('#box').innerHTML = `<button class="close" onclick="hide()">✕</button>
     <div class="top">${poster(s)}<div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
       <div class="nums">${stats(s)}</div>
@@ -268,19 +270,28 @@ function sheet(code){
         s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
     ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons">${ss.map((x, i) =>
         `<button class="${x.code===s.code?'on':''}" onclick="sheet('${esc(x.code)}')">${sname(x, i)}</button>`).join('')}</div>` : ''; })()}
-    <div class="parts">${s.parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
+    ${own ? `<div class="info" style="color:#7bd389;margin:6px 0">✅ អ្នកបានទិញរឿងនេះហើយ — មើលបានគ្រប់ភាគ</div>` : ''}
+    <div class="parts">${parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
     ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ</span></button>` : ''}
     ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
     `;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
-    const p = s.parts.find(x => x.n == b.dataset.n);
-    openBot(p.locked ? `buy_${s.code}` : `w_${s.code}_${p.n}`);
+    const p = parts.find(x => x.n == b.dataset.n);
+    // a locked Part asks the bot for the Part itself: the bot sends it when this user bought the series, else offers to buy
+    openBot(`w_${s.code}_${p.n}`);
   });
   $('#sheet').classList.add('on');
   if (tg && tg.BackButton) { tg.BackButton.show(); tg.BackButton.onClick(hide); }
 }
+// what this user bought: the bot writes it in the user's Firebase member record (owned series + VIP end)
+window.OWN = { codes: new Set(), vip: 0 };
+function owns(code){ return window.OWN.vip * 1000 > Date.now() || window.OWN.codes.has(String(code).toUpperCase()); }
+window.OWN_UPDATE = function(m){
+  window.OWN = { codes: new Set(((m && m.owned) || []).map(x => String(x).toUpperCase())), vip: Number((m && m.vip_until) || 0) };
+  if (SHEET) sheet(SHEET);
+};
 function hide(){ SHEET = ''; $('#sheet').classList.remove('on'); if (tg && tg.BackButton) tg.BackButton.hide(); }
 $('#sheet').onclick = e => { if (e.target.id === 'sheet') hide(); };
 $('#share').onclick = e => { if (e.target.id === 'share') $('#share').classList.remove('on'); };
@@ -361,6 +372,7 @@ onAuthStateChanged(auth, user => {
   UID = user.uid;
   onSnapshot(doc(fdb, 'members', UID), s => {
     ME = s.exists() ? s.data() : null; hint();
+    if (window.OWN_UPDATE) window.OWN_UPDATE(ME);
     const fresh = ME && ME.t && (Date.now() / 1000 - ME.t < 7 * 86400);
     if (!fresh && !LINKED && TG && TG.initData) {          // the bot on the PC checks this proof and makes us a member
       LINKED = true;
