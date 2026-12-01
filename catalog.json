@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796117363,
+ "updated": 1796117469,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S523",
+   "title": "កិត្តិយសដែលខុសឆ្គង",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S523.jpg?v=1796117363",
+   "eps": 111,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796117363,
+   "show": "S523",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 21,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S210",
    "title": "សៀវភៅគ្មានអក្សរ",
@@ -259,7 +288,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 97,
+   "views": 99,
    "likes": 0,
    "comments": 1,
    "post": 73,
@@ -4406,7 +4435,7 @@
    "added": 1795593621,
    "show": "S7",
    "season": 2,
-   "views": 162,
+   "views": 163,
    "likes": 4,
    "comments": 0,
    "post": 74,
