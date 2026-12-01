@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796136965,
+ "updated": 1796137000,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S211",
+   "title": "កំពូលខ្មាន់ធ្នូរ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S211.jpg?v=1796136890",
+   "eps": 237,
+   "free_eps": 60,
+   "price": "$0.25",
+   "free_on": "08/12",
+   "free_at": 1796741690,
+   "added": 1796136890,
+   "show": "S520",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S523",
    "title": "កិត្តិយសដែលខុសឆ្គង",
