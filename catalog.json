@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796137691,
+ "updated": 1796137757,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -91,6 +91,12 @@
     {
      "n": 11,
      "eps": "200-218",
+     "min": 14,
+     "locked": true
+    },
+    {
+     "n": 12,
+     "eps": "219-237",
      "min": 14,
      "locked": true
     }
@@ -354,7 +360,7 @@
    "added": 1796084347,
    "show": "S520",
    "season": 1,
-   "views": 137,
+   "views": 139,
    "likes": 7,
    "comments": 0,
    "post": 98,
