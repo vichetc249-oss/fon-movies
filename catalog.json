@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796100383,
+ "updated": 1796100471,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S522",
+   "title": "អធិរាជពិតប្រាកដ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S522.jpg?v=1796100383",
+   "eps": 109,
+   "free_eps": 40,
+   "price": "$0.25",
+   "free_on": "08/12",
+   "free_at": 1796705183,
+   "added": 1796100383,
+   "show": "S518",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 22,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S521",
    "title": "សៀវភៅគ្មានអក្សរ",
@@ -23,7 +52,7 @@
    "added": 1796090728,
    "show": "S521",
    "season": 0,
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 0,
    "post": 102,
@@ -147,7 +176,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 63,
+   "views": 64,
    "likes": 0,
    "comments": 1,
    "post": 73,
@@ -3391,7 +3420,7 @@
    "added": 1795666255,
    "show": "S0",
    "season": 0,
-   "views": 497,
+   "views": 498,
    "likes": 36,
    "comments": 0,
    "post": 78,
