@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796084454,
+ "updated": 1796084532,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S520",
+   "title": "កំពូលខ្មាន់ធ្នូរ",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S520.jpg?v=1796084347",
+   "eps": 96,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796084347,
+   "show": "S520",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 31,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S72",
    "title": "អ្នកប្រុសទី៤",
