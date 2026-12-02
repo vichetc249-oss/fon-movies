@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796189779,
+ "updated": 1796190011,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S525",
+   "title": "អ្នកប្រាជ្ញវិទ្យាសាស្ត្រឆ្លងសម័យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S525.jpg?v=1796189779",
+   "eps": 105,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796189779,
+   "show": "S525",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S524",
    "title": "បិទភ្នែកស្ទាបដែនដី",
@@ -1011,7 +1040,7 @@
    "added": 1795916111,
    "show": "S19",
    "season": 4,
-   "views": 121,
+   "views": 122,
    "likes": 0,
    "comments": 0,
    "post": 102,
