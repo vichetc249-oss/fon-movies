@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796209480,
+ "updated": 1796209508,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S527",
+   "title": "ប្រព័ន្ធពិសេស៖ ស្ត្រីអាក្រក់ក្លាយជាផ្កាយល្បីល្បាញគ្រប់គ្នា",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S527.jpg?v=1796209312",
+   "eps": 20,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796209312,
+   "show": "S527",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 43,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S526",
    "title": "អង្គរក្សផ្ទាល់ខ្លួន",
