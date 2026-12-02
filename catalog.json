@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796169609,
+ "updated": 1796169756,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S69",
+   "title": "មេជាងមេកានិច ឆ្លងភព",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S69.jpg?v=1796169591",
+   "eps": 135,
+   "free_eps": 40,
+   "price": "$0.25",
+   "free_on": "10/12",
+   "free_at": 1796860791,
+   "added": 1796169591,
+   "show": "S43",
+   "season": 6,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 31,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S111",
    "title": "ទេវតាអមតៈត្រលប់មកអាយុ១៨ឆ្នាំ",
@@ -466,7 +495,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 136,
+   "views": 137,
    "likes": 0,
    "comments": 1,
    "post": 73,
