@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796210339,
+ "updated": 1796210429,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S529",
+   "title": "ជិវិតក្រោយលែងលះ",
+   "title_en": "",
+   "intro": "",
+   "tab": "modern",
+   "cat": "modern",
+   "poster": "posters/S529.jpg?v=1796210315",
+   "eps": 54,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796210315,
+   "show": "S529",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 21,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S528",
    "title": "មិនទាន់យឺតពេលឡើយ",
