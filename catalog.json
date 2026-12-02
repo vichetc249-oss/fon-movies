@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796210549,
+ "updated": 1796210616,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -39,6 +39,12 @@
      "eps": "21-40",
      "min": 21,
      "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "41-54",
+     "min": 15,
+     "locked": false
     }
    ]
   },
@@ -58,7 +64,7 @@
    "added": 1796209912,
    "show": "S528",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 110,
