@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796197259,
+ "updated": 1796197391,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S526",
+   "title": "អង្គរក្សផ្ទាល់ខ្លួន",
+   "title_en": "",
+   "intro": "",
+   "tab": "modern",
+   "cat": "modern",
+   "poster": "posters/S526.jpg?v=1796196754",
+   "eps": 90,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796196754,
+   "show": "S526",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-90",
+     "min": 140,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S525",
    "title": "អ្នកប្រាជ្ញវិទ្យាសាស្ត្រឆ្លងសម័យ",
@@ -23,7 +52,7 @@
    "added": 1796189779,
    "show": "S525",
    "season": 0,
-   "views": 27,
+   "views": 28,
    "likes": 0,
    "comments": 0,
    "post": 107,
@@ -241,7 +270,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 56,
+   "views": 57,
    "likes": 1,
    "comments": 0,
    "post": 103,
