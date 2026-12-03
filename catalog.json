@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796269431,
+ "updated": 1796269498,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -15,7 +15,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S112.jpg?v=1796269122",
-   "eps": 80,
+   "eps": 100,
    "free_eps": 100,
    "price": "$0.25",
    "free_on": "10/12",
@@ -50,6 +50,12 @@
      "n": 4,
      "eps": "61-80",
      "min": 17,
+     "locked": false
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 18,
      "locked": false
     }
    ]
@@ -3877,7 +3883,7 @@
    "added": 1795704709,
    "show": "S56",
    "season": 0,
-   "views": 101,
+   "views": 102,
    "likes": 1,
    "comments": 0,
    "post": 82,
