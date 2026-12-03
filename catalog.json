@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796267661,
+ "updated": 1796267702,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -23,7 +23,7 @@
    "added": 1796267011,
    "show": "S530",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -68,6 +68,12 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-151",
+     "min": 11,
      "locked": true
     }
    ]
