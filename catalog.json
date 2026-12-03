@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796267040,
+ "updated": 1796267144,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S530",
+   "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S530.jpg?v=1796267011",
+   "eps": 151,
+   "free_eps": 100,
+   "price": "$0.25",
+   "free_on": "10/12",
+   "free_at": 1796871811,
+   "added": 1796267011,
+   "show": "S530",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S529",
    "title": "ជិវិតក្រោយលែងលះ",
@@ -411,7 +440,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 104,
+   "views": 105,
    "likes": 2,
    "comments": 0,
    "post": 103,
@@ -3592,7 +3621,7 @@
    "added": 1795710277,
    "show": "S57",
    "season": 1,
-   "views": 161,
+   "views": 162,
    "likes": 4,
    "comments": 0,
    "post": 81,
