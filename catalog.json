@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796273285,
+ "updated": 1796273340,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 114,
    "parts": [
     {
      "n": 1,
@@ -3781,7 +3781,7 @@
    "added": 1795710277,
    "show": "S57",
    "season": 1,
-   "views": 167,
+   "views": 168,
    "likes": 4,
    "comments": 0,
    "post": 81,
