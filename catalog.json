@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796273060,
+ "updated": 1796273140,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S531",
+   "title": "កំពូលក្បាច់គុណបក្សស្មូម",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S531.jpg?v=1796273060",
+   "eps": 74,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796273060,
+   "show": "S531",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 18,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S112",
    "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
@@ -1566,7 +1595,7 @@
    "added": 1795908748,
    "show": "S19",
    "season": 2,
-   "views": 51,
+   "views": 52,
    "likes": 0,
    "comments": 0,
    "post": 102,
