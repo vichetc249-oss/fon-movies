@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796269127,
+ "updated": 1796269222,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S112",
+   "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S112.jpg?v=1796269122",
+   "eps": 20,
+   "free_eps": 100,
+   "price": "$0.25",
+   "free_on": "10/12",
+   "free_at": 1796873922,
+   "added": 1796269122,
+   "show": "S530",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 23,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S530",
    "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
