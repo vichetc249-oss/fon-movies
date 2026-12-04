@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796358129,
+ "updated": 1796358239,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -68,6 +68,12 @@
      "n": 7,
      "eps": "112-129",
      "min": 24,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "130-147",
+     "min": 26,
      "locked": true
     }
    ]
@@ -477,7 +483,7 @@
    "added": 1796196754,
    "show": "S526",
    "season": 0,
-   "views": 11,
+   "views": 12,
    "likes": 1,
    "comments": 0,
    "post": 108,
