@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796354445,
+ "updated": 1796354576,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S73",
+   "title": "មេជាងមេកានិច ឆ្លងភព",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S73.jpg?v=1796354445",
+   "eps": 115,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "11/12",
+   "free_at": 1796959245,
+   "added": 1796354445,
+   "show": "S43",
+   "season": 7,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 33,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S531",
    "title": "កំពូលក្បាច់គុណបក្សស្មូម",
@@ -1955,7 +1984,7 @@
    "added": 1795863785,
    "show": "S518",
    "season": 1,
-   "views": 61,
+   "views": 62,
    "likes": 1,
    "comments": 0,
    "post": 98,
@@ -2722,7 +2751,7 @@
    "added": 1795797387,
    "show": "S43",
    "season": 5,
-   "views": 120,
+   "views": 125,
    "likes": 1,
    "comments": 0,
    "post": 89,
