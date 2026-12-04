@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796367753,
+ "updated": 1796367846,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S534",
+   "title": "រសជាតិជីវិតក្នុងមួយស្លាបព្រា",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S534.jpg?v=1796367753",
+   "eps": 72,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796367753,
+   "show": "S534",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 24,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S533",
    "title": "ក្បាច់ស៊ុតបាល់ភ្លោះ ការវាយបកដ៏អស្ចារ្យ",
@@ -600,7 +629,7 @@
    "added": 1796189779,
    "show": "S525",
    "season": 0,
-   "views": 123,
+   "views": 124,
    "likes": 4,
    "comments": 0,
    "post": 107,
