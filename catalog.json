@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796357357,
+ "updated": 1796357485,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S532",
+   "title": "ប្រពន្ធល្អ ជួយអោយប្តីថ្កុំថ្កើន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S532.jpg?v=1796357357",
+   "eps": 165,
+   "free_eps": 60,
+   "price": "$0.25",
+   "free_on": "11/12",
+   "free_at": 1796962157,
+   "added": 1796357357,
+   "show": "S532",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S73",
    "title": "មេជាងមេកានិច ឆ្លងភព",
@@ -23,7 +52,7 @@
    "added": 1796354445,
    "show": "S43",
    "season": 7,
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "post": 115,
@@ -1049,7 +1078,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 243,
+   "views": 252,
    "likes": 1,
    "comments": 1,
    "post": 73,
@@ -1595,7 +1624,7 @@
    "added": 1795912059,
    "show": "S19",
    "season": 3,
-   "views": 103,
+   "views": 104,
    "likes": 2,
    "comments": 0,
    "post": 102,
