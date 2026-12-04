@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796355328,
+ "updated": 1796355754,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -23,7 +23,7 @@
    "added": 1796354445,
    "show": "S43",
    "season": 7,
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "post": 115,
@@ -530,14 +530,14 @@
    "title": "មេជាងមេកានិច ឆ្លងភព",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S69.jpg?v=1796169591",
    "eps": 135,
-   "free_eps": 40,
-   "price": "$0.25",
-   "free_on": "10/12",
-   "free_at": 1796860791,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
    "added": 1796169591,
    "show": "S43",
    "season": 6,
@@ -562,31 +562,31 @@
      "n": 3,
      "eps": "41-59",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "60-78",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "79-97",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "98-116",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "117-135",
      "min": 22,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -1049,7 +1049,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 239,
+   "views": 240,
    "likes": 1,
    "comments": 1,
    "post": 73,
@@ -2014,7 +2014,7 @@
    "added": 1795863785,
    "show": "S518",
    "season": 1,
-   "views": 62,
+   "views": 63,
    "likes": 1,
    "comments": 0,
    "post": 98,
