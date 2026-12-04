@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796366942,
+ "updated": 1796366988,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -38,6 +38,12 @@
      "n": 2,
      "eps": "18-34",
      "min": 19,
+     "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "35-50",
+     "min": 20,
      "locked": false
     }
    ]
@@ -99,7 +105,7 @@
    "added": 1796357357,
    "show": "S532",
    "season": 0,
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "post": 109,
