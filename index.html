@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="26e9713e32">
+<meta name="pv" content="6bce28597d">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -92,6 +92,10 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     padding:2px 10px;border-radius:7px;white-space:nowrap;pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.6)}
   .rel.low{bottom:8px}
   /* a new season released FREE (not paid): the same "ថ្មី!" + season ribbon, in green */
+  /* a badge chosen in the Studio for one series */
+  .badge.newb.c-gold{background:linear-gradient(90deg,#8a5a00,#ffc93c,#8a5a00);background-size:200% 100%;color:#2a1700;box-shadow:0 0 10px rgba(255,201,60,.8)}
+  .badge.newb.c-blue{background:linear-gradient(90deg,#063a8c,#2f8cff,#063a8c);background-size:200% 100%;box-shadow:0 0 10px rgba(47,140,255,.8)}
+  .badge.newb.c-purple{background:linear-gradient(90deg,#4a0a7a,#b34dff,#4a0a7a);background-size:200% 100%;box-shadow:0 0 10px rgba(179,77,255,.8)}
   .badge.newb.grn{background:linear-gradient(90deg,#00701f,#1fd25a,#00701f);background-size:200% 100%;box-shadow:0 0 10px rgba(31,210,90,.8)}
   .rel.grn{background:#0f9d3a}
   .empty{color:var(--mut);text-align:center;padding:60px 20px;font-size:14px}
@@ -198,12 +202,13 @@ function grid(){
   const best = {};                       // one card per show: its newest season here
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
   const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
-  const fr = s => { const h = !hotOf(s) && freshOf(s); return h ? h.added : 0; };
+  const fr = s => { const h = !hotOf(s) && freshOf(s); return h ? h.added : (s.badge && s.badge.c !== 'none' ? s.added : 0); };   // a chosen badge goes up with the new ones
   const list = Object.values(best).sort((a,b) => (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
     return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? '' : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
-      ${(s.tab==='new' || hotOf(s)) ? `<span class="badge newb">ថ្មី!</span>` : freshOf(s) ? `<span class="badge newb grn">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
+      ${s.badge ? (s.badge.c === 'none' ? '' : `<span class="badge newb${{green:' grn',red:'',gold:' c-gold',blue:' c-blue',purple:' c-purple'}[s.badge.c] || ''}">${esc(s.badge.t)}</span>`)
+        : (s.tab==='new' || hotOf(s)) ? `<span class="badge newb">ថ្មី!</span>` : freshOf(s) ? `<span class="badge newb grn">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
         s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => (t[0] || t[1]) ? `<div class="e st">${t[0]}${t[0] && t[1] ? ' · ' : ''}${t[1]}</div>` : '')([stats(total(s)), cmt(s, total(s).comments)])}</div></div>`; }).join('');
   document.querySelectorAll('.card').forEach(c => c.onclick = () => sheet(c.dataset.c));
