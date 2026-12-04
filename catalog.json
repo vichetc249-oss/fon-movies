@@ -1,12 +1,41 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796366710,
+ "updated": 1796366802,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S533",
+   "title": "ក្បាច់ស៊ុតបាល់ភ្លោះ ការវាយបកដ៏អស្ចារ្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S533.jpg?v=1796366710",
+   "eps": 50,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796366710,
+   "show": "S533",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 21,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S37",
    "title": "សៀវភៅគ្មានអក្សរ",
@@ -5046,7 +5075,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1096,
+   "views": 1097,
    "likes": 36,
    "comments": 0,
    "post": 74,
