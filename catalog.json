@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796443586,
+ "updated": 1796443593,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -162,8 +162,8 @@
    "title": "រសជាតិជីវិតក្នុងមួយស្លាបព្រា",
    "title_en": "",
    "intro": "",
-   "tab": "ancient",
-   "cat": "ancient",
+   "tab": "modern",
+   "cat": "modern",
    "poster": "posters/S534.jpg?v=1796367753",
    "eps": 72,
    "free_eps": null,
@@ -317,7 +317,7 @@
    "added": 1796357357,
    "show": "S532",
    "season": 0,
-   "views": 39,
+   "views": 40,
    "likes": 2,
    "comments": 0,
    "post": 109,
