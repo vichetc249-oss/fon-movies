@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="98255fb46d">
+<meta name="pv" content="7ee1ff6aee">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -228,7 +228,8 @@ const FRESH_FROM = 1796058000;          // only seasons added from 01/12/2026 on
 const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (a show's first one too) added in the last FRESH_DAYS days
   return ss.slice().reverse().find(x => x.tab !== 'new' && (x.rel || x.added) >= FRESH_FROM && Date.now() - (x.rel || x.added) * 1000 < FRESH_DAYS * 864e5); };
 // red = the first week of a paid series (80% locked), blue = its last week (20% locked); green = free (freshOf, 2 days)
-const ph = x => (x && x.blue_at && Date.now() < x.blue_at * 1000) ? 'red' : 'blue';
+// (no blue_at = a catalog made before the rule: red, never blue by mistake)
+const ph = x => !x ? 'red' : x.blue_at ? (Date.now() < x.blue_at * 1000 ? 'red' : 'blue') : (x.phase === 'blue' ? 'blue' : 'red');
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '']
