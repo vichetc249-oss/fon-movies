@@ -1,12 +1,45 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796441704,
+ "updated": 1796441823,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S536",
+   "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
+   "title_en": "",
+   "intro": "",
+   "tab": "ancient",
+   "cat": "ancient",
+   "poster": "posters/S536.jpg?v=1796441613",
+   "eps": 115,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "added": 1796441612,
+   "show": "S536",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 49,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S535",
    "title": "ព្រះនាងដែរត្រូវនិរទេស តែមានលំហរទិព្វ",
