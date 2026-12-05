@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796443593,
+ "updated": 1796443601,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -213,8 +213,8 @@
    "title": "ក្បាច់ស៊ុតបាល់ភ្លោះ ការវាយបកដ៏អស្ចារ្យ",
    "title_en": "",
    "intro": "",
-   "tab": "ancient",
-   "cat": "ancient",
+   "tab": "modern",
+   "cat": "modern",
    "poster": "posters/S533.jpg?v=1796366710",
    "eps": 50,
    "free_eps": null,
@@ -317,7 +317,7 @@
    "added": 1796357357,
    "show": "S532",
    "season": 0,
-   "views": 40,
+   "views": 41,
    "likes": 2,
    "comments": 0,
    "post": 109,
