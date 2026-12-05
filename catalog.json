@@ -1,12 +1,45 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796444999,
+ "updated": 1796445153,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S537",
+   "title": "កសាងទីក្រុងក្នុងសម័យចលាចល",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S537.jpg?v=1796444999",
+   "eps": 79,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "19/12",
+   "free_at": 1797654599,
+   "phase": "red",
+   "blue_at": 1797049799,
+   "rel": 1797654599,
+   "added": 1796444999,
+   "show": "S537",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 35,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S536",
    "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
@@ -1955,7 +1988,7 @@
    "added": 1795916111,
    "show": "S19",
    "season": 4,
-   "views": 163,
+   "views": 164,
    "likes": 1,
    "comments": 0,
    "post": 102,
@@ -6032,7 +6065,7 @@
    "added": 1795588729,
    "show": "S32",
    "season": 6,
-   "views": 344,
+   "views": 345,
    "likes": 8,
    "comments": 1,
    "post": 73,
