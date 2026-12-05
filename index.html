@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="7ee1ff6aee">
+<meta name="pv" content="3ab12f021d">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -205,7 +205,12 @@ function grid(){
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
   const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
   const fr = s => { const h = !hotOf(s) && freshOf(s); return h ? (h.rel || h.added) : (s.badge && s.badge.c !== 'none' ? s.added : 0); };   // a chosen badge goes up with the new ones
-  const list = Object.values(best).sort((a,b) => (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
+  // badge colour order: red (paid, 1st week) -> blue (paid, last week) -> green (new free) -> the rest
+  const rank = s => { const h = hotOf(s);
+    if (h || s.tab === 'new') return ph(h || s) === 'blue' ? 1 : 0;
+    if (s.badge && s.badge.c !== 'none') return {red: 0, blue: 1}[s.badge.c] ?? 2;
+    return freshOf(s) ? 2 : 3; };
+  const list = Object.values(best).sort((a,b) => (rank(a) - rank(b)) || (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
     return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? (ph(h) === 'blue' ? ' blu' : '') : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
