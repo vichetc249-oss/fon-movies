@@ -1,12 +1,45 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796446606,
+ "updated": 1796446727,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S538",
+   "title": "កុំមកចង់ដណ្តើមភាពស្និទ្ធស្នាលជាមួយឆ្កែរបស់ខ្ញុំ",
+   "title_en": "",
+   "intro": "",
+   "tab": "modern",
+   "cat": "modern",
+   "poster": "posters/S538.jpg?v=1796446606",
+   "eps": 73,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
+   "rel": 1796446606,
+   "added": 1796446606,
+   "show": "S538",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S537",
    "title": "កសាងទីក្រុងក្នុងសម័យចលាចល",
