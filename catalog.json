@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796443741,
+ "updated": 1796444025,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S536.jpg?v=1796441613",
    "eps": 115,
-   "free_eps": 92,
+   "free_eps": 77,
    "price": "$0.15",
    "free_on": "12/12",
    "free_at": 1797048374,
@@ -63,7 +63,7 @@
      "n": 5,
      "eps": "78-96",
      "min": 16,
-     "locked": false
+     "locked": true
     }
    ]
   },
@@ -76,7 +76,7 @@
    "cat": "ancient",
    "poster": "posters/S535.jpg?v=1796431164",
    "eps": 181,
-   "free_eps": 144,
+   "free_eps": 140,
    "price": "$0.15",
    "free_on": "12/12",
    "free_at": 1797048386,
@@ -141,7 +141,7 @@
      "n": 8,
      "eps": "141-160",
      "min": 13,
-     "locked": false
+     "locked": true
     },
     {
      "n": 9,
@@ -262,7 +262,7 @@
    "cat": "ancient",
    "poster": "posters/S37.jpg?v=1796364768",
    "eps": 54,
-   "free_eps": 11,
+   "free_eps": 18,
    "price": "$0.25",
    "free_on": "18/12",
    "free_at": 1797574368,
@@ -307,7 +307,7 @@
    "cat": "ancient",
    "poster": "posters/S532.jpg?v=1796357357",
    "eps": 165,
-   "free_eps": 33,
+   "free_eps": 19,
    "price": "$0.25",
    "free_on": "18/12",
    "free_at": 1797566957,
@@ -333,7 +333,7 @@
      "n": 2,
      "eps": "20-38",
      "min": 26,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -388,7 +388,7 @@
    "cat": "ancient",
    "poster": "posters/S73.jpg?v=1796354445",
    "eps": 115,
-   "free_eps": 23,
+   "free_eps": 20,
    "price": "$0.25",
    "free_on": "18/12",
    "free_at": 1797564045,
@@ -414,7 +414,7 @@
      "n": 2,
      "eps": "21-40",
      "min": 27,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -502,7 +502,7 @@
    "cat": "ancient",
    "poster": "posters/S112.jpg?v=1796269122",
    "eps": 159,
-   "free_eps": 32,
+   "free_eps": 20,
    "price": "$0.25",
    "free_on": "17/12",
    "free_at": 1797478722,
@@ -528,7 +528,7 @@
      "n": 2,
      "eps": "21-40",
      "min": 18,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -577,7 +577,7 @@
    "cat": "ancient",
    "poster": "posters/S530.jpg?v=1796267011",
    "eps": 151,
-   "free_eps": 31,
+   "free_eps": 20,
    "price": "$0.25",
    "free_on": "17/12",
    "free_at": 1797476611,
@@ -603,7 +603,7 @@
      "n": 2,
      "eps": "21-40",
      "min": 22,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -1072,7 +1072,7 @@
    "cat": "ancient",
    "poster": "posters/S211.jpg?v=1796136890",
    "eps": 237,
-   "free_eps": 48,
+   "free_eps": 40,
    "price": "$0.25",
    "free_on": "15/12",
    "free_at": 1797346490,
@@ -1104,7 +1104,7 @@
      "n": 3,
      "eps": "41-60",
      "min": 16,
-     "locked": false
+     "locked": true
     },
     {
      "n": 4,
@@ -1291,7 +1291,7 @@
    "cat": "ancient",
    "poster": "posters/S522.jpg?v=1796100383",
    "eps": 109,
-   "free_eps": 22,
+   "free_eps": 19,
    "price": "$0.25",
    "free_on": "15/12",
    "free_at": 1797309983,
@@ -1317,7 +1317,7 @@
      "n": 2,
      "eps": "20-37",
      "min": 19,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -1486,7 +1486,7 @@
    "cat": "ancient",
    "poster": "posters/S72.jpg?v=1796081472",
    "eps": 409,
-   "free_eps": 82,
+   "free_eps": 80,
    "price": "$0.25",
    "free_on": "15/12",
    "free_at": 1797291072,
@@ -1530,7 +1530,7 @@
      "n": 5,
      "eps": "81-100",
      "min": 22,
-     "locked": false
+     "locked": true
     },
     {
      "n": 6,
@@ -1639,7 +1639,7 @@
    "cat": "ancient",
    "poster": "posters/S68.jpg?v=1795974498",
    "eps": 140,
-   "free_eps": 28,
+   "free_eps": 20,
    "price": "$0.25",
    "free_on": "14/12",
    "free_at": 1797184098,
@@ -1665,7 +1665,7 @@
      "n": 2,
      "eps": "21-40",
      "min": 27,
-     "locked": false
+     "locked": true
     },
     {
      "n": 3,
@@ -1955,7 +1955,7 @@
    "added": 1795916111,
    "show": "S19",
    "season": 4,
-   "views": 162,
+   "views": 163,
    "likes": 1,
    "comments": 0,
    "post": 102,
