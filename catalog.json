@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796446950,
+ "updated": 1796447021,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -49,6 +49,12 @@
      "eps": "38-55",
      "min": 22,
      "locked": false
+    },
+    {
+     "n": 4,
+     "eps": "56-73",
+     "min": 22,
+     "locked": false
     }
    ]
   },
@@ -71,7 +77,7 @@
    "added": 1796444999,
    "show": "S537",
    "season": 0,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "post": 121,
