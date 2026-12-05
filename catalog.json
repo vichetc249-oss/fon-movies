@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796447944,
+ "updated": 1796447989,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -12,17 +12,17 @@
    "title": "កុំមកចង់ដណ្តើមភាពស្និទ្ធស្នាលជាមួយឆ្កែរបស់ខ្ញុំ",
    "title_en": "",
    "intro": "",
-   "tab": "modern",
+   "tab": "new",
    "cat": "modern",
    "poster": "posters/S538.jpg?v=1796446606",
    "eps": 73,
-   "free_eps": null,
-   "price": null,
-   "free_on": null,
-   "free_at": null,
-   "phase": null,
-   "blue_at": null,
-   "rel": 1796446606,
+   "free_eps": 55,
+   "price": "$0.15",
+   "free_on": "12/12",
+   "free_at": 1797052789,
+   "phase": "blue",
+   "blue_at": 1796447989,
+   "rel": 1797052789,
    "added": 1796446606,
    "show": "S538",
    "season": 0,
@@ -54,7 +54,7 @@
      "n": 4,
      "eps": "56-73",
      "min": 22,
-     "locked": false
+     "locked": true
     }
    ]
   },
@@ -188,7 +188,7 @@
    "added": 1796431164,
    "show": "S535",
    "season": 0,
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "post": 119,
