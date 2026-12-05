@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="3ab12f021d">
+<meta name="pv" content="50869e24e6">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -227,7 +227,7 @@ const ssn = s => {                      // the seasons of the whole show on its 
   return `<div class="ssn">${lo === hi ? 'រដូវកាលទី ' + khnum(hi) : 'រដូវកាល ' + khnum(lo) + '-' + khnum(hi)}</div>`;
 };
 const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
-const hotOf = s => seasonsOf(s).find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
+const hotOf = s => seasonsOf(s).slice().reverse().find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
 const FRESH_DAYS = 2;                   // every new upload released free (a new series OR a new season) shows the green "ថ្មី!" for this many days
 const FRESH_FROM = 1796058000;          // only seasons added from 01/12/2026 on (older ones never get the green mark)
 const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (a show's first one too) added in the last FRESH_DAYS days
