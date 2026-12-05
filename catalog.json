@@ -1,12 +1,45 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796432042,
+ "updated": 1796432051,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S535",
+   "title": "ព្រះនាងដែរត្រូវនិរទេស តែមានលំហរទិព្វ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S535.jpg?v=1796431164",
+   "eps": 181,
+   "free_eps": 100,
+   "price": "$0.15",
+   "free_on": "12/12",
+   "free_at": 1797035964,
+   "added": 1796431164,
+   "show": "S535",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "green",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 16,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S534",
    "title": "រសជាតិជីវិតក្នុងមួយស្លាបព្រា",
