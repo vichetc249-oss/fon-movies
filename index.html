@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="6bce28597d">
+<meta name="pv" content="98255fb46d">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -98,6 +98,8 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .badge.newb.c-purple{background:linear-gradient(90deg,#4a0a7a,#b34dff,#4a0a7a);background-size:200% 100%;box-shadow:0 0 10px rgba(179,77,255,.8)}
   .badge.newb.grn{background:linear-gradient(90deg,#00701f,#1fd25a,#00701f);background-size:200% 100%;box-shadow:0 0 10px rgba(31,210,90,.8)}
   .rel.grn{background:#0f9d3a}
+  .rel.blu{background:#1f6fe0}
+  /* the paid window: red week (80% locked) -> blue week (20% locked) -> green (free) */
   .empty{color:var(--mut);text-align:center;padding:60px 20px;font-size:14px}
   /* series sheet */
   .sheet{position:fixed;inset:0;z-index:20;background:#000c;display:none;align-items:flex-end;padding-top:var(--top,0px)}
@@ -202,13 +204,14 @@ function grid(){
   const best = {};                       // one card per show: its newest season here
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
   const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
-  const fr = s => { const h = !hotOf(s) && freshOf(s); return h ? h.added : (s.badge && s.badge.c !== 'none' ? s.added : 0); };   // a chosen badge goes up with the new ones
+  const fr = s => { const h = !hotOf(s) && freshOf(s); return h ? (h.rel || h.added) : (s.badge && s.badge.c !== 'none' ? s.added : 0); };   // a chosen badge goes up with the new ones
   const list = Object.values(best).sort((a,b) => (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
-    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? '' : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
-      ${s.badge ? (s.badge.c === 'none' ? '' : `<span class="badge newb${{green:' grn',red:'',gold:' c-gold',blue:' c-blue',purple:' c-purple'}[s.badge.c] || ''}">${esc(s.badge.t)}</span>`)
-        : (s.tab==='new' || hotOf(s)) ? `<span class="badge newb">ថ្មី!</span>` : freshOf(s) ? `<span class="badge newb grn">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
+    return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? (ph(h) === 'blue' ? ' blu' : '') : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
+      ${(s.tab==='new' || hotOf(s)) ? `<span class="badge newb${ph(hotOf(s) || s) === 'blue' ? ' c-blue' : ''}">ថ្មី!</span>`
+        : s.badge ? (s.badge.c === 'none' ? '' : `<span class="badge newb${{green:' grn',red:'',gold:' c-gold',blue:' c-blue',purple:' c-purple'}[s.badge.c] || ''}">${esc(s.badge.t)}</span>`)
+        : freshOf(s) ? `<span class="badge newb grn">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
         s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => (t[0] || t[1]) ? `<div class="e st">${t[0]}${t[0] && t[1] ? ' · ' : ''}${t[1]}</div>` : '')([stats(total(s)), cmt(s, total(s).comments)])}</div></div>`; }).join('');
   document.querySelectorAll('.card').forEach(c => c.onclick = () => sheet(c.dataset.c));
@@ -223,7 +226,9 @@ const hotOf = s => seasonsOf(s).find(x => x.tab === 'new' && x.free_at && x.free
 const FRESH_DAYS = 2;                   // every new upload released free (a new series OR a new season) shows the green "ថ្មី!" for this many days
 const FRESH_FROM = 1796058000;          // only seasons added from 01/12/2026 on (older ones never get the green mark)
 const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (a show's first one too) added in the last FRESH_DAYS days
-  return ss.slice().reverse().find(x => x.tab !== 'new' && x.added >= FRESH_FROM && Date.now() - x.added * 1000 < FRESH_DAYS * 864e5); };
+  return ss.slice().reverse().find(x => x.tab !== 'new' && (x.rel || x.added) >= FRESH_FROM && Date.now() - (x.rel || x.added) * 1000 < FRESH_DAYS * 864e5); };
+// red = the first week of a paid series (80% locked), blue = its last week (20% locked); green = free (freshOf, 2 days)
+const ph = x => (x && x.blue_at && Date.now() < x.blue_at * 1000) ? 'red' : 'blue';
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '']
@@ -286,7 +291,7 @@ function sheet(code){
     <div class="top">${poster(s)}<div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
       <div class="nums">${stats(s)}</div>
       <div class="info">${s.eps ? '🎞 '+s.eps+' ភាគ · ' : ''}${s.parts.length} វីដេអូ<br>${
-        s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
+        s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>${ph(s) === 'red' && s.blue_at ? `🔵 ${khnum(Math.max(1, Math.ceil((s.blue_at * 1000 - Date.now()) / 864e5)))} ថ្ងៃទៀតមើលបាន ៨០%<br>` : ''}🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរទាំងអស់ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
     ${(() => { const ss = seasonsOf(s); return ss.length > 1 ? `<div class="seasons"><div class="sl">រដូវកាល</div><div class="sb">${ss.map((x, i) =>
         `<button class="${x.code===s.code?'on':''}" title="${sname(x, i)}" onclick="sheet('${esc(x.code)}')">${x.season || i + 1}</button>`).join('')}</div></div>` : ''; })()}
     ${own ? `<div class="info" style="color:#7bd389;margin:6px 0">✅ អ្នកបានទិញរឿងនេះហើយ — មើលបានគ្រប់ភាគ</div>` : ''}
