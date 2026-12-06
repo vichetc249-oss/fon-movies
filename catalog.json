@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796531708,
+ "updated": 1796531828,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -29,7 +29,7 @@
    "views": 17,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 123,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
