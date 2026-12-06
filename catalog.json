@@ -1,12 +1,45 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796533920,
+ "updated": 1796534108,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S540",
+   "title": "កូនប្រសារដែលត្រូវគ្រួសារមើលងាយ",
+   "title_en": "",
+   "intro": "",
+   "tab": "modern",
+   "cat": "modern",
+   "poster": "posters/S540.jpg?v=1796533920",
+   "eps": 50,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
+   "rel": 1796533919,
+   "added": 1796533919,
+   "show": "S540",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 33,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S539",
    "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
@@ -26,7 +59,7 @@
    "added": 1796530304,
    "show": "S539",
    "season": 0,
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -1730,7 +1763,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 324,
+   "views": 325,
    "likes": 1,
    "comments": 1,
    "post": 73,
