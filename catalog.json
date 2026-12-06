@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796530942,
+ "updated": 1796531240,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S539.jpg?v=1796530304",
    "eps": 87,
-   "free_eps": 36,
+   "free_eps": 53,
    "price": "$0.15",
    "free_on": "13/12",
    "free_at": 1797135104,
@@ -26,7 +26,7 @@
    "added": 1796530304,
    "show": "S539",
    "season": 0,
-   "views": 9,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -45,6 +45,12 @@
      "n": 2,
      "eps": "19-36",
      "min": 29,
+     "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "37-53",
+     "min": 28,
      "locked": false
     }
    ]
@@ -2552,7 +2558,7 @@
    "added": 1795884507,
    "show": "S18",
    "season": 2,
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "post": 100,
@@ -3680,7 +3686,7 @@
    "added": 1795786855,
    "show": "S64",
    "season": 4,
-   "views": 67,
+   "views": 68,
    "likes": 6,
    "comments": 0,
    "post": 88,
@@ -5264,7 +5270,7 @@
    "added": 1795657245,
    "show": "S3",
    "season": 2,
-   "views": 102,
+   "views": 103,
    "likes": 4,
    "comments": 0,
    "post": 77,
