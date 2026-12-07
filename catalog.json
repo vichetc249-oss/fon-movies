@@ -1,258 +1,12 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796618389,
+ "updated": 1796618823,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
-  {
-   "code": "S213",
-   "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S213.jpg?v=1796616673",
-   "eps": 122,
-   "free_eps": 80,
-   "price": "$0.15",
-   "free_on": "14/12",
-   "free_at": 1797221473,
-   "phase": "blue",
-   "blue_at": 1796616673,
-   "rel": 1797221473,
-   "added": 1796616673,
-   "show": "S113",
-   "season": 2,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "post": 126,
-   "badge": {
-    "c": "blue",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 23,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 23,
-     "locked": false
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 21,
-     "locked": false
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 20,
-     "locked": false
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 19,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-122",
-     "min": 2,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S113",
-   "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S113.jpg?v=1796614790",
-   "eps": 177,
-   "free_eps": 40,
-   "price": "$0.15",
-   "free_on": "14/12",
-   "free_at": 1797219590,
-   "phase": "blue",
-   "blue_at": 1796614790,
-   "rel": 1797219590,
-   "added": 1796614790,
-   "show": "S113",
-   "season": 1,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "post": 125,
-   "badge": {
-    "c": "blue",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 25,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 16,
-     "locked": false
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 17,
-     "locked": true
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 18,
-     "locked": true
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 17,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 19,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 17,
-     "locked": true
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 17,
-     "locked": true
-    },
-    {
-     "n": 9,
-     "eps": "161-177",
-     "min": 15,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S212",
-   "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S212.jpg?v=1796607379",
-   "eps": 200,
-   "free_eps": 40,
-   "price": "$0.25",
-   "free_on": "21/12",
-   "free_at": 1797816979,
-   "phase": "red",
-   "blue_at": 1797212179,
-   "rel": 1797816979,
-   "added": 1796607379,
-   "show": "S539",
-   "season": 2,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "post": 123,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 37,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 41,
-     "locked": false
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 36,
-     "locked": true
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 37,
-     "locked": true
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 38,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 38,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 34,
-     "locked": true
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 33,
-     "locked": true
-    },
-    {
-     "n": 9,
-     "eps": "161-180",
-     "min": 34,
-     "locked": true
-    },
-    {
-     "n": 10,
-     "eps": "181-200",
-     "min": 35,
-     "locked": true
-    }
-   ]
-  },
   {
    "code": "S540",
    "title": "កូនប្រសារដែលត្រូវគ្រួសារមើលងាយ",
@@ -272,7 +26,7 @@
    "added": 1796533919,
    "show": "S540",
    "season": 0,
-   "views": 22,
+   "views": 20,
    "likes": 0,
    "comments": 0,
    "post": 124,
@@ -317,7 +71,7 @@
    "added": 1796530304,
    "show": "S539",
    "season": 0,
-   "views": 62,
+   "views": 61,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -369,7 +123,7 @@
    "eps": 131,
    "free_eps": 19,
    "price": "$0.25",
-   "free_on": "20/12",
+   "free_on": "19/12",
    "free_at": 1797719526,
    "phase": "red",
    "blue_at": 1797114726,
@@ -377,7 +131,7 @@
    "added": 1796509926,
    "show": "S43",
    "season": 8,
-   "views": 134,
+   "views": 132,
    "likes": 3,
    "comments": 0,
    "post": 122,
@@ -501,7 +255,7 @@
    "show": "S537",
    "season": 0,
    "views": 60,
-   "likes": 2,
+   "likes": 1,
    "comments": 0,
    "post": 121,
    "badge": null,
@@ -551,7 +305,7 @@
    "added": 1796441612,
    "show": "S536",
    "season": 0,
-   "views": 64,
+   "views": 61,
    "likes": 2,
    "comments": 0,
    "post": 120,
@@ -836,7 +590,7 @@
    "added": 1796357357,
    "show": "S532",
    "season": 0,
-   "views": 59,
+   "views": 54,
    "likes": 2,
    "comments": 0,
    "post": 109,
@@ -1367,8 +1121,8 @@
    "added": 1796189779,
    "show": "S525",
    "season": 0,
-   "views": 164,
-   "likes": 6,
+   "views": 163,
+   "likes": 7,
    "comments": 0,
    "post": 107,
    "badge": null,
@@ -1601,7 +1355,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 149,
+   "views": 147,
    "likes": 2,
    "comments": 0,
    "post": 103,
@@ -1883,7 +1637,7 @@
    "added": 1796090728,
    "show": "S521",
    "season": 1,
-   "views": 78,
+   "views": 75,
    "likes": 3,
    "comments": 0,
    "post": 102,
@@ -2007,7 +1761,7 @@
    "eps": 409,
    "free_eps": 80,
    "price": "$0.25",
-   "free_on": "15/12",
+   "free_on": "14/12",
    "free_at": 1797291072,
    "phase": "red",
    "blue_at": 1796686272,
@@ -2015,7 +1769,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 397,
+   "views": 386,
    "likes": 1,
    "comments": 1,
    "post": 73,
@@ -2160,7 +1914,7 @@
    "eps": 140,
    "free_eps": 100,
    "price": "$0.15",
-   "free_on": "14/12",
+   "free_on": "13/12",
    "free_at": 1797184098,
    "phase": "blue",
    "blue_at": 1796579298,
@@ -2168,7 +1922,7 @@
    "added": 1795974498,
    "show": "S19",
    "season": 6,
-   "views": 213,
+   "views": 208,
    "likes": 7,
    "comments": 0,
    "post": 102,
@@ -3425,8 +3179,8 @@
    "added": 1795824360,
    "show": "S512",
    "season": 0,
-   "views": 8,
-   "likes": 0,
+   "views": 9,
+   "likes": 1,
    "comments": 0,
    "post": 92,
    "badge": null,
@@ -5435,7 +5189,7 @@
    "added": 1795666255,
    "show": "S0",
    "season": 0,
-   "views": 628,
+   "views": 627,
    "likes": 42,
    "comments": 4,
    "post": 78,
