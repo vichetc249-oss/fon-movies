@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796614790,
+ "updated": 1796614852,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S113",
+   "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S113.jpg?v=1796614790",
+   "eps": 20,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "14/12",
+   "free_at": 1797219590,
+   "phase": "blue",
+   "blue_at": 1796614790,
+   "rel": 1797219590,
+   "added": 1796614790,
+   "show": "S113",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S212",
    "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
@@ -345,7 +381,7 @@
    "show": "S537",
    "season": 0,
    "views": 59,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "post": 121,
    "badge": null,
