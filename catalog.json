@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796700604,
+ "updated": 1796700736,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,10 +26,10 @@
    "added": 1796699960,
    "show": "S114",
    "season": 1,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 127,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
