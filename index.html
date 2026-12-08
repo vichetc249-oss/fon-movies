@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="50869e24e6">
+<meta name="pv" content="d9be3cbac4">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -49,6 +49,14 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   #chatlist{height:88px;overflow-y:auto;background:#160f11;border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:12.5px;line-height:1.55}
   .cm b{color:var(--gold2);font-weight:700;margin-right:4px}.cm.sys{color:var(--mut)}.cm .vip{color:#e9c46a}
   #chatform{margin:6px 0 8px}
+  #ticker{display:none;align-items:center;height:28px;margin:0 0 8px;background:#3a0b10;border:1px solid #7a1a22;border-radius:8px;overflow:hidden;position:relative}
+  #ticker.on{display:flex}
+  #ticker .lab{flex:none;height:100%;display:flex;align-items:center;padding:0 9px;background:#c1121f;color:#fff;font-weight:800;font-size:12px;letter-spacing:.3px;z-index:1}
+  #ticker .run{flex:1;overflow:hidden;white-space:nowrap;position:relative;height:100%;display:flex;align-items:center}
+  #ticker .run span{display:inline-block;padding-left:100%;color:#fff;font-size:13.5px;animation:tick var(--dur,20s) linear infinite}
+  #ticker.edit .run span{animation:none;padding-left:8px;color:#e9c46a}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+  #tickform{display:none;margin:0 0 8px}#tickform.on{display:flex}
   .cm .adm{color:#ff6b6b}.cm .del{color:var(--mut);margin-left:6px;cursor:pointer;font-size:11px}.cm .tm{color:var(--mut);font-size:10.5px;margin-left:4px}
   .send{background:var(--gold2);color:#1a0f10;border:0;border-radius:8px;padding:0 12px;font-size:15px;cursor:pointer}
   .shr.fb{background:#1877f2;border-color:#1877f2;color:#fff;font-size:13px;font-weight:700}
@@ -142,10 +150,12 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 </head>
 <body>
 <header>
-  <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>ចែករំលែក/Share</span></button>
+  <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 Share = VIP</span></button>
   <div class="brand"><div><b>FON App</b></div></div>
   <div id="chat"><div id="chatlist"><div class="cm sys">💬 ឆាត — Admin និង VIP</div></div>
-    <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form></div>
+    <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form>
+    <div id="ticker"><div class="lab">📢 FON</div><div class="run"><span id="tick"></span></div></div>
+    <form id="tickform" class="search" onsubmit="return false"><input id="tickin" placeholder="📢 ព័ត៌មានរត់ (ទុកទទេ = លាក់)" autocomplete="off" maxlength="500"><button class="send" id="ticksave" type="button" aria-label="save">✔</button></form></div>
   <input id="q" type="hidden" value="">
   <nav id="tabs"></nav>
 </header>
@@ -171,8 +181,17 @@ const inTab = (s, t) => t === 'all' || (s.cat || s.tab) === t;   // 'all' = ever
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+// 🎁 share = free VIP: my Telegram id (inside FON App) and the share link this person came by (?r=<sharer id>_<platform>)
+const ME = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.id) || 0;
+const REF = (() => {
+  let r = new URLSearchParams(location.search).get('r') || '';
+  if (!/^\d{4,15}_(fb|ms|tg|tt|ot)$/.test(r)) r = '';
+  try { if (r) localStorage.setItem('fon_ref', r); else r = localStorage.getItem('fon_ref') || ''; } catch (e) {}
+  return r && r.split('_')[0] !== String(ME) ? r : '';
+})();
 let ASKED = false;
 function openBot(payload){
+  if (REF && /^w_/.test(payload)) payload += '_r' + REF;          // the sharer gets 1 VIP day if I am new and watch
   const url = `https://t.me/${DATA.bot}?start=${payload}`;
   if (tg && tg.openTelegramLink) {
     const go = () => { tg.openTelegramLink(url); tg.close && setTimeout(()=>tg.close(), 300); };
@@ -248,32 +267,40 @@ const total = s => seasonsOf(s).reduce((t, x) => ({views: t.views + (x.views||0)
 function base(){ return location.href.split(/[?#]/)[0].replace(/index\.html$/, ''); }
 function share(code){
   const s = code && DATA.series.find(x => x.code === code);
-  const url = s ? `${base()}s/${s.code}.html` : base();
-  const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON Movies App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
-  const u = encodeURIComponent(url), t = encodeURIComponent(text);
+  const page = s ? `${base()}s/${s.code}.html` : base();
+  const url = pf => ME ? `${page}?r=${ME}_${pf}` : page;              // my own link per platform (🎁 VIP for new viewers)
+  const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
+  const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
   const ways = [
-    ['✈️ Telegram', `https://t.me/share/url?url=${u}&text=${t}`, true],
-    ['📘 Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
-    ['💬 Messenger', `fb-messenger://share/?link=${u}`],
-    ['🟢 LINE', `https://social-plugins.line.me/lineit/share?url=${u}`],
-    ['𝕏 X', `https://twitter.com/intent/tweet?url=${u}&text=${t}`],
+    ['📘 Facebook', 'fb', () => `https://www.facebook.com/sharer/sharer.php?u=${u('fb')}`],
+    ['💬 Messenger', 'ms', () => `fb-messenger://share/?link=${u('ms')}`],
+    ['✈️ Telegram', 'tg', () => `https://t.me/share/url?url=${u('tg')}&text=${t}`, true],
+    ['🎵 TikTok', 'tt', null],
   ];
+  const copy = async (txt, btn, done) => {
+    try { await navigator.clipboard.writeText(txt); } catch(e) { const i = $('.lnk'); i.value = txt; i.select(); document.execCommand('copy'); }
+    btn.textContent = done;
+  };
   $('#sbox').innerHTML = `<button class="close" onclick="$('#share').classList.remove('on')">✕</button>
-    <h2>📤 ចែករំលែក</h2><div class="en">${esc(s ? s.title : 'FON Movies App')}</div>
-    <div class="ways">${ways.map(([n, href, tgl], i) => `<button class="way" data-i="${i}">${n}</button>`).join('')}
+    <h2>🎁 ចែករំលែក ទទួល VIP ឥតគិតថ្លៃ</h2><div class="en">${esc(s ? s.title : 'FON App')}</div>
+    <div class="info" style="margin:8px 0;line-height:1.7">${ME ? `
+      ✅ ចែករំលែកតំណរបស់អ្នកទៅ Facebook, Messenger, Telegram, TikTok…<br>
+      👤 មិត្ត<b>ថ្មី</b>ម្នាក់ ចុចមើលវីដេអូ ១ = អ្នកទទួល <b>VIP ១ ថ្ងៃ</b><br>
+      📅 ១ វេទិកា រាប់ ១ ដង ក្នុង ១ សប្តាហ៍ (អតិបរមា ${7} ថ្ងៃ/ខែ)` :
+      'ℹ️ បើកក្នុង FON App (Telegram) ដើម្បីទទួល VIP ពីការចែករំលែក'}</div>
+    <div class="ways">${ways.map(([n], i) => `<button class="way" data-i="${i}">${n}</button>`).join('')}
       <button class="way" id="copy">🔗 ចម្លងតំណ</button>${navigator.share ? '<button class="way" id="more">⋯ ផ្សេងៗ</button>' : ''}</div>
-    <input class="lnk" value="${esc(url)}" readonly onclick="this.select()">`;
+    <input class="lnk" value="${esc(url('ot'))}" readonly onclick="this.select()">`;
   document.querySelectorAll('.way[data-i]').forEach(b => b.onclick = () => {
-    const [, href, tgl] = ways[+b.dataset.i];
+    const [, pf, mk, tgl] = ways[+b.dataset.i];
+    if (!mk) { copy(url(pf), b, '✅ បានចម្លង — បិទភ្ជាប់ក្នុង TikTok'); return; }      // TikTok: paste the link in a video / bio
+    const href = mk();
     if (href.startsWith('fb-messenger:')) { location.href = href; return; }          // the Messenger app on the phone
     if (tg && tgl && tg.openTelegramLink) tg.openTelegramLink(href);
     else if (tg && tg.openLink) tg.openLink(href); else window.open(href, '_blank');
   });
-  $('#copy').onclick = async () => {
-    try { await navigator.clipboard.writeText(url); } catch(e) { const i = $('.lnk'); i.select(); document.execCommand('copy'); }
-    $('#copy').textContent = '✅ បានចម្លង';
-  };
-  if ($('#more')) $('#more').onclick = () => navigator.share({title: text, text, url}).catch(() => {});
+  $('#copy').onclick = () => copy(url('ot'), $('#copy'), '✅ បានចម្លង');
+  if ($('#more')) $('#more').onclick = () => navigator.share({title: text, text, url: url('ot')}).catch(() => {});
   $('#share').classList.add('on');
 }
 function comments(post){                     // the channel post's comment thread (Telegram's own comments)
@@ -338,6 +365,7 @@ function chatSend(e){
   return false;
 }
 const START = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || new URLSearchParams(location.search).get('s') || '').toUpperCase();
+const OPEN_SHARE = new URLSearchParams(location.search).get('share') === '1';
 // the list refreshes by itself: when the Mini App comes back on screen and every minute (new Parts show without reopening it)
 function load(first){
   return fetch('catalog.json?v=' + Date.now()).then(r => r.json()).then(d => {
@@ -348,6 +376,7 @@ function load(first){
       TAB = 'all';                                  // the app always opens on ទាំងអស់
       tabs(); grid();
       if (s0) sheet(s0.code);
+      if (OPEN_SHARE) share();                       // the bot's 🎁 button
     } else {
       tabs(); grid();
       if (SHEET && $('#sheet').classList.contains('on') && DATA.series.find(x => x.code === SHEET)) sheet(SHEET);
@@ -412,7 +441,7 @@ onAuthStateChanged(auth, user => {
   if (!user) return;
   UID = user.uid;
   onSnapshot(doc(fdb, 'members', UID), s => {
-    ME = s.exists() ? s.data() : null; hint();
+    ME = s.exists() ? s.data() : null; hint(); tickDraw();
     if (window.OWN_UPDATE && ME && (ME.owned || ME.vip_until)) window.OWN_UPDATE(ME);
     const fresh = ME && ME.t && (Date.now() / 1000 - ME.t < 7 * 86400);
     if (!fresh && !LINKED && TG && TG.initData) {          // the bot on the PC checks this proof and makes us a member
@@ -422,6 +451,28 @@ onAuthStateChanged(auth, user => {
   }, err => console.log('me', err.code));
 });
 signInAnonymously(auth).catch(err => console.log('auth', err.code));
+// 📢 the info bar: info/ticker (everyone reads; only an admin writes -- Firestore rules)
+const tkBar = document.getElementById('ticker'), tkTxt = document.getElementById('tick');
+const tkForm = document.getElementById('tickform'), tkIn = document.getElementById('tickin');
+let TICK = '';
+function tickDraw(){
+  const admin = ME && ME.role === 'admin';
+  tkBar.classList.toggle('on', !!TICK || admin);
+  tkBar.classList.toggle('edit', !TICK && admin);
+  tkTxt.textContent = TICK || '✏️ ចុចទីនេះ ដើម្បីសរសេរព័ត៌មានរត់ (Admin)';
+  tkTxt.style.setProperty('--dur', Math.max(12, Math.round((TICK.length || 30) * 0.28)) + 's');   // longer text, same speed
+}
+onSnapshot(doc(fdb, 'info', 'ticker'), s => { TICK = (s.exists() && s.data().text) || ''; tickDraw(); },
+           err => console.log('ticker', err.code));
+tkBar.addEventListener('click', () => {
+  if (!(ME && ME.role === 'admin')) return;
+  tkIn.value = TICK; tkForm.classList.add('on'); tkIn.focus();
+});
+document.getElementById('ticksave').addEventListener('click', async () => {
+  try { await setDoc(doc(fdb, 'info', 'ticker'), { text: tkIn.value.trim().slice(0, 500), by: ME.name || '', t: serverTimestamp() });
+        tkForm.classList.remove('on'); }
+  catch (err) { say('មិនអាចរក្សាទុកបាន (' + err.code + ')'); }
+});
 window.FC_send = async function(){
   const text = box.value.trim();
   if (!UID) return say('ឆាតកំពុងភ្ជាប់... សូមរង់ចាំបន្តិច');
