@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796693336,
+ "updated": 1796693452,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S541",
+   "title": "ឃ្លោកប្រឆាំងមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S541.jpg?v=1796693321",
+   "eps": 212,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "22/12",
+   "free_at": 1797902921,
+   "phase": "red",
+   "blue_at": 1797298121,
+   "rel": 1797902921,
+   "added": 1796693321,
+   "show": "S64",
+   "season": 5,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S213",
    "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
@@ -182,7 +218,7 @@
    "added": 1796607379,
    "show": "S539",
    "season": 2,
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -449,7 +485,7 @@
    "added": 1796446606,
    "show": "S538",
    "season": 0,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "post": 122,
