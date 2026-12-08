@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796701638,
+ "updated": 1796701811,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S542",
+   "title": "ដៃបិសាច បំបែកទ្វាអមតៈ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S542.jpg?v=1796701624",
+   "eps": 92,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "22/12",
+   "free_at": 1797911224,
+   "phase": "red",
+   "blue_at": 1797306424,
+   "rel": 1797911224,
+   "added": 1796701624,
+   "show": "S542",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 34,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S114",
    "title": "កើតជាថ្មី ខ្ញុំនិងប្រពន្ធត្រូវបានកូនស្រីទំនើបចិញ្ចឹម",
