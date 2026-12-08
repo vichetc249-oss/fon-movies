@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796699960,
+ "updated": 1796700174,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S114",
+   "title": "កើតជាថ្មី ខ្ញុំនិងប្រពន្ធត្រូវបានកូនស្រីទំនើបចិញ្ចឹម",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S114.jpg?v=1796699960",
+   "eps": 80,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "15/12",
+   "free_at": 1797304760,
+   "phase": "blue",
+   "blue_at": 1796699960,
+   "rel": 1797304760,
+   "added": 1796699960,
+   "show": "S114",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 55,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S214",
    "title": "អ្នកប្រាជ្ញវិទ្យាសាស្ត្រឆ្លងសម័យ",
@@ -581,7 +617,7 @@
    "added": 1796509926,
    "show": "S43",
    "season": 8,
-   "views": 157,
+   "views": 158,
    "likes": 4,
    "comments": 0,
    "post": 122,
@@ -6302,7 +6338,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1236,
+   "views": 1237,
    "likes": 40,
    "comments": 0,
    "post": 74,
