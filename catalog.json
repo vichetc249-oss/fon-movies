@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796809633,
+ "updated": 1796810064,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,13 +16,13 @@
    "cat": "modern",
    "poster": "posters/S215.jpg?v=1796804755",
    "eps": 148,
-   "free_eps": 19,
-   "price": "$0.25",
-   "free_on": "23/12",
-   "free_at": 1798014355,
-   "phase": "red",
-   "blue_at": 1797409555,
-   "rel": 1798014355,
+   "free_eps": 112,
+   "price": "$0.15",
+   "free_on": "16/12",
+   "free_at": 1797414864,
+   "phase": "blue",
+   "blue_at": 1796810064,
+   "rel": 1797414864,
    "added": 1796804755,
    "show": "S63",
    "season": 2,
@@ -31,7 +31,7 @@
    "comments": 0,
    "post": 127,
    "badge": {
-    "c": "red",
+    "c": "blue",
     "t": "ថ្មី!"
    },
    "parts": [
@@ -45,31 +45,31 @@
      "n": 2,
      "eps": "20-38",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "58-76",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "77-94",
      "min": 25,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "95-112",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
@@ -524,7 +524,7 @@
    "added": 1796693321,
    "show": "S64",
    "season": 5,
-   "views": 100,
+   "views": 101,
    "likes": 2,
    "comments": 0,
    "post": 88,
