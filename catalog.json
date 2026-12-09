@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796798605,
+ "updated": 1796798762,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -29,7 +29,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 131,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
@@ -170,7 +170,7 @@
    "added": 1796778005,
    "show": "S543",
    "season": 0,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "post": 129,
