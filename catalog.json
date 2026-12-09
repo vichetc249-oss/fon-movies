@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796796831,
+ "updated": 1796796934,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -52,6 +52,12 @@
      "eps": "33-48",
      "min": 18,
      "locked": false
+    },
+    {
+     "n": 4,
+     "eps": "49-63",
+     "min": 18,
+     "locked": true
     }
    ]
   },
