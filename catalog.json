@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796778021,
+ "updated": 1796778113,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S543",
+   "title": "ចុះពីភ្នំមកការពារគ្រួសារ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S543.jpg?v=1796778005",
+   "eps": 61,
+   "free_eps": 16,
+   "price": "$0.15",
+   "free_on": "16/12",
+   "free_at": 1797382805,
+   "phase": "blue",
+   "blue_at": 1796778005,
+   "rel": 1797382805,
+   "added": 1796778005,
+   "show": "S543",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-16",
+     "min": 18,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S542",
    "title": "ដៃបិសាច បំបែកទ្វាអមតៈ",
