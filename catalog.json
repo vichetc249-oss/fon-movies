@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796796724,
+ "updated": 1796796831,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "modern",
    "poster": "posters/S544.jpg?v=1796796449",
    "eps": 63,
-   "free_eps": 32,
+   "free_eps": 48,
    "price": "$0.15",
    "free_on": "16/12",
    "free_at": 1797401249,
@@ -45,6 +45,12 @@
      "n": 2,
      "eps": "17-32",
      "min": 21,
+     "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "33-48",
+     "min": 18,
      "locked": false
     }
    ]
@@ -4322,7 +4328,7 @@
    "added": 1795788575,
    "show": "S43",
    "season": 4,
-   "views": 122,
+   "views": 123,
    "likes": 1,
    "comments": 0,
    "post": 89,
