@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796804800,
+ "updated": 1796804874,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S215",
+   "title": "តួអង្គអាក្រក់ទាំងអស់គឺជាកូនរបស់ខ្ញុំ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S215.jpg?v=1796804755",
+   "eps": 148,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "23/12",
+   "free_at": 1798014355,
+   "phase": "red",
+   "blue_at": 1797409555,
+   "rel": 1798014355,
+   "added": 1796804755,
+   "show": "S63",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 27,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S546",
    "title": "ឫសគល់អាថ៌កំបាំង",
