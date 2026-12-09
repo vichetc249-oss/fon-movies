@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796798501,
+ "updated": 1796798605,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -40,6 +40,12 @@
      "eps": "1-18",
      "min": 12,
      "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "19-35",
+     "min": 11,
+     "locked": true
     }
    ]
   },
@@ -62,7 +68,7 @@
    "added": 1796797587,
    "show": "S545",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 127,
