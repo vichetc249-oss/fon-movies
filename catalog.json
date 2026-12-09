@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796797587,
+ "updated": 1796797811,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S545",
+   "title": "ខ្ញុំជាព្រះអង្គរម្ចាស់រាជានិសិទ្ធិ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S545.jpg?v=1796797587",
+   "eps": 56,
+   "free_eps": 19,
+   "price": "$0.15",
+   "free_on": "16/12",
+   "free_at": 1797402387,
+   "phase": "blue",
+   "blue_at": 1796797587,
+   "rel": 1797402387,
+   "added": 1796797587,
+   "show": "S545",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 24,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S544",
    "title": "រសជាតិបុរាណ ជាមួយភ្លើងតិចៗ",
@@ -734,7 +770,7 @@
    "added": 1796530304,
    "show": "S539",
    "season": 0,
-   "views": 104,
+   "views": 105,
    "likes": 1,
    "comments": 0,
    "post": 123,
