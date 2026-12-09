@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796798389,
+ "updated": 1796798501,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S546",
+   "title": "ឫសគល់អាថ៌កំបាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S546.jpg?v=1796798389",
+   "eps": 35,
+   "free_eps": 18,
+   "price": "$0.15",
+   "free_on": "16/12",
+   "free_at": 1797403189,
+   "phase": "blue",
+   "blue_at": 1796798389,
+   "rel": 1797403189,
+   "added": 1796798389,
+   "show": "S546",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 12,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S545",
    "title": "ខ្ញុំជាព្រះអង្គរម្ចាស់រាជានុសិទ្ធិ",
@@ -296,7 +332,7 @@
    "added": 1796697121,
    "show": "S525",
    "season": 2,
-   "views": 108,
+   "views": 109,
    "likes": 2,
    "comments": 0,
    "post": 107,
@@ -962,7 +998,7 @@
    "added": 1796444999,
    "show": "S537",
    "season": 0,
-   "views": 73,
+   "views": 75,
    "likes": 2,
    "comments": 0,
    "post": 121,
