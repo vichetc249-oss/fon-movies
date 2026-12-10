@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796871655,
+ "updated": 1796871916,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1798,11 +1798,11 @@
    "cat": "ancient",
    "poster": "posters/S530.jpg?v=1796267011",
    "eps": 151,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 120,
+   "price": "$0.15",
    "free_on": "17/12",
    "free_at": 1797476611,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1796871811,
    "rel": 1797476611,
    "added": 1796267011,
@@ -1824,31 +1824,31 @@
      "n": 2,
      "eps": "21-40",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
