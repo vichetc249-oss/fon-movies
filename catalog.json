@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796873727,
+ "updated": 1796873883,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S547",
+   "title": "និស្សិតក្រីក្រ អង្រួនរាជវាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S547.jpg?v=1796873712",
+   "eps": 150,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "24/12",
+   "free_at": 1798083312,
+   "phase": "red",
+   "blue_at": 1797478512,
+   "rel": 1798083312,
+   "added": 1796873712,
+   "show": "S547",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 39,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S216",
    "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
