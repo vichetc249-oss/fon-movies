@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796870372,
+ "updated": 1796870523,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S216",
+   "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S216.jpg?v=1796870372",
+   "eps": 318,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "24/12",
+   "free_at": 1798079972,
+   "phase": "red",
+   "blue_at": 1797475172,
+   "rel": 1798079972,
+   "added": 1796870372,
+   "show": "S536",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 38,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S215",
    "title": "តួអង្គអាក្រក់ទាំងអស់គឺជាកូនរបស់ខ្ញុំ",
@@ -4139,7 +4175,7 @@
    "added": 1795815588,
    "show": "S61",
    "season": 2,
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "comments": 0,
    "post": 91,
@@ -5546,7 +5582,7 @@
    "added": 1795710277,
    "show": "S57",
    "season": 1,
-   "views": 285,
+   "views": 286,
    "likes": 4,
    "comments": 0,
    "post": 81,
