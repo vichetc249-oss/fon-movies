@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796873883,
+ "updated": 1796874018,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -40,6 +40,12 @@
      "eps": "1-19",
      "min": 39,
      "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "20-38",
+     "min": 31,
+     "locked": true
     }
    ]
   },
@@ -1756,11 +1762,11 @@
    "cat": "ancient",
    "poster": "posters/S112.jpg?v=1796269122",
    "eps": 159,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 120,
+   "price": "$0.15",
    "free_on": "17/12",
    "free_at": 1797478722,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1796873922,
    "rel": 1797478722,
    "added": 1796269122,
@@ -1782,31 +1788,31 @@
      "n": 2,
      "eps": "21-40",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 19,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
@@ -4298,7 +4304,7 @@
    "added": 1795815588,
    "show": "S61",
    "season": 2,
-   "views": 32,
+   "views": 33,
    "likes": 0,
    "comments": 0,
    "post": 91,
