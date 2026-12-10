@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796870126,
+ "updated": 1796870372,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1114,7 +1114,7 @@
    "title_en": "",
    "intro": "",
    "tab": "new",
-   "cat": "ancient",
+   "cat": "modern",
    "poster": "posters/S536.jpg?v=1796441613",
    "eps": 115,
    "free_eps": 77,
@@ -1126,7 +1126,7 @@
    "rel": 1797048374,
    "added": 1796441612,
    "show": "S536",
-   "season": 0,
+   "season": 1,
    "views": 73,
    "likes": 2,
    "comments": 0,
