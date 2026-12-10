@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796872520,
+ "updated": 1796872827,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -492,10 +492,7 @@
    "likes": 0,
    "comments": 0,
    "post": 127,
-   "badge": {
-    "c": "blue",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -4265,7 +4262,7 @@
    "added": 1795815588,
    "show": "S61",
    "season": 2,
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 0,
    "post": 91,
