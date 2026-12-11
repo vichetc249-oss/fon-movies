@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796961801,
+ "updated": 1796961986,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,10 +26,10 @@
    "added": 1796960962,
    "show": "S547",
    "season": 2,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 135,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
