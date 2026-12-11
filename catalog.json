@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796951184,
+ "updated": 1796951441,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S549",
+   "title": "គ្រូពេទ្យពិសពិនកិច្ចការ ការចាក់ម្ជុលមួយដូរមាសរាប់ពាន់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S549.jpg?v=1796951080",
+   "eps": 46,
+   "free_eps": 16,
+   "price": "$0.15",
+   "free_on": "18/12",
+   "free_at": 1797555880,
+   "phase": "blue",
+   "blue_at": 1796951080,
+   "rel": 1797555880,
+   "added": 1796951080,
+   "show": "S549",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-16",
+     "min": 17,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S548",
    "title": "តស៊ូកំដរឪពុក ដើម្បីក្លាយជាអ្នកគ្រប់គ្រងគ្រួសារ",
@@ -26,7 +62,7 @@
    "added": 1796950133,
    "show": "S548",
    "season": 0,
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "post": 132,
