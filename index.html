@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="977e08a2d3">
+<meta name="pv" content="d9be3cbac4">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -115,8 +115,6 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .box{width:100%;height:88vh;display:flex;flex-direction:column;overflow:hidden;background:#140d0f;border-top:1px solid var(--gold);border-radius:18px 18px 0 0;padding:16px 14px 26px}
   .top{display:flex;gap:12px}
   .top img,.top .ph{width:96px;flex:none;border-radius:10px}
-  .top .spw{position:relative;flex:none;width:96px;align-self:flex-start}.top .spw img,.top .spw .ph{display:block}
-  .top .spw .rel{bottom:6px;font-size:12.5px;padding:1px 7px;border-radius:6px}
   .top h2{font-size:16px;margin:2px 0 4px;line-height:1.5}
   .top .en{color:var(--mut);font-size:12px}
   .info{font-size:12.5px;color:var(--gold2);margin-top:8px;line-height:1.6}
@@ -323,11 +321,7 @@ function sheet(code){
   const keep = SHEET_SHOWN === code && $('.sbody') ? $('.sbody').scrollTop : 0;   // same season re-drawn: keep the scroll
   SHEET_SHOWN = code;
   $('#box').innerHTML = `<div class="shead"><button class="close" onclick="hide()">✕</button>
-    <div class="top"><div class="spw">${poster(s)}${(() => {               // the season on the poster (shows with 2+ seasons)
-      const ss = seasonsOf(s), k = ss.findIndex(x => x.code === s.code);
-      if (ss.length < 2 && !(s.season > 1)) return '';
-      const c = s.tab === 'new' ? (ph(s) === 'blue' ? ' blu' : '') : ' grn';
-      return `<div class="rel${c}">រដូវកាល ${khnum(s.season || k + 1)}</div>`; })()}</div><div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
+    <div class="top">${poster(s)}<div><h2>${esc(s.title)}</h2><div class="en">${esc(s.title_en)}</div>
       <div class="nums">${stats(s)}</div>
       <div class="info">${s.eps ? '🎞 '+s.eps+' ភាគ · ' : ''}${s.parts.length} វីដេអូ<br>${
         s.tab==='new' ? `🆓 ភាគ 1-${s.free_eps} ឥតគិតថ្លៃ<br>${ph(s) === 'red' && s.blue_at ? `🔵 ${khnum(Math.max(1, Math.ceil((s.blue_at * 1000 - Date.now()) / 864e5)))} ថ្ងៃទៀតមើលបាន ៨០%<br>` : ''}🔒 ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរទាំងអស់ (${esc(s.free_on)})` : '🆓 មើលឥតគិតថ្លៃគ្រប់ភាគ'}</div></div></div>
