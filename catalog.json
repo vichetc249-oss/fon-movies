@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796959216,
+ "updated": 1796959285,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -29,7 +29,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 133,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -1924,11 +1924,11 @@
    "cat": "ancient",
    "poster": "posters/S73.jpg?v=1796354445",
    "eps": 115,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 80,
+   "price": "$0.15",
    "free_on": "18/12",
    "free_at": 1797564045,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1796959245,
    "rel": 1797564045,
    "added": 1796354445,
@@ -1950,19 +1950,19 @@
      "n": 2,
      "eps": "21-40",
      "min": 27,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
