@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796960186,
+ "updated": 1796960357,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S551",
+   "title": "អធិរាជសង្គ្រាមនៃឆ្នាំងបុរាណដ៏អស្ចារ្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S551.jpg?v=1796960084",
+   "eps": 103,
+   "free_eps": 18,
+   "price": "$0.25",
+   "free_on": "25/12",
+   "free_at": 1798169684,
+   "phase": "red",
+   "blue_at": 1797564884,
+   "rel": 1798169684,
+   "added": 1796960084,
+   "show": "S551",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S550",
    "title": "ចានទិព្វរុយអ៊ី",
@@ -26,7 +62,7 @@
    "added": 1796958609,
    "show": "S550",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 133,
