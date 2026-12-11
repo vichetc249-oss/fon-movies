@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796955765,
+ "updated": 1796955880,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S38",
+   "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S38.jpg?v=1796955764",
+   "eps": 141,
+   "free_eps": 18,
+   "price": "$0.25",
+   "free_on": "25/12",
+   "free_at": 1798165364,
+   "phase": "red",
+   "blue_at": 1797560564,
+   "rel": 1798165364,
+   "added": 1796955764,
+   "show": "S536",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 29,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S549",
    "title": "ម្ជុលប្រាក់សង្គ្រោះជិវិត ប្តូរយកប្រាក់",
@@ -2372,7 +2408,7 @@
    "added": 1796169591,
    "show": "S43",
    "season": 6,
-   "views": 176,
+   "views": 177,
    "likes": 3,
    "comments": 0,
    "post": 116,
