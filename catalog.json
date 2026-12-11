@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796950341,
+ "updated": 1796950573,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S548.jpg?v=1796950133",
    "eps": 150,
-   "free_eps": 19,
+   "free_eps": 38,
    "price": "$0.15",
    "free_on": "18/12",
    "free_at": 1797554933,
@@ -26,7 +26,7 @@
    "added": 1796950133,
    "show": "S548",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -38,6 +38,12 @@
     {
      "n": 1,
      "eps": "1-19",
+     "min": 25,
+     "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "20-38",
      "min": 25,
      "locked": false
     }
