@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796958735,
+ "updated": 1796958886,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S550",
+   "title": "ចានទិព្វរុយអ៊ី",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S550.jpg?v=1796958609",
+   "eps": 17,
+   "free_eps": 17,
+   "price": "$0.25",
+   "free_on": "25/12",
+   "free_at": 1798168209,
+   "phase": "red",
+   "blue_at": 1797563409,
+   "rel": 1798168209,
+   "added": 1796958609,
+   "show": "S550",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 40,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S38",
    "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
@@ -5876,7 +5912,7 @@
    "added": 1795712294,
    "show": "S58",
    "season": 0,
-   "views": 138,
+   "views": 139,
    "likes": 9,
    "comments": 2,
    "post": 80,
