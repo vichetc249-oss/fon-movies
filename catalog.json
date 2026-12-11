@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796951921,
+ "updated": 1796951947,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -9,7 +9,7 @@
  "series": [
   {
    "code": "S549",
-   "title": "គ្រូពេទ្យពិសពិនកិច្ចការ ការចាក់ម្ជុលមួយដូរមាសរាប់ពាន់",
+   "title": "ម្ជុលប្រាក់សង្គ្រោះជិវិត ប្តូរយកប្រាក់",
    "title_en": "",
    "intro": "",
    "tab": "new",
@@ -26,7 +26,7 @@
    "added": 1796951080,
    "show": "S549",
    "season": 0,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "post": 0,
