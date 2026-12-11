@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796961161,
+ "updated": 1796961189,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S552",
+   "title": "និស្សិតក្រីក្រ អង្រួនរាជវាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S552.jpg?v=1796960962",
+   "eps": 104,
+   "free_eps": 18,
+   "price": "$0.25",
+   "free_on": "25/12",
+   "free_at": 1798170562,
+   "phase": "red",
+   "blue_at": 1797565762,
+   "rel": 1798170562,
+   "added": 1796960962,
+   "show": "S547",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 46,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S551",
    "title": "អធិរាជសង្គ្រាមនៃឆ្នាំងបុរាណដ៏អស្ចារ្យ",
