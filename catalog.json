@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1796982569,
+ "updated": 1796983173,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -630,10 +630,7 @@
    "likes": 0,
    "comments": 0,
    "post": 127,
-   "badge": {
-    "c": "blue",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -1658,7 +1655,7 @@
    "added": 1796444999,
    "show": "S537",
    "season": 0,
-   "views": 78,
+   "views": 79,
    "likes": 3,
    "comments": 0,
    "post": 121,
