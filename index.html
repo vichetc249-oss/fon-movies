@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="977e08a2d3">
+<meta name="pv" content="6c82b86291">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -149,6 +149,11 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     background:linear-gradient(180deg,#e2b04f,#b9801f);color:#1b0f05;cursor:pointer}
   .close{float:right;background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer;margin:-6px -4px 0 0}
 </style>
+<meta property="og:title" content="FON App — រឿងចិននិយាយខ្មែរ">
+<meta property="og:description" content="រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ · រឿងថ្មីរៀងរាល់ថ្ងៃ">
+<meta property="og:image" content="https://vichetc249-oss.github.io/fon-movies/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header>
@@ -269,7 +274,7 @@ const total = s => seasonsOf(s).reduce((t, x) => ({views: t.views + (x.views||0)
 function base(){ return location.href.split(/[?#]/)[0].replace(/index\.html$/, ''); }
 function share(code){
   const s = code && DATA.series.find(x => x.code === code);
-  const page = s ? `${base()}s/${s.code}.html` : base();
+  const page = s ? `${base()}s/${s.code}.html` : `${base()}s/app.html`;   // app.html: title + the poster wall in link previews
   const url = pf => ME ? `${page}?r=${ME}_${pf}` : page;              // my own link per platform (🎁 VIP for new viewers)
   const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
   const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
