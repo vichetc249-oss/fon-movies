@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797114650,
+ "updated": 1797115063,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -14,7 +14,7 @@
    "intro": "",
    "tab": "new",
    "cat": "modern",
-   "poster": "posters/S555.jpg?v=0",
+   "poster": "posters/S555.jpg?v=1797051107",
    "eps": 71,
    "free_eps": 54,
    "price": "$0.15",
@@ -68,7 +68,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S554.jpg?v=0",
+   "poster": "posters/S554.jpg?v=1797049762",
    "eps": 60,
    "free_eps": 40,
    "price": "$0.15",
@@ -116,7 +116,7 @@
    "intro": "",
    "tab": "new",
    "cat": "modern",
-   "poster": "posters/S45.jpg?v=0",
+   "poster": "posters/S45.jpg?v=1797047695",
    "eps": 280,
    "free_eps": 40,
    "price": "$0.25",
@@ -230,7 +230,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S553.jpg?v=0",
+   "poster": "posters/S553.jpg?v=1797045083",
    "eps": 85,
    "free_eps": 17,
    "price": "$0.25",
@@ -1265,7 +1265,7 @@
    "added": 1796697121,
    "show": "S525",
    "season": 2,
-   "views": 252,
+   "views": 253,
    "likes": 5,
    "comments": 1,
    "post": 107,
@@ -1792,11 +1792,11 @@
    "cat": "ancient",
    "poster": "posters/S82.jpg?v=1796509926",
    "eps": 131,
-   "free_eps": 19,
-   "price": "$0.25",
-   "free_on": "19/12",
+   "free_eps": 95,
+   "price": "$0.15",
+   "free_on": "20/12",
    "free_at": 1797719526,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797114726,
    "rel": 1797719526,
    "added": 1796509926,
@@ -1806,10 +1806,7 @@
    "likes": 4,
    "comments": 0,
    "post": 122,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -1821,25 +1818,25 @@
      "n": 2,
      "eps": "20-38",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "58-76",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "77-95",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
@@ -3432,7 +3429,7 @@
    "eps": 409,
    "free_eps": 314,
    "price": "$0.15",
-   "free_on": "14/12",
+   "free_on": "15/12",
    "free_at": 1797291072,
    "phase": "blue",
    "blue_at": 1796686272,
@@ -3585,7 +3582,7 @@
    "eps": 140,
    "free_eps": 100,
    "price": "$0.15",
-   "free_on": "13/12",
+   "free_on": "14/12",
    "free_at": 1797184098,
    "phase": "blue",
    "blue_at": 1796579298,
