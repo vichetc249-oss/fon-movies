@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797116195,
+ "updated": 1797116413,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S556",
+   "title": "ប្រមាញ់មនុស្សអាក្រក់ បង្កើនថាមពល",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S556.jpg?v=1797116195",
+   "eps": 20,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "27/12",
+   "free_at": 1798325795,
+   "phase": "red",
+   "blue_at": 1797720995,
+   "rel": 1798325795,
+   "added": 1797116195,
+   "show": "S556",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 34,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S555",
    "title": "នាំកូនគេចពីការតាមចាប់ខ្លួន",
@@ -6563,7 +6599,7 @@
    "added": 1795704709,
    "show": "S56",
    "season": 0,
-   "views": 128,
+   "views": 129,
    "likes": 0,
    "comments": 0,
    "post": 82,
