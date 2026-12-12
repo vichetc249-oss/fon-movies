@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797052001,
+ "updated": 1797052128,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -52,6 +52,12 @@
      "eps": "37-54",
      "min": 31,
      "locked": false
+    },
+    {
+     "n": 4,
+     "eps": "55-71",
+     "min": 29,
+     "locked": true
     }
    ]
   },
@@ -218,7 +224,7 @@
    "added": 1797045083,
    "show": "S553",
    "season": 0,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "post": 136,
