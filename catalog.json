@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797051238,
+ "updated": 1797051355,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -170,7 +170,7 @@
    "added": 1797045083,
    "show": "S553",
    "season": 0,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "post": 136,
@@ -701,7 +701,7 @@
    "added": 1796870372,
    "show": "S536",
    "season": 2,
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "post": 122,
@@ -1839,16 +1839,16 @@
    "title": "កសាងទីក្រុងក្នុងសម័យចលាចល",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S537.jpg?v=1796444999",
    "eps": 79,
-   "free_eps": 60,
-   "price": "$0.15",
-   "free_on": "12/12",
-   "free_at": 1797051274,
-   "phase": "blue",
-   "blue_at": 1796446474,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797051274,
    "added": 1796444999,
    "show": "S537",
@@ -1881,7 +1881,7 @@
      "n": 4,
      "eps": "61-79",
      "min": 48,
-     "locked": true
+     "locked": false
     }
    ]
   },
