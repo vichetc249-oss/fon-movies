@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797051355,
+ "updated": 1797051729,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S555",
+   "title": "នាំកូនគេចពីការតាមចាប់ខ្លួន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S555.jpg?v=1797051107",
+   "eps": 71,
+   "free_eps": 18,
+   "price": "$0.15",
+   "free_on": "19/12",
+   "free_at": 1797655907,
+   "phase": "blue",
+   "blue_at": 1797051107,
+   "rel": 1797655907,
+   "added": 1797051107,
+   "show": "S555",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 33,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S554",
    "title": "ផ្ជាប់ស្នេហ៍ក្រោយបិទហ្គេម",
@@ -1730,7 +1766,7 @@
    "added": 1796509926,
    "show": "S43",
    "season": 8,
-   "views": 196,
+   "views": 198,
    "likes": 4,
    "comments": 0,
    "post": 122,
@@ -7451,7 +7487,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1336,
+   "views": 1337,
    "likes": 43,
    "comments": 0,
    "post": 74,
