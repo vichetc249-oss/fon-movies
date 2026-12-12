@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797047754,
+ "updated": 1797047818,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S45",
+   "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S45.jpg?v=1797047695",
+   "eps": 280,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "26/12",
+   "free_at": 1798257295,
+   "phase": "red",
+   "blue_at": 1797652495,
+   "rel": 1798257295,
+   "added": 1797047695,
+   "show": "S536",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 31,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S553",
    "title": "សូមទោសខ្ញុំទើបជាមេបក្សពិត",
@@ -1154,7 +1190,7 @@
    "added": 1796693321,
    "show": "S64",
    "season": 5,
-   "views": 179,
+   "views": 180,
    "likes": 2,
    "comments": 0,
    "post": 88,
