@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797048251,
+ "updated": 1797048634,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -63,6 +63,12 @@
      "n": 5,
      "eps": "81-100",
      "min": 26,
+     "locked": true
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 27,
      "locked": true
     }
    ]
@@ -146,7 +152,7 @@
    "added": 1796960962,
    "show": "S547",
    "season": 2,
-   "views": 48,
+   "views": 49,
    "likes": 1,
    "comments": 0,
    "post": 135,
@@ -212,7 +218,7 @@
    "added": 1796960084,
    "show": "S551",
    "season": 0,
-   "views": 31,
+   "views": 32,
    "likes": 1,
    "comments": 0,
    "post": 134,
@@ -1806,21 +1812,21 @@
    "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "modern",
    "cat": "modern",
    "poster": "posters/S536.jpg?v=1796441613",
    "eps": 115,
-   "free_eps": 77,
-   "price": "$0.15",
-   "free_on": "12/12",
-   "free_at": 1797048374,
-   "phase": "blue",
-   "blue_at": 1796443574,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797048374,
    "added": 1796441612,
    "show": "S536",
    "season": 1,
-   "views": 82,
+   "views": 83,
    "likes": 2,
    "comments": 0,
    "post": 120,
@@ -1854,7 +1860,7 @@
      "n": 5,
      "eps": "78-96",
      "min": 16,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -1863,16 +1869,16 @@
    "title": "ព្រះនាងដែរត្រូវនិរទេស តែមានលំហរទិព្វ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S535.jpg?v=1796431164",
    "eps": 181,
-   "free_eps": 140,
-   "price": "$0.15",
-   "free_on": "12/12",
-   "free_at": 1797048386,
-   "phase": "blue",
-   "blue_at": 1796443586,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797048386,
    "added": 1796431164,
    "show": "S535",
@@ -1929,19 +1935,19 @@
      "n": 8,
      "eps": "141-160",
      "min": 13,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 14,
-     "locked": true
+     "locked": false
     },
     {
      "n": 10,
      "eps": "181-181",
      "min": 1,
-     "locked": true
+     "locked": false
     }
    ]
   },
