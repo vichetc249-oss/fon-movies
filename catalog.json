@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797045083,
+ "updated": 1797045189,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S553",
+   "title": "សូមទោសខ្ញុំទើបជាមេបក្សពិត",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S553.jpg?v=1797045083",
+   "eps": 85,
+   "free_eps": 17,
+   "price": "$0.25",
+   "free_on": "26/12",
+   "free_at": 1798254683,
+   "phase": "red",
+   "blue_at": 1797649883,
+   "rel": 1798254683,
+   "added": 1797045083,
+   "show": "S553",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 23,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S552",
    "title": "និស្សិតក្រីក្រ អង្រួនរាជវាំង",
@@ -92,7 +128,7 @@
    "added": 1796960084,
    "show": "S551",
    "season": 0,
-   "views": 29,
+   "views": 30,
    "likes": 1,
    "comments": 0,
    "post": 134,
@@ -884,7 +920,7 @@
    "added": 1796701624,
    "show": "S542",
    "season": 0,
-   "views": 42,
+   "views": 43,
    "likes": 2,
    "comments": 0,
    "post": 128,
