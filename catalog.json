@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797049762,
+ "updated": 1797049903,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S554",
+   "title": "ផ្ជាប់ស្នេហ៍ក្រោយបិទហ្គេម",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S554.jpg?v=1797049762",
+   "eps": 60,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "19/12",
+   "free_at": 1797654562,
+   "phase": "blue",
+   "blue_at": 1797049762,
+   "rel": 1797654562,
+   "added": 1797049762,
+   "show": "S554",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 35,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S45",
    "title": "ធ្វើជំនួញឆ្លងពេលវេលា",
