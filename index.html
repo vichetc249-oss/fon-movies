@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="32830c0ae3">
+<meta name="pv" content="166910fd2e">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -392,8 +392,13 @@ function chatSend(e){
 const START = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || new URLSearchParams(location.search).get('s') || '').toUpperCase();
 const OPEN_SHARE = new URLSearchParams(location.search).get('share') === '1';
 // the list refreshes by itself: when the Mini App comes back on screen and every minute (new Parts show without reopening it)
+let LOADS = 0;
+function getCatalog(){                     // the site's copy; if it fails (site being updated / a picky browser): GitHub's copy
+  return fetch('catalog.json?v=' + Date.now()).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .catch(() => fetch('https://raw.githubusercontent.com/vichetc249-oss/fon-movies/main/catalog.json?v=' + Date.now()).then(r => r.json()));
+}
 function load(first){
-  return fetch('catalog.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  return getCatalog().then(d => {
     if (!first && d.updated === DATA.updated) return;
     DATA = d;
     if (first) {
@@ -407,7 +412,14 @@ function load(first){
       if (SHEET && $('#sheet').classList.contains('on') && DATA.series.find(x => x.code === SHEET)) sheet(SHEET);
     }
   })
-  .catch(() => { if (first) { $('#empty').hidden = false; $('#empty').textContent = 'មិនអាចទាញយកបញ្ជីរឿងបានទេ។ សូមសាកម្ដងទៀត។'; } });
+  .catch(e => {
+    console.log('load', e);
+    if (!first) return;
+    if (++LOADS < 4) { setTimeout(() => load(true), 1500 * LOADS); return; }      // try again by itself (3 times)
+    $('#empty').hidden = false;
+    $('#empty').innerHTML = 'មិនអាចទាញយកបញ្ជីរឿងបានទេ។ <a href="#" onclick="location.reload();return false" style="color:var(--gold2)">សាកម្ដងទៀត</a>'
+      + `<div style="font-size:11px;opacity:.5;margin-top:8px">${esc(String(e && e.message || e)).slice(0, 120)}</div>`;
+  });
 }
 load(true);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
