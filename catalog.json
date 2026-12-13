@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797124529,
+ "updated": 1797124772,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S39",
+   "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S39.jpg?v=1797124529",
+   "eps": 220,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "27/12",
+   "free_at": 1798334129,
+   "phase": "red",
+   "blue_at": 1797729329,
+   "rel": 1798334129,
+   "added": 1797124529,
+   "show": "S539",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 43,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S556",
    "title": "ប្រមាញ់មនុស្សអាក្រក់ បង្កើនថាមពល",
@@ -642,10 +678,7 @@
    "likes": 0,
    "comments": 0,
    "post": 132,
-   "badge": {
-    "c": "blue",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -6626,7 +6659,7 @@
    "added": 1795704709,
    "show": "S56",
    "season": 0,
-   "views": 132,
+   "views": 133,
    "likes": 0,
    "comments": 0,
    "post": 82,
