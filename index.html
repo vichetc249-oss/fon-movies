@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="2323f45c05">
+<meta name="pv" content="32830c0ae3">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -288,7 +288,8 @@ function base(){ return location.href.split(/[?#]/)[0].replace(/index\.html$/, '
 function share(code){
   const s = code && DATA.series.find(x => x.code === code);
   const page = s ? `${base()}s/${s.code}.html` : `${base()}s/app.html`;   // app.html: title + the poster wall in link previews
-  const url = pf => ME ? `${page}?r=${ME}_${pf}` : page;              // my own link per platform (🎁 VIP for new viewers)
+  const day = new Date().toISOString().slice(0, 10).replace(/-/g, '');   // a new link each day: Facebook fetches the picture fresh
+  const url = pf => `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // + my own id per platform (🎁 VIP for new viewers)
   const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
   const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
   const ways = [
