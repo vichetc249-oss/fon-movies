@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797168606,
+ "updated": 1797168701,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S310",
+   "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S310.jpg?v=1797168606",
+   "eps": 112,
+   "free_eps": 19,
+   "price": "$0.15",
+   "free_on": "20/12",
+   "free_at": 1797773406,
+   "phase": "blue",
+   "blue_at": 1797168606,
+   "rel": 1797773406,
+   "added": 1797168606,
+   "show": "S113",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 23,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S217",
    "title": "ចានទិព្វរុយអ៊ី",
@@ -1469,7 +1505,7 @@
    "added": 1796697121,
    "show": "S525",
    "season": 2,
-   "views": 286,
+   "views": 287,
    "likes": 5,
    "comments": 1,
    "post": 107,
