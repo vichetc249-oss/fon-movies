@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797124954,
+ "updated": 1797124978,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,10 +26,10 @@
    "added": 1797124529,
    "show": "S539",
    "season": 3,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 123,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
