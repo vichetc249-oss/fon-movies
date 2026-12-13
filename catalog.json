@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797134878,
+ "updated": 1797135191,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1875,16 +1875,16 @@
    "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S539.jpg?v=1796530304",
    "eps": 87,
-   "free_eps": 53,
-   "price": "$0.15",
-   "free_on": "13/12",
-   "free_at": 1797135104,
-   "phase": "blue",
-   "blue_at": 1796530304,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797135104,
    "added": 1796530304,
    "show": "S539",
@@ -1892,7 +1892,7 @@
    "views": 109,
    "likes": 1,
    "comments": 0,
-   "post": 123,
+   "post": 138,
    "badge": null,
    "parts": [
     {
@@ -1917,13 +1917,13 @@
      "n": 4,
      "eps": "54-70",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "71-87",
      "min": 30,
-     "locked": true
+     "locked": false
     }
    ]
   },
