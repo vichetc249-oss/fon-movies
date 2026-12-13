@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797167274,
+ "updated": 1797167438,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S217",
+   "title": "ចានទិព្វរុយអ៊ី",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S217.jpg?v=1797167209",
+   "eps": 94,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "27/12",
+   "free_at": 1798376809,
+   "phase": "red",
+   "blue_at": 1797772009,
+   "rel": 1798376809,
+   "added": 1797167209,
+   "show": "S550",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 50,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S39",
    "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
