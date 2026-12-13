@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="6c82b86291">
+<meta name="pv" content="2840c8f8f8">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -141,7 +141,13 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .talk{margin-top:10px;width:100%;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:12px;font:inherit;font-size:15px;cursor:pointer}
   .shr.top{position:absolute;right:14px;top:calc(14px + var(--top,0px));border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:10px;padding:6px 10px;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:inherit}
   .shr.top span{font-size:14px;color:var(--gold2)}
-  header .brand{padding-right:150px;min-height:36px}
+  header .brand{padding-right:240px;min-height:36px}
+  .hbtns{position:absolute;right:14px;top:calc(14px + var(--top,0px));display:flex;gap:6px}
+  .hbtns .shr.top{position:static;padding:6px 9px}
+  .shr.ct{background:#14532d;border-color:#16a34a;color:#fff;font-size:15px}.shr.ct span{color:#fff;font-weight:700}
+  #sorts{display:flex;gap:6px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
+  #sorts button{flex:none;border:1px solid var(--line);background:#160f11;color:var(--mut);padding:5px 12px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer}
+  #sorts button.on{background:#e8be5c;border-color:#e8be5c;color:#1b0f05;font-weight:700}
   .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .way{border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:13px;font:inherit;font-size:15px;cursor:pointer}
   .lnk{margin-top:12px;width:100%;box-sizing:border-box;background:#0d0a0b;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:13px}
@@ -157,7 +163,10 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 </head>
 <body>
 <header>
-  <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 Share = VIP</span></button>
+  <div class="hbtns">
+    <button class="shr top ct" onclick="openBot('contact')" aria-label="contact admin">📞<span>Admin</span></button>
+    <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP ឥតគិតថ្លៃ</span></button>
+  </div>
   <div class="brand"><div><b>FON App</b></div></div>
   <div id="chat"><div id="chatlist"><div class="cm sys">💬 ឆាត — Admin និង VIP</div></div>
     <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form>
@@ -165,6 +174,7 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     <form id="tickform" class="search" onsubmit="return false"><input id="tickin" placeholder="📢 ព័ត៌មានរត់ (ទុកទទេ = លាក់)" autocomplete="off" maxlength="500"><button class="send" id="ticksave" type="button" aria-label="save">✔</button></form></div>
   <input id="q" type="hidden" value="">
   <nav id="tabs"></nav>
+  <div id="sorts"></div>
 </header>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
 <div class="sheet" id="sheet"><div class="box" id="box"></div></div>
@@ -182,7 +192,12 @@ if (tg && tg.isVersionAtLeast && tg.isVersionAtLeast('8.0') && tg.requestFullscr
   try { tg.requestFullscreen(); } catch(e) {}
   topRoom();
 }
-let DATA = {series:[], tabs:{}}, TAB = 'all';
+let DATA = {series:[], tabs:{}}, TAB = 'all', SORT = 'all';
+const SORTS = [['all', '🔥 ទាំងអស់'], ['views', '👁 ចំនួនទស្សនា'], ['free', '🆓 មិនគិតថ្លៃ']];
+function sorts(){
+  $('#sorts').innerHTML = SORTS.map(([k, t]) => `<button class="${k === SORT ? 'on' : ''}" data-k="${k}">${t}</button>`).join('');
+  document.querySelectorAll('#sorts button').forEach(b => b.onclick = () => { SORT = b.dataset.k; sorts(); grid(); scrollTo(0, 0); });
+}
 const ORDER = ['all','ancient','modern'];
 const inTab = (s, t) => t === 'all' || (s.cat || s.tab) === t;   // 'all' = every movie (new seasons go on top by themselves)
 const $ = s => document.querySelector(s);
@@ -220,6 +235,7 @@ function tabs(){
   $('#tabs').innerHTML = ORDER.map(t => `<button class="${t===TAB?'on':''}" data-t="${t}">${
     t==='all'?'🎬 ':t==='ancient'?'🏯 ':'🏙 '}${esc(t==='all' ? 'ទាំងអស់' : (DATA.tabs[t]||t))}<span class="n">${n(t)}</span></button>`).join('');
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => { TAB = b.dataset.t; tabs(); grid(); scrollTo(0,0); });
+  sorts();
 }
 const showOf = s => s.show || s.code;
 const seasonsOf = s => DATA.series.filter(x => showOf(x) === showOf(s)).sort((a,b) => (a.season||0) - (b.season||0));
@@ -237,6 +253,11 @@ function grid(){
     if (s.badge && s.badge.c !== 'none') return {red: 0, blue: 1}[s.badge.c] ?? 2;
     return freshOf(s) ? 2 : 3; };
   const list = Object.values(best).sort((a,b) => (rank(a) - rank(b)) || (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
+  if (SORT === 'views') list.sort((a, b) => (total(b).views - total(a).views) || (b.added - a.added));     // most watched first
+  if (SORT === 'free') {                // only shows free to watch (no locked season), newest free first
+    const free = list.filter(s => !hotOf(s) && s.tab !== 'new');
+    list.length = 0; list.push(...free.sort((a, b) => ((b.rel || b.added) - (a.rel || a.added))));
+  }
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
     return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? (ph(h) === 'blue' ? ' blu' : '') : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
