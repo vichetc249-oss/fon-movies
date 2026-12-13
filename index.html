@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="2840c8f8f8">
+<meta name="pv" content="2323f45c05">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -145,9 +145,6 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .hbtns{position:absolute;right:14px;top:calc(14px + var(--top,0px));display:flex;gap:6px}
   .hbtns .shr.top{position:static;padding:6px 9px}
   .shr.ct{background:#14532d;border-color:#16a34a;color:#fff;font-size:15px}.shr.ct span{color:#fff;font-weight:700}
-  #sorts{display:flex;gap:6px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
-  #sorts button{flex:none;border:1px solid var(--line);background:#160f11;color:var(--mut);padding:5px 12px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer}
-  #sorts button.on{background:#e8be5c;border-color:#e8be5c;color:#1b0f05;font-weight:700}
   .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .way{border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:13px;font:inherit;font-size:15px;cursor:pointer}
   .lnk{margin-top:12px;width:100%;box-sizing:border-box;background:#0d0a0b;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:13px}
@@ -164,7 +161,7 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 <body>
 <header>
   <div class="hbtns">
-    <button class="shr top ct" onclick="openBot('contact')" aria-label="contact admin">📞<span>Admin</span></button>
+    <button class="shr top ct" onclick="openBot('contact')" aria-label="message the admin">💬<span>Admin</span></button>
     <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP ឥតគិតថ្លៃ</span></button>
   </div>
   <div class="brand"><div><b>FON App</b></div></div>
@@ -174,7 +171,6 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     <form id="tickform" class="search" onsubmit="return false"><input id="tickin" placeholder="📢 ព័ត៌មានរត់ (ទុកទទេ = លាក់)" autocomplete="off" maxlength="500"><button class="send" id="ticksave" type="button" aria-label="save">✔</button></form></div>
   <input id="q" type="hidden" value="">
   <nav id="tabs"></nav>
-  <div id="sorts"></div>
 </header>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
 <div class="sheet" id="sheet"><div class="box" id="box"></div></div>
@@ -193,11 +189,7 @@ if (tg && tg.isVersionAtLeast && tg.isVersionAtLeast('8.0') && tg.requestFullscr
   topRoom();
 }
 let DATA = {series:[], tabs:{}}, TAB = 'all', SORT = 'all';
-const SORTS = [['all', '🔥 ទាំងអស់'], ['views', '👁 ចំនួនទស្សនា'], ['free', '🆓 មិនគិតថ្លៃ']];
-function sorts(){
-  $('#sorts').innerHTML = SORTS.map(([k, t]) => `<button class="${k === SORT ? 'on' : ''}" data-k="${k}">${t}</button>`).join('');
-  document.querySelectorAll('#sorts button').forEach(b => b.onclick = () => { SORT = b.dataset.k; sorts(); grid(); scrollTo(0, 0); });
-}
+const SORTS = [['all', '🎬 ទាំងអស់'], ['views', '👁 ចំនួនទស្សនា'], ['free', '🆓 មិនគិតថ្លៃ']];   // the main tabs
 const ORDER = ['all','ancient','modern'];
 const inTab = (s, t) => t === 'all' || (s.cat || s.tab) === t;   // 'all' = every movie (new seasons go on top by themselves)
 const $ = s => document.querySelector(s);
@@ -229,13 +221,13 @@ function poster(s, cls){
   return s.poster ? `<img class="${cls||'poster'}" loading="lazy" src="${esc(s.poster)}" alt="">`
                   : `<div class="ph">${esc(s.title)}</div>`;
 }
-function tabs(){
-  const n = t => new Set(DATA.series.filter(s => inTab(s, t)).map(s => s.show || s.code)).size;   // shows, not seasons
-  if (!n(TAB)) TAB = 'all';
-  $('#tabs').innerHTML = ORDER.map(t => `<button class="${t===TAB?'on':''}" data-t="${t}">${
-    t==='all'?'🎬 ':t==='ancient'?'🏯 ':'🏙 '}${esc(t==='all' ? 'ទាំងអស់' : (DATA.tabs[t]||t))}<span class="n">${n(t)}</span></button>`).join('');
-  document.querySelectorAll('nav button').forEach(b => b.onclick = () => { TAB = b.dataset.t; tabs(); grid(); scrollTo(0,0); });
-  sorts();
+function tabs(){                          // the main tabs: all / most watched / free (every movie, sorted or filtered)
+  TAB = 'all';
+  const shows = list => new Set(list.map(s => s.show || s.code)).size;
+  const nFree = shows(DATA.series.filter(s => !hotOf(s) && s.tab !== 'new'));
+  $('#tabs').innerHTML = SORTS.map(([k, t]) => `<button class="${k === SORT ? 'on' : ''}" data-k="${k}">${t}${
+    k === 'all' ? `<span class="n">${shows(DATA.series)}</span>` : k === 'free' ? `<span class="n">${nFree}</span>` : ''}</button>`).join('');
+  document.querySelectorAll('nav button').forEach(b => b.onclick = () => { SORT = b.dataset.k; tabs(); grid(); scrollTo(0,0); });
 }
 const showOf = s => s.show || s.code;
 const seasonsOf = s => DATA.series.filter(x => showOf(x) === showOf(s)).sort((a,b) => (a.season||0) - (b.season||0));
