@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="166910fd2e">
+<meta name="pv" content="5bd092db87">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -224,7 +224,7 @@ function poster(s, cls){
 function tabs(){                          // the main tabs: all / most watched / free (every movie, sorted or filtered)
   TAB = 'all';
   const shows = list => new Set(list.map(s => s.show || s.code)).size;
-  const nFree = shows(DATA.series.filter(s => !hotOf(s) && s.tab !== 'new'));
+  const nFree = shows(DATA.series.filter(s => !locked(s)));        // shows with at least one free season
   $('#tabs').innerHTML = SORTS.map(([k, t]) => `<button class="${k === SORT ? 'on' : ''}" data-k="${k}">${t}${
     k === 'all' ? `<span class="n">${shows(DATA.series)}</span>` : k === 'free' ? `<span class="n">${nFree}</span>` : ''}</button>`).join('');
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => { SORT = b.dataset.k; tabs(); grid(); scrollTo(0,0); });
@@ -234,7 +234,8 @@ const seasonsOf = s => DATA.series.filter(x => showOf(x) === showOf(s)).sort((a,
 const sname = (s, i) => `រដូវកាលទី ${s.season || i + 1}`;
 function grid(){
   const q = $('#q').value.trim().toLowerCase();
-  const hits = DATA.series.filter(s => q ? (s.title+' '+s.title_en).toLowerCase().includes(q) : inTab(s, TAB));
+  const FREE = SORT === 'free' && !q;     // 🆓 tab: every show's newest FREE season (a newer season still paid is left out)
+  const hits = DATA.series.filter(s => (q ? (s.title+' '+s.title_en).toLowerCase().includes(q) : inTab(s, TAB)) && (!FREE || !locked(s)));
   const best = {};                       // one card per show: its newest season here
   hits.forEach(s => { const k = showOf(s); if (!best[k] || (s.season||0) > (best[k].season||0)) best[k] = s; });
   const hot = s => { const h = hotOf(s); return h ? h.added : 0; };
@@ -246,14 +247,16 @@ function grid(){
     return freshOf(s) ? 2 : 3; };
   const list = Object.values(best).sort((a,b) => (rank(a) - rank(b)) || (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   if (SORT === 'views') list.sort((a, b) => (total(b).views - total(a).views) || (b.added - a.added));     // most watched first
-  if (SORT === 'free') {                // only shows free to watch (no locked season), newest free first
-    const free = list.filter(s => !hotOf(s) && s.tab !== 'new');
-    list.length = 0; list.push(...free.sort((a, b) => ((b.rel || b.added) - (a.rel || a.added))));
-  }
+  if (FREE) list.sort((a, b) => ((b.rel || b.added) - (a.rel || a.added)));     // newest free first
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
+    if (FREE) return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${n > 1 || s.season > 1
+        ? `<div class="rel${ssn(s) ? '' : ' low'} grn">រដូវកាល ${khnum(s.season || seasonsOf(s).indexOf(s) + 1)}</div>` : ''}</div>
+      <span class="badge free">ឥតគិតថ្លៃ</span>
+      <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
+        s.eps ? s.eps+' ភាគ' : s.parts.length+' វីដេអូ'}</div>${(t => (t[0] || t[1]) ? `<div class="e st">${t[0]}${t[0] && t[1] ? ' · ' : ''}${t[1]}</div>` : '')([stats(total(s)), cmt(s, total(s).comments)])}</div></div>`;
     return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${(h => h && (h.season || n > 1) ? `<div class="rel${ssn(s) ? '' : ' low'}${h.tab === 'new' ? (ph(h) === 'blue' ? ' blu' : '') : ' grn'}">រដូវកាល ${khnum(h.season || seasonsOf(s).length)}</div>` : '')(hotOf(s) || freshOf(s))}</div>
-      ${(s.tab==='new' || hotOf(s)) ? `<span class="badge newb${ph(hotOf(s) || s) === 'blue' ? ' c-blue' : ''}">ថ្មី!</span>`
+      ${(s.tab==='new' || hotOf(s)) ? (isNew(hotOf(s) || s) ? `<span class="badge newb${ph(hotOf(s) || s) === 'blue' ? ' c-blue' : ''}">ថ្មី!</span>` : '')
         : s.badge ? (s.badge.c === 'none' ? '' : `<span class="badge newb${{green:' grn',red:'',gold:' c-gold',blue:' c-blue',purple:' c-purple'}[s.badge.c] || ''}">${esc(s.badge.t)}</span>`)
         : freshOf(s) ? `<span class="badge newb grn">ថ្មី!</span>` : `<span class="badge free">ឥតគិតថ្លៃ</span>`}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="e">${n > 1 ? n+' រដូវកាល · ' : (s.season ? sname(s,0)+' · ' : '')}${
@@ -267,6 +270,9 @@ const ssn = s => {                      // the seasons of the whole show on its 
 };
 const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
 const hotOf = s => seasonsOf(s).slice().reverse().find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
+const locked = x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now();        // this season is still paid
+const NEW_DAYS = 7;                     // "ថ្មី!" on a paid season: only its first 7 days (and never once it is free)
+const isNew = x => !!x && Date.now() - (x.rel || x.added) * 1000 < NEW_DAYS * 864e5;
 const FRESH_DAYS = 2;                   // every new upload released free (a new series OR a new season) shows the green "ថ្មី!" for this many days
 const FRESH_FROM = 1796058000;          // only seasons added from 01/12/2026 on (older ones never get the green mark)
 const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (a show's first one too) added in the last FRESH_DAYS days
