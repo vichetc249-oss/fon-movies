@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797211110,
+ "updated": 1797211279,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S83",
+   "title": "អ្នកប្រុសទី៤",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S83.jpg?v=1797211076",
+   "eps": 100,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "28/12",
+   "free_at": 1798420676,
+   "phase": "red",
+   "blue_at": 1797815876,
+   "rel": 1798420676,
+   "added": 1797211076,
+   "show": "S32",
+   "season": 8,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S310",
    "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
@@ -7973,7 +8009,7 @@
    "added": 1795597690,
    "show": "S7",
    "season": 1,
-   "views": 198,
+   "views": 199,
    "likes": 6,
    "comments": 0,
    "post": 74,
