@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797209297,
+ "updated": 1797209353,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -292,6 +292,42 @@
      "eps": "99-117",
      "min": 29,
      "locked": true
+    }
+   ]
+  },
+  {
+   "code": "S92",
+   "title": "មេជាងមេកានិច ឆ្លងភព",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S92.jpg?v=1797066762",
+   "eps": 176,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "26/12",
+   "free_at": 1798276362,
+   "phase": "red",
+   "blue_at": 1797671562,
+   "rel": 1798276362,
+   "added": 1797066762,
+   "show": "S43",
+   "season": 9,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 36,
+     "locked": false
     }
    ]
   },
