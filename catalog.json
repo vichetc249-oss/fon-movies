@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797219246,
+ "updated": 1797219850,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1929,16 +1929,16 @@
    "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S113.jpg?v=1796614790",
    "eps": 177,
-   "free_eps": 40,
-   "price": "$0.15",
-   "free_on": "14/12",
-   "free_at": 1797219590,
-   "phase": "blue",
-   "blue_at": 1796614790,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797219590,
    "added": 1796614790,
    "show": "S113",
@@ -1946,7 +1946,7 @@
    "views": 13,
    "likes": 0,
    "comments": 0,
-   "post": 125,
+   "post": 140,
    "badge": null,
    "parts": [
     {
@@ -1965,43 +1965,43 @@
      "n": 3,
      "eps": "41-60",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 19,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-177",
      "min": 15,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -8030,7 +8030,7 @@
    "added": 1795597690,
    "show": "S7",
    "season": 1,
-   "views": 206,
+   "views": 207,
    "likes": 6,
    "comments": 0,
    "post": 74,
