@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="b6c4588740">
+<meta name="pv" content="31c61e365f">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -197,8 +197,12 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 
 // 🎁 share = free VIP: my Telegram id (inside FON App) and the share link this person came by (?r=<sharer id>_<platform>)
 const ME = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.id) || 0;
+// opened by the bot link t.me/<bot>?startapp=... : "r<id>_<pf>" (the app shared), "<CODE>" (a series) or "<CODE>__r<id>_<pf>"
+const SP = String((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || '');
+const SP_REF = (SP.match(/(?:^|__)r(\d{4,15}_(?:fb|ms|tg|tt|ot))$/) || [])[1] || '';
+const SP_CODE = SP.replace(/(?:^|__)r\d{4,15}_(?:fb|ms|tg|tt|ot)$/, '');
 const REF = (() => {
-  let r = new URLSearchParams(location.search).get('r') || '';
+  let r = new URLSearchParams(location.search).get('r') || SP_REF;
   if (!/^\d{4,15}_(fb|ms|tg|tt|ot)$/.test(r)) r = '';
   try { if (r) localStorage.setItem('fon_ref', r); else r = localStorage.getItem('fon_ref') || ''; } catch (e) {}
   return r && r.split('_')[0] !== String(ME) ? r : '';
@@ -295,7 +299,9 @@ function share(code){
   const s = code && DATA.series.find(x => x.code === code);
   const page = s ? `${base()}s/${s.code}.html` : `${base()}s/app.html`;   // app.html: title + the poster wall in link previews
   const day = new Date().toISOString().slice(0, 10).replace(/-/g, '');   // a new link each day: Facebook fetches the picture fresh
-  const url = pf => `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // + my own id per platform (🎁 VIP for new viewers)
+  // the whole app: the bot's own Mini App link -- opens FON App in Telegram at once (no web page in between)
+  const url = pf => !s && DATA.bot ? `https://t.me/${DATA.bot}?startapp` + (ME ? `=r${ME}_${pf}` : '')
+    : `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // + my own id per platform (🎁 VIP for new viewers)
   const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
   const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
   const ways = [
@@ -395,7 +401,7 @@ function chatSend(e){
   else (tg && tg.showAlert) ? tg.showAlert('ឆាតកំពុងភ្ជាប់... សូមរង់ចាំបន្តិច') : alert('ឆាតកំពុងភ្ជាប់...');
   return false;
 }
-const START = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || new URLSearchParams(location.search).get('s') || '').toUpperCase();
+const START = (SP_CODE || new URLSearchParams(location.search).get('s') || '').toUpperCase();
 const OPEN_SHARE = new URLSearchParams(location.search).get('share') === '1';
 // the list refreshes by itself: when the Mini App comes back on screen and every minute (new Parts show without reopening it)
 let LOADS = 0;
