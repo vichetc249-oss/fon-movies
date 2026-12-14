@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797290634,
+ "updated": 1797291238,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -3822,16 +3822,16 @@
    "title": "អ្នកប្រុសទី៤",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S72.jpg?v=1796081472",
    "eps": 409,
-   "free_eps": 314,
-   "price": "$0.15",
-   "free_on": "14/12",
-   "free_at": 1797291072,
-   "phase": "blue",
-   "blue_at": 1796686272,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797291072,
    "added": 1796081472,
    "show": "S32",
@@ -3839,7 +3839,7 @@
    "views": 618,
    "likes": 4,
    "comments": 1,
-   "post": 73,
+   "post": 143,
    "badge": null,
    "parts": [
     {
@@ -3942,31 +3942,31 @@
      "n": 17,
      "eps": "315-333",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 18,
      "eps": "334-352",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 19,
      "eps": "353-371",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 20,
      "eps": "372-390",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 21,
      "eps": "391-409",
      "min": 19,
-     "locked": true
+     "locked": false
     }
    ]
   },
