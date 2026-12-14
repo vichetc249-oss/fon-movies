@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="5bd092db87">
+<meta name="pv" content="b6c4588740">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -91,7 +91,7 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     padding:0 4px;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px 0 0 #000,
     2px 0 0 #000,0 0 10px #ff7a00,0 0 18px #ff7a00,0 0 26px rgba(255,122,0,.7);pointer-events:none}
   .badge{position:absolute;top:6px;left:6px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--red);color:#fff}
-  .badge.free{background:#1f7a3a}
+  .badge.free{background:#16a34a;color:#fff;box-shadow:0 0 6px rgba(22,163,74,.7)}
   /* a new release: a bigger, pulsing "ថ្មី!" + the released season just above the season line (small, red, still) */
   .badge.newb{font-size:14px;font-weight:900;padding:3px 11px;border-radius:8px;background:linear-gradient(90deg,#b0001a,#ff2d3f,#b0001a);
     background-size:200% 100%;box-shadow:0 0 10px rgba(255,45,63,.8);animation:hotpulse 1.4s ease-in-out infinite,hotslide 3s linear infinite;
@@ -247,7 +247,7 @@ function grid(){
     return freshOf(s) ? 2 : 3; };
   const list = Object.values(best).sort((a,b) => (rank(a) - rank(b)) || (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   if (SORT === 'views') list.sort((a, b) => (total(b).views - total(a).views) || (b.added - a.added));     // most watched first
-  if (FREE) list.sort((a, b) => ((b.rel || b.added) - (a.rel || a.added)));     // newest free first
+  if (FREE) list.sort((a, b) => (total(b).views - total(a).views) || ((b.rel || b.added) - (a.rel || a.added)));   // most watched first
   $('#empty').hidden = list.length > 0;
   $('#grid').innerHTML = list.map(s => { const n = seasonsOf(s).length;
     if (FREE) return `<div class="card" data-c="${esc(s.code)}"><div class="pw">${poster(s)}${ssn(s)}${n > 1 || s.season > 1
