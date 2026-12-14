@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797221063,
+ "updated": 1797221667,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797211076,
    "show": "S32",
    "season": 8,
-   "views": 33,
+   "views": 34,
    "likes": 2,
    "comments": 1,
    "post": 73,
@@ -212,7 +212,7 @@
    "added": 1797124529,
    "show": "S539",
    "season": 3,
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -374,7 +374,7 @@
    "added": 1797066762,
    "show": "S43",
    "season": 9,
-   "views": 24,
+   "views": 25,
    "likes": 1,
    "comments": 0,
    "post": 133,
@@ -1034,7 +1034,7 @@
    "added": 1796950133,
    "show": "S548",
    "season": 0,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "post": 132,
@@ -1860,16 +1860,16 @@
    "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S213.jpg?v=1796616673",
    "eps": 122,
-   "free_eps": 80,
-   "price": "$0.15",
-   "free_on": "14/12",
-   "free_at": 1797221473,
-   "phase": "blue",
-   "blue_at": 1796616673,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797221473,
    "added": 1796616673,
    "show": "S113",
@@ -1877,7 +1877,7 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "post": 126,
+   "post": 141,
    "badge": null,
    "parts": [
     {
@@ -1908,19 +1908,19 @@
      "n": 5,
      "eps": "81-100",
      "min": 19,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 25,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-122",
      "min": 2,
-     "locked": true
+     "locked": false
     }
    ]
   },
