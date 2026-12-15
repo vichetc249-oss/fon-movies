@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797300667,
+ "updated": 1797300729,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S560",
+   "title": "ឆ្នាំងខបុរាណ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S560.jpg?v=1797300667",
+   "eps": 82,
+   "free_eps": 17,
+   "price": "$0.15",
+   "free_on": "22/12",
+   "free_at": 1797905467,
+   "phase": "blue",
+   "blue_at": 1797300667,
+   "rel": 1797905467,
+   "added": 1797300667,
+   "show": "S560",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 14,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S559",
    "title": "ពីកូនអត់ប្រយោជន៍ក្លាយជាកំពូលបណ្ឌិត",
@@ -3641,7 +3677,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 177,
+   "views": 178,
    "likes": 2,
    "comments": 0,
    "post": 103,
