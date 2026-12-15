@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797296400,
+ "updated": 1797296518,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -9,14 +9,14 @@
  "series": [
   {
    "code": "S557",
-   "title": "កាក់់មួយបង្កើនកំលាំងធាតុខ្ញុំមួយឆ្នាំ",
+   "title": "កាក់់ស្ពាន់មួយបង្កើនកំលាំងធាតុខ្ញុំមួយឆ្នាំ",
    "title_en": "",
    "intro": "",
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S557.jpg?v=1797296057",
    "eps": 180,
-   "free_eps": 60,
+   "free_eps": 80,
    "price": "$0.15",
    "free_on": "22/12",
    "free_at": 1797900857,
@@ -50,6 +50,12 @@
     {
      "n": 3,
      "eps": "41-60",
+     "min": 17,
+     "locked": false
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
      "min": 17,
      "locked": false
     }
@@ -8243,7 +8249,7 @@
    "added": 1795593621,
    "show": "S7",
    "season": 2,
-   "views": 281,
+   "views": 282,
    "likes": 6,
    "comments": 0,
    "post": 74,
