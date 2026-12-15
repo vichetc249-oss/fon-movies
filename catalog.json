@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797346256,
+ "updated": 1797346861,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797300667,
    "show": "S560",
    "season": 0,
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "post": 147,
@@ -86,7 +86,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 60,
+   "views": 61,
    "likes": 0,
    "comments": 0,
    "post": 146,
@@ -644,7 +644,7 @@
    "added": 1797066762,
    "show": "S43",
    "season": 9,
-   "views": 75,
+   "views": 76,
    "likes": 2,
    "comments": 0,
    "post": 133,
@@ -824,7 +824,7 @@
    "added": 1797047695,
    "show": "S536",
    "season": 4,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "post": 133,
@@ -3681,16 +3681,16 @@
    "title": "កំពូលខ្មាន់ធ្នូរ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S211.jpg?v=1796136890",
    "eps": 237,
-   "free_eps": 180,
-   "price": "$0.15",
-   "free_on": "15/12",
-   "free_at": 1797346490,
-   "phase": "blue",
-   "blue_at": 1796741690,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797346490,
    "added": 1796136890,
    "show": "S520",
@@ -3698,7 +3698,7 @@
    "views": 178,
    "likes": 2,
    "comments": 0,
-   "post": 103,
+   "post": 150,
    "badge": null,
    "parts": [
     {
@@ -3759,19 +3759,19 @@
      "n": 10,
      "eps": "181-199",
      "min": 14,
-     "locked": true
+     "locked": false
     },
     {
      "n": 11,
      "eps": "200-218",
      "min": 14,
-     "locked": true
+     "locked": false
     },
     {
      "n": 12,
      "eps": "219-237",
      "min": 14,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -8468,7 +8468,7 @@
    "added": 1795593621,
    "show": "S7",
    "season": 2,
-   "views": 301,
+   "views": 302,
    "likes": 7,
    "comments": 0,
    "post": 74,
