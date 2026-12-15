@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797299676,
+ "updated": 1797299805,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S559",
+   "title": "ពីកូនអត់ប្រយោជន៍ក្លាយជាកំពូលបណ្ឌិត",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S559.jpg?v=1797299676",
+   "eps": 142,
+   "free_eps": 18,
+   "price": "$0.25",
+   "free_on": "29/12",
+   "free_at": 1798509276,
+   "phase": "red",
+   "blue_at": 1797904476,
+   "rel": 1798509276,
+   "added": 1797299676,
+   "show": "S559",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-18",
+     "min": 27,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S558",
    "title": "ទាហ៊ានបាក់ទ័ពទាំង៧ពាន់នាក់",
@@ -8060,7 +8096,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1370,
+   "views": 1371,
    "likes": 45,
    "comments": 0,
    "post": 74,
