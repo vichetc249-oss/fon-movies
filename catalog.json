@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797301474,
+ "updated": 1797301988,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -86,7 +86,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "post": 146,
@@ -494,7 +494,7 @@
    "added": 1797124529,
    "show": "S539",
    "season": 3,
-   "views": 43,
+   "views": 44,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -1933,11 +1933,11 @@
    "cat": "ancient",
    "poster": "posters/S214.jpg?v=1796697121",
    "eps": 258,
-   "free_eps": 40,
-   "price": "$0.25",
+   "free_eps": 200,
+   "price": "$0.15",
    "free_on": "22/12",
    "free_at": 1797906721,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797301921,
    "rel": 1797906721,
    "added": 1796697121,
@@ -1965,49 +1965,49 @@
      "n": 3,
      "eps": "41-60",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 25,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 24,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 25,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 26,
-     "locked": true
+     "locked": false
     },
     {
      "n": 11,
@@ -3017,7 +3017,7 @@
    "added": 1796354445,
    "show": "S43",
    "season": 7,
-   "views": 112,
+   "views": 113,
    "likes": 4,
    "comments": 0,
    "post": 115,
@@ -8474,7 +8474,7 @@
    "added": 1795593621,
    "show": "S7",
    "season": 2,
-   "views": 287,
+   "views": 288,
    "likes": 6,
    "comments": 0,
    "post": 74,
