@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797299805,
+ "updated": 1797299931,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -40,6 +40,12 @@
      "eps": "1-18",
      "min": 27,
      "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "19-36",
+     "min": 22,
+     "locked": true
     }
    ]
   },
@@ -62,7 +68,7 @@
    "added": 1797297614,
    "show": "S558",
    "season": 0,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "post": 145,
@@ -2915,7 +2921,7 @@
    "added": 1796354445,
    "show": "S43",
    "season": 7,
-   "views": 111,
+   "views": 112,
    "likes": 4,
    "comments": 0,
    "post": 115,
