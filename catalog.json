@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797296074,
+ "updated": 1797296179,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S557",
+   "title": "កាក់ប្រាក់មួយបង្កើនកំលាំងធាតុខ្ញុំមួយឆ្នាំ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S557.jpg?v=1797296057",
+   "eps": 180,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "22/12",
+   "free_at": 1797900857,
+   "phase": "blue",
+   "blue_at": 1797296057,
+   "rel": 1797900857,
+   "added": 1797296057,
+   "show": "S557",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 19,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S83",
    "title": "អ្នកប្រុសទី៤",
