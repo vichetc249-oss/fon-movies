@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797309419,
+ "updated": 1797310023,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -86,7 +86,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "post": 146,
@@ -494,7 +494,7 @@
    "added": 1797124529,
    "show": "S539",
    "season": 3,
-   "views": 45,
+   "views": 46,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -3906,16 +3906,16 @@
    "title": "អធិរាជពិតប្រាកដ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S522.jpg?v=1796100383",
    "eps": 109,
-   "free_eps": 73,
-   "price": "$0.15",
-   "free_on": "15/12",
-   "free_at": 1797309983,
-   "phase": "blue",
-   "blue_at": 1796705183,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797309983,
    "added": 1796100383,
    "show": "S518",
@@ -3923,7 +3923,7 @@
    "views": 141,
    "likes": 0,
    "comments": 0,
-   "post": 103,
+   "post": 149,
    "badge": null,
    "parts": [
     {
@@ -3954,13 +3954,13 @@
      "n": 5,
      "eps": "74-91",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "92-109",
      "min": 21,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -4115,7 +4115,7 @@
    "added": 1796081472,
    "show": "S32",
    "season": 7,
-   "views": 628,
+   "views": 629,
    "likes": 4,
    "comments": 0,
    "post": 143,
