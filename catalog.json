@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797297956,
+ "updated": 1797298131,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S558.jpg?v=1797297614",
    "eps": 100,
-   "free_eps": 40,
+   "free_eps": 60,
    "price": "$0.15",
    "free_on": "22/12",
    "free_at": 1797902414,
@@ -46,6 +46,12 @@
      "eps": "21-40",
      "min": 29,
      "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 25,
+     "locked": false
     }
    ]
   },
@@ -68,7 +74,7 @@
    "added": 1797296057,
    "show": "S557",
    "season": 0,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "post": 126,
@@ -1882,11 +1888,11 @@
    "cat": "ancient",
    "poster": "posters/S541.jpg?v=1796693321",
    "eps": 212,
-   "free_eps": 40,
-   "price": "$0.25",
+   "free_eps": 160,
+   "price": "$0.15",
    "free_on": "22/12",
    "free_at": 1797902921,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797298121,
    "rel": 1797902921,
    "added": 1796693321,
@@ -1914,37 +1920,37 @@
      "n": 3,
      "eps": "41-60",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 16,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
@@ -8318,7 +8324,7 @@
    "added": 1795593621,
    "show": "S7",
    "season": 2,
-   "views": 283,
+   "views": 284,
    "likes": 6,
    "comments": 0,
    "post": 74,
