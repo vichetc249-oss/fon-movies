@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797440807,
+ "updated": 1797440928,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -15,7 +15,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S115.jpg?v=1797439586",
-   "eps": 320,
+   "eps": 340,
    "free_eps": 40,
    "price": "$0.15",
    "free_on": "23/12",
@@ -26,7 +26,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -130,6 +130,12 @@
      "eps": "301-320",
      "min": 18,
      "locked": true
+    },
+    {
+     "n": 17,
+     "eps": "321-340",
+     "min": 18,
+     "locked": true
     }
    ]
   },
@@ -206,7 +212,7 @@
    "added": 1797407444,
    "show": "S561",
    "season": 0,
-   "views": 67,
+   "views": 69,
    "likes": 3,
    "comments": 0,
    "post": 155,
