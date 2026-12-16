@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797414491,
+ "updated": 1797415095,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797407444,
    "show": "S561",
    "season": 0,
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 0,
    "post": 155,
@@ -557,7 +557,7 @@
    "added": 1797124529,
    "show": "S539",
    "season": 3,
-   "views": 63,
+   "views": 64,
    "likes": 0,
    "comments": 0,
    "post": 123,
@@ -1620,16 +1620,16 @@
    "title": "តួអង្គអាក្រក់ទាំងអស់គឺជាកូនរបស់ខ្ញុំ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "modern",
    "cat": "modern",
    "poster": "posters/S215.jpg?v=1796804755",
    "eps": 148,
-   "free_eps": 112,
-   "price": "$0.15",
-   "free_on": "16/12",
-   "free_at": 1797414864,
-   "phase": "blue",
-   "blue_at": 1796810064,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797414864,
    "added": 1796804755,
    "show": "S63",
@@ -1637,7 +1637,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "post": 127,
+   "post": 156,
    "badge": null,
    "parts": [
     {
@@ -1680,13 +1680,13 @@
      "n": 7,
      "eps": "113-130",
      "min": 24,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "131-148",
      "min": 22,
-     "locked": true
+     "locked": false
     }
    ]
   },
