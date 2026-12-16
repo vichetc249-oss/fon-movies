@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797403023,
+ "updated": 1797403626,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -86,7 +86,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 85,
+   "views": 86,
    "likes": 0,
    "comments": 0,
    "post": 146,
@@ -1623,16 +1623,16 @@
    "title": "ឫសគល់អាថ៌កំបាំង",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S546.jpg?v=1796798389",
    "eps": 35,
-   "free_eps": 18,
-   "price": "$0.15",
-   "free_on": "16/12",
-   "free_at": 1797403189,
-   "phase": "blue",
-   "blue_at": 1796798389,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797403189,
    "added": 1796798389,
    "show": "S546",
@@ -1640,7 +1640,7 @@
    "views": 25,
    "likes": 0,
    "comments": 0,
-   "post": 131,
+   "post": 154,
    "badge": null,
    "parts": [
     {
@@ -1653,7 +1653,7 @@
      "n": 2,
      "eps": "19-35",
      "min": 11,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -3689,7 +3689,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 179,
+   "views": 180,
    "likes": 2,
    "comments": 0,
    "post": 150,
