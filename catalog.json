@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797407549,
+ "updated": 1797407727,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S561",
+   "title": "ឆ្លងភពមករាជវង្សថាង ជាមួយមហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S561.jpg?v=1797407444",
+   "eps": 131,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "30/12",
+   "free_at": 1798617044,
+   "phase": "red",
+   "blue_at": 1798012244,
+   "rel": 1798617044,
+   "added": 1797407444,
+   "show": "S561",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 24,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S560",
    "title": "ឆ្នាំងខបុរាណ",
