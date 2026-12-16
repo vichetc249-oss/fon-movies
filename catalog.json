@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797382485,
+ "updated": 1797383089,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1761,16 +1761,16 @@
    "title": "ចុះពីភ្នំមកការពារគ្រួសារ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "modern",
    "cat": "modern",
    "poster": "posters/S543.jpg?v=1796778005",
    "eps": 61,
-   "free_eps": 46,
-   "price": "$0.15",
-   "free_on": "16/12",
-   "free_at": 1797382805,
-   "phase": "blue",
-   "blue_at": 1796778005,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797382805,
    "added": 1796778005,
    "show": "S543",
@@ -1778,7 +1778,7 @@
    "views": 22,
    "likes": 0,
    "comments": 0,
-   "post": 129,
+   "post": 151,
    "badge": null,
    "parts": [
     {
@@ -1803,7 +1803,7 @@
      "n": 4,
      "eps": "47-61",
      "min": 16,
-     "locked": true
+     "locked": false
     }
    ]
   },
