@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797435745,
+ "updated": 1797435827,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S562.jpg?v=1797435502",
    "eps": 64,
-   "free_eps": 32,
+   "free_eps": 48,
    "price": "$0.15",
    "free_on": "23/12",
    "free_at": 1798040302,
@@ -45,6 +45,12 @@
      "n": 2,
      "eps": "17-32",
      "min": 11,
+     "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "33-48",
+     "min": 10,
      "locked": false
     }
    ]
