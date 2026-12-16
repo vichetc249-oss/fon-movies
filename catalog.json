@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797401811,
+ "updated": 1797402418,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -86,7 +86,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 84,
+   "views": 85,
    "likes": 0,
    "comments": 0,
    "post": 146,
@@ -1662,16 +1662,16 @@
    "title": "ខ្ញុំជាព្រះអង្គរម្ចាស់រាជានុសិទ្ធិ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S545.jpg?v=1796797587",
    "eps": 56,
-   "free_eps": 38,
-   "price": "$0.15",
-   "free_on": "16/12",
-   "free_at": 1797402387,
-   "phase": "blue",
-   "blue_at": 1796797587,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797402387,
    "added": 1796797587,
    "show": "S545",
@@ -1679,7 +1679,7 @@
    "views": 20,
    "likes": 0,
    "comments": 0,
-   "post": 127,
+   "post": 153,
    "badge": null,
    "parts": [
     {
@@ -1698,7 +1698,7 @@
      "n": 3,
      "eps": "39-56",
      "min": 22,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -2036,7 +2036,7 @@
    "added": 1796693321,
    "show": "S64",
    "season": 5,
-   "views": 230,
+   "views": 231,
    "likes": 4,
    "comments": 0,
    "post": 88,
@@ -3689,7 +3689,7 @@
    "added": 1796136890,
    "show": "S520",
    "season": 2,
-   "views": 178,
+   "views": 179,
    "likes": 2,
    "comments": 0,
    "post": 150,
