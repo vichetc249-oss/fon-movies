@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797490401,
+ "updated": 1797490535,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S563",
+   "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S563.jpg?v=1797490401",
+   "eps": 191,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "31/12",
+   "free_at": 1798700001,
+   "phase": "red",
+   "blue_at": 1798095201,
+   "rel": 1798700001,
+   "added": 1797490401,
+   "show": "S563",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 30,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S115",
    "title": "ត្រឡប់ទៅឆ្នាំ1977វិញ៖ ចាប់ផ្ដើមពីកាំភ្លើងបរបាញ់",
@@ -1673,7 +1709,7 @@
    "added": 1796950133,
    "show": "S548",
    "season": 0,
-   "views": 35,
+   "views": 36,
    "likes": 0,
    "comments": 0,
    "post": 132,
