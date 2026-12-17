@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797507601,
+ "updated": 1797507740,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -23,7 +23,7 @@
    "phase": "red",
    "blue_at": 1798111520,
    "rel": 1798716320,
-   "added": 1797506720,
+   "added": 1797507740,
    "show": "S563",
    "season": 2,
    "views": 1,
@@ -75,6 +75,12 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-157",
+     "min": 21,
      "locked": true
     }
    ]
