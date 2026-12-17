@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797478259,
+ "updated": 1797478864,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 64,
+   "views": 65,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -1738,11 +1738,11 @@
    "cat": "ancient",
    "poster": "posters/S547.jpg?v=1796873712",
    "eps": 150,
-   "free_eps": 19,
-   "price": "$0.25",
+   "free_eps": 114,
+   "price": "$0.15",
    "free_on": "24/12",
    "free_at": 1798083312,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797478512,
    "rel": 1798083312,
    "added": 1796873712,
@@ -1764,31 +1764,31 @@
      "n": 2,
      "eps": "20-38",
      "min": 31,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "58-76",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "77-95",
      "min": 27,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "96-114",
      "min": 25,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
@@ -3489,16 +3489,16 @@
    "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S112.jpg?v=1796269122",
    "eps": 159,
-   "free_eps": 120,
-   "price": "$0.15",
-   "free_on": "17/12",
-   "free_at": 1797478722,
-   "phase": "blue",
-   "blue_at": 1796873922,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797478722,
    "added": 1796269122,
    "show": "S530",
@@ -3506,7 +3506,7 @@
    "views": 76,
    "likes": 0,
    "comments": 0,
-   "post": 113,
+   "post": 160,
    "badge": null,
    "parts": [
     {
@@ -3549,13 +3549,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-159",
      "min": 19,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -5207,7 +5207,7 @@
    "added": 1795907358,
    "show": "S19",
    "season": 1,
-   "views": 87,
+   "views": 88,
    "likes": 1,
    "comments": 0,
    "post": 102,
