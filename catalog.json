@@ -1,12 +1,90 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797505493,
+ "updated": 1797505545,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S83",
+   "title": "អ្នកប្រុសទី៤",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S83.jpg?v=1797211076",
+   "eps": 160,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "28/12",
+   "free_at": 1798420676,
+   "phase": "red",
+   "blue_at": 1797815876,
+   "rel": 1798420676,
+   "added": 1797505545,
+   "show": "S32",
+   "season": 8,
+   "views": 135,
+   "likes": 7,
+   "comments": 1,
+   "post": 73,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 28,
+     "locked": true
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 26,
+     "locked": true
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 27,
+     "locked": true
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 28,
+     "locked": true
+    }
+   ]
+  },
   {
    "code": "S563",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
@@ -759,84 +837,6 @@
      "n": 9,
      "eps": "161-180",
      "min": 17,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S83",
-   "title": "អ្នកប្រុសទី៤",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S83.jpg?v=1797211076",
-   "eps": 160,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "28/12",
-   "free_at": 1798420676,
-   "phase": "red",
-   "blue_at": 1797815876,
-   "rel": 1798420676,
-   "added": 1797211076,
-   "show": "S32",
-   "season": 8,
-   "views": 135,
-   "likes": 7,
-   "comments": 1,
-   "post": 73,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 27,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 28,
-     "locked": true
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 26,
-     "locked": true
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 27,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 28,
      "locked": true
     }
    ]
