@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797506233,
+ "updated": 1797506274,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -8,13 +8,91 @@
  },
  "series": [
   {
+   "code": "S83",
+   "title": "អ្នកប្រុសទី៤",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S83.jpg?v=1797211076",
+   "eps": 160,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "28/12",
+   "free_at": 1798420676,
+   "phase": "red",
+   "blue_at": 1797815876,
+   "rel": 1798420676,
+   "added": 1797505545,
+   "show": "S32",
+   "season": 8,
+   "views": 135,
+   "likes": 7,
+   "comments": 1,
+   "post": 73,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 28,
+     "locked": true
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 26,
+     "locked": true
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 27,
+     "locked": true
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 25,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 28,
+     "locked": true
+    }
+   ]
+  },
+  {
    "code": "S563",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
    "title_en": "",
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S563.jpg?v=0",
+   "poster": "posters/S563.jpg?v=1797490401",
    "eps": 191,
    "free_eps": 39,
    "price": "$0.25",
@@ -26,7 +104,7 @@
    "added": 1797490401,
    "show": "S563",
    "season": 0,
-   "views": 20,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "post": 161,
@@ -104,7 +182,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S115.jpg?v=0",
+   "poster": "posters/S115.jpg?v=1797439586",
    "eps": 793,
    "free_eps": 40,
    "price": "$0.15",
@@ -116,7 +194,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 94,
+   "views": 93,
    "likes": 1,
    "comments": 0,
    "post": 158,
@@ -374,7 +452,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S562.jpg?v=0",
+   "poster": "posters/S562.jpg?v=1797435502",
    "eps": 64,
    "free_eps": 48,
    "price": "$0.15",
@@ -428,7 +506,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S561.jpg?v=0",
+   "poster": "posters/S561.jpg?v=1797407444",
    "eps": 131,
    "free_eps": 20,
    "price": "$0.25",
@@ -500,7 +578,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S560.jpg?v=0",
+   "poster": "posters/S560.jpg?v=1797300667",
    "eps": 82,
    "free_eps": 50,
    "price": "$0.15",
@@ -557,7 +635,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S559.jpg?v=0",
+   "poster": "posters/S559.jpg?v=1797299676",
    "eps": 142,
    "free_eps": 18,
    "price": "$0.25",
@@ -632,7 +710,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S558.jpg?v=0",
+   "poster": "posters/S558.jpg?v=1797297614",
    "eps": 100,
    "free_eps": 80,
    "price": "$0.15",
@@ -689,7 +767,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S557.jpg?v=0",
+   "poster": "posters/S557.jpg?v=1797296057",
    "eps": 180,
    "free_eps": 140,
    "price": "$0.15",
@@ -759,84 +837,6 @@
      "n": 9,
      "eps": "161-180",
      "min": 17,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S83",
-   "title": "អ្នកប្រុសទី៤",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S83.jpg?v=0",
-   "eps": 160,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "28/12",
-   "free_at": 1798420676,
-   "phase": "red",
-   "blue_at": 1797815876,
-   "rel": 1798420676,
-   "added": 1797211076,
-   "show": "S32",
-   "season": 8,
-   "views": 135,
-   "likes": 7,
-   "comments": 1,
-   "post": 73,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 27,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 28,
-     "locked": true
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 26,
-     "locked": true
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 27,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 25,
-     "locked": true
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 28,
      "locked": true
     }
    ]
@@ -1065,7 +1065,7 @@
    "eps": 117,
    "free_eps": 40,
    "price": "$0.25",
-   "free_on": "26/12",
+   "free_on": "27/12",
    "free_at": 1798325795,
    "phase": "red",
    "blue_at": 1797720995,
@@ -2693,7 +2693,7 @@
    "added": 1796614790,
    "show": "S113",
    "season": 1,
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "post": 140,
@@ -2955,7 +2955,7 @@
    "eps": 131,
    "free_eps": 95,
    "price": "$0.15",
-   "free_on": "19/12",
+   "free_on": "20/12",
    "free_at": 1797719526,
    "phase": "blue",
    "blue_at": 1797114726,
@@ -5057,7 +5057,7 @@
    "added": 1795916111,
    "show": "S19",
    "season": 4,
-   "views": 182,
+   "views": 183,
    "likes": 1,
    "comments": 0,
    "post": 102,
