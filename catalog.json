@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797476446,
+ "updated": 1797477051,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 60,
+   "views": 61,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -3503,7 +3503,7 @@
    "added": 1796269122,
    "show": "S530",
    "season": 2,
-   "views": 75,
+   "views": 76,
    "likes": 0,
    "comments": 0,
    "post": 113,
@@ -3564,16 +3564,16 @@
    "title": "ខ្ញុំមានវត្ថុទិព្វលំហរ ធនធានគ្មានដែនកំណត់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S530.jpg?v=1796267011",
    "eps": 151,
-   "free_eps": 120,
-   "price": "$0.15",
-   "free_on": "17/12",
-   "free_at": 1797476611,
-   "phase": "blue",
-   "blue_at": 1796871811,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797476611,
    "added": 1796267011,
    "show": "S530",
@@ -3581,7 +3581,7 @@
    "views": 49,
    "likes": 2,
    "comments": 0,
-   "post": 112,
+   "post": 159,
    "badge": null,
    "parts": [
     {
@@ -3624,13 +3624,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-151",
      "min": 11,
-     "locked": true
+     "locked": false
     }
    ]
   },
