@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797474635,
+ "updated": 1797475239,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 58,
+   "views": 59,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -1813,11 +1813,11 @@
    "cat": "modern",
    "poster": "posters/S216.jpg?v=1796870372",
    "eps": 318,
-   "free_eps": 60,
-   "price": "$0.25",
+   "free_eps": 240,
+   "price": "$0.15",
    "free_on": "24/12",
    "free_at": 1798079972,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797475172,
    "rel": 1798079972,
    "added": 1796870372,
@@ -1851,55 +1851,55 @@
      "n": 4,
      "eps": "61-80",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 19,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 12,
      "eps": "221-240",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 13,
