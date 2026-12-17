@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797506880,
+ "updated": 1797506890,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S218",
+   "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S218.jpg?v=1797506720",
+   "eps": 157,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "31/12",
+   "free_at": 1798716320,
+   "phase": "red",
+   "blue_at": 1798111520,
+   "rel": 1798716320,
+   "added": 1797506720,
+   "show": "S563",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S83",
    "title": "អ្នកប្រុសទី៤",
