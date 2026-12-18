@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797585727,
+ "updated": 1797585815,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -57,6 +57,12 @@
      "n": 4,
      "eps": "61-80",
      "min": 21,
+     "locked": true
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 20,
      "locked": true
     }
    ]
@@ -9263,7 +9269,7 @@
    "added": 1795588729,
    "show": "S32",
    "season": 6,
-   "views": 486,
+   "views": 487,
    "likes": 9,
    "comments": 1,
    "post": 73,
