@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797582253,
+ "updated": 1797582294,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S564",
+   "title": "ឃ្លោកប្រឆាំងមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S564.jpg?v=1797580815",
+   "eps": 144,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "01/01",
+   "free_at": 1798790415,
+   "phase": "red",
+   "blue_at": 1798185615,
+   "rel": 1798790415,
+   "added": 1797580815,
+   "show": "S64",
+   "season": 6,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 29,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S218",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
