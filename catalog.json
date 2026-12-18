@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797555414,
+ "updated": 1797556019,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797507740,
    "show": "S563",
    "season": 2,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "post": 161,
@@ -104,7 +104,7 @@
    "added": 1797490401,
    "show": "S563",
    "season": 0,
-   "views": 48,
+   "views": 50,
    "likes": 1,
    "comments": 0,
    "post": 161,
@@ -1803,16 +1803,16 @@
    "title": "ម្ជុលប្រាក់សង្គ្រោះជិវិត ប្តូរយកប្រាក់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S549.jpg?v=1796951080",
    "eps": 46,
-   "free_eps": 31,
-   "price": "$0.15",
-   "free_on": "18/12",
-   "free_at": 1797555880,
-   "phase": "blue",
-   "blue_at": 1796951080,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797555880,
    "added": 1796951080,
    "show": "S549",
@@ -1820,7 +1820,7 @@
    "views": 8,
    "likes": 0,
    "comments": 0,
-   "post": 132,
+   "post": 164,
    "badge": null,
    "parts": [
     {
@@ -1839,7 +1839,7 @@
      "n": 3,
      "eps": "32-46",
      "min": 14,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -4028,7 +4028,7 @@
    "added": 1796189779,
    "show": "S525",
    "season": 1,
-   "views": 269,
+   "views": 270,
    "likes": 10,
    "comments": 1,
    "post": 107,
