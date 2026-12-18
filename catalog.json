@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797566848,
+ "updated": 1797567452,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -938,7 +938,7 @@
    "added": 1797168606,
    "show": "S113",
    "season": 3,
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "post": 126,
@@ -1559,7 +1559,7 @@
    "added": 1796960962,
    "show": "S547",
    "season": 2,
-   "views": 107,
+   "views": 108,
    "likes": 2,
    "comments": 8,
    "post": 135,
@@ -1862,7 +1862,7 @@
    "added": 1796950133,
    "show": "S548",
    "season": 0,
-   "views": 43,
+   "views": 44,
    "likes": 0,
    "comments": 0,
    "post": 163,
@@ -3483,16 +3483,16 @@
    "title": "ប្រពន្ធល្អ ជួយអោយប្តីថ្កុំថ្កើន",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S532.jpg?v=1796357357",
    "eps": 165,
-   "free_eps": 129,
-   "price": "$0.15",
-   "free_on": "18/12",
-   "free_at": 1797566957,
-   "phase": "blue",
-   "blue_at": 1796962157,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797566957,
    "added": 1796357357,
    "show": "S532",
@@ -3500,7 +3500,7 @@
    "views": 76,
    "likes": 3,
    "comments": 0,
-   "post": 109,
+   "post": 166,
    "badge": null,
    "parts": [
     {
@@ -3549,13 +3549,13 @@
      "n": 8,
      "eps": "130-147",
      "min": 26,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "148-165",
      "min": 24,
-     "locked": true
+     "locked": false
     }
    ]
   },
