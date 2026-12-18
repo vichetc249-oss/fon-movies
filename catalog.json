@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797563682,
+ "updated": 1797564434,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -104,7 +104,7 @@
    "added": 1797490401,
    "show": "S563",
    "season": 0,
-   "views": 71,
+   "views": 73,
    "likes": 1,
    "comments": 0,
    "post": 161,
@@ -860,7 +860,7 @@
    "added": 1797211076,
    "show": "S32",
    "season": 8,
-   "views": 161,
+   "views": 162,
    "likes": 7,
    "comments": 1,
    "post": 73,
@@ -938,7 +938,7 @@
    "added": 1797168606,
    "show": "S113",
    "season": 3,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "post": 126,
@@ -3564,16 +3564,16 @@
    "title": "មេជាងមេកានិច ឆ្លងភព",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S73.jpg?v=1796354445",
    "eps": 115,
-   "free_eps": 80,
-   "price": "$0.15",
-   "free_on": "18/12",
-   "free_at": 1797564045,
-   "phase": "blue",
-   "blue_at": 1796959245,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797564045,
    "added": 1796354445,
    "show": "S43",
@@ -3581,7 +3581,7 @@
    "views": 123,
    "likes": 5,
    "comments": 0,
-   "post": 115,
+   "post": 165,
    "badge": null,
    "parts": [
     {
@@ -3612,13 +3612,13 @@
      "n": 5,
      "eps": "81-100",
      "min": 31,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-115",
      "min": 19,
-     "locked": true
+     "locked": false
     }
    ]
   },
