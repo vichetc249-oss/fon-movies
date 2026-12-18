@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797565641,
+ "updated": 1797566245,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -104,7 +104,7 @@
    "added": 1797490401,
    "show": "S563",
    "season": 0,
-   "views": 73,
+   "views": 74,
    "likes": 1,
    "comments": 0,
    "post": 161,
@@ -194,7 +194,7 @@
    "added": 1797439586,
    "show": "S115",
    "season": 1,
-   "views": 132,
+   "views": 133,
    "likes": 1,
    "comments": 0,
    "post": 158,
@@ -518,7 +518,7 @@
    "added": 1797407444,
    "show": "S561",
    "season": 0,
-   "views": 91,
+   "views": 92,
    "likes": 4,
    "comments": 0,
    "post": 162,
@@ -722,7 +722,7 @@
    "added": 1797297614,
    "show": "S558",
    "season": 0,
-   "views": 78,
+   "views": 79,
    "likes": 3,
    "comments": 0,
    "post": 145,
@@ -938,7 +938,7 @@
    "added": 1797168606,
    "show": "S113",
    "season": 3,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "post": 126,
@@ -1549,11 +1549,11 @@
    "cat": "ancient",
    "poster": "posters/S552.jpg?v=1796960962",
    "eps": 104,
-   "free_eps": 18,
-   "price": "$0.25",
+   "free_eps": 70,
+   "price": "$0.15",
    "free_on": "25/12",
    "free_at": 1798170562,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797565762,
    "rel": 1798170562,
    "added": 1796960962,
@@ -1575,19 +1575,19 @@
      "n": 2,
      "eps": "19-36",
      "min": 27,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "37-53",
      "min": 24,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "54-70",
      "min": 27,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
@@ -3041,7 +3041,7 @@
    "added": 1796509926,
    "show": "S43",
    "season": 8,
-   "views": 227,
+   "views": 228,
    "likes": 6,
    "comments": 0,
    "post": 122,
