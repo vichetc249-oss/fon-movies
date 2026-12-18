@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797554810,
+ "updated": 1797555414,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -860,7 +860,7 @@
    "added": 1797211076,
    "show": "S32",
    "season": 8,
-   "views": 148,
+   "views": 149,
    "likes": 7,
    "comments": 1,
    "post": 73,
@@ -1848,16 +1848,16 @@
    "title": "តស៊ូកំដរឪពុក ដើម្បីក្លាយជាអ្នកគ្រប់គ្រងគ្រួសារ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S548.jpg?v=1796950133",
    "eps": 150,
-   "free_eps": 114,
-   "price": "$0.15",
-   "free_on": "18/12",
-   "free_at": 1797554933,
-   "phase": "blue",
-   "blue_at": 1796950133,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797554933,
    "added": 1796950133,
    "show": "S548",
@@ -1865,7 +1865,7 @@
    "views": 43,
    "likes": 0,
    "comments": 0,
-   "post": 132,
+   "post": 163,
    "badge": null,
    "parts": [
     {
@@ -1908,13 +1908,13 @@
      "n": 7,
      "eps": "115-132",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "133-150",
      "min": 21,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -2852,7 +2852,7 @@
    "added": 1796607379,
    "show": "S539",
    "season": 2,
-   "views": 109,
+   "views": 110,
    "likes": 1,
    "comments": 0,
    "post": 123,
