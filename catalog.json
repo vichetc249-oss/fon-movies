@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797622931,
+ "updated": 1797623036,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S566",
+   "title": "ឆ្លងភពមករាជវង្សថាង ជាមួយមហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S566.jpg?v=1797622870",
+   "eps": 108,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "02/01",
+   "free_at": 1798832470,
+   "phase": "red",
+   "blue_at": 1798227670,
+   "rel": 1798832470,
+   "added": 1797622870,
+   "show": "S561",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 28,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S311",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
