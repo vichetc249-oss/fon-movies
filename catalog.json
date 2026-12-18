@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797588377,
+ "updated": 1797588520,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S565",
+   "title": "ឃ្លោកប្រឆាំងមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S565.jpg?v=1797588361",
+   "eps": 144,
+   "free_eps": 29,
+   "price": "$0.25",
+   "free_on": "01/01",
+   "free_at": 1798797961,
+   "phase": "red",
+   "blue_at": 1798193161,
+   "rel": 1798797961,
+   "added": 1797588361,
+   "show": "S64",
+   "season": 6,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 19,
+     "locked": true
+    }
+   ]
+  },
   {
    "code": "S564",
    "title": "ឃ្លោកប្រឆាំងមេឃ",
