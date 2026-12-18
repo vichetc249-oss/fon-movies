@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797612645,
+ "updated": 1797612766,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S311",
+   "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រប់ក្រោមមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S311.jpg?v=1797612645",
+   "eps": 153,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "01/01",
+   "free_at": 1798822245,
+   "phase": "red",
+   "blue_at": 1798217445,
+   "rel": 1798822245,
+   "added": 1797612645,
+   "show": "S563",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 24,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S565",
    "title": "ឃ្លោកប្រឆាំងមេឃ",
