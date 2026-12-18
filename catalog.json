@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797574097,
+ "updated": 1797574701,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -3438,16 +3438,16 @@
    "title": "សៀវភៅគ្មានអក្សរ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S37.jpg?v=1796364768",
    "eps": 54,
-   "free_eps": 36,
-   "price": "$0.15",
-   "free_on": "18/12",
-   "free_at": 1797574368,
-   "phase": "blue",
-   "blue_at": 1796969568,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797574368,
    "added": 1796364768,
    "show": "S521",
@@ -3455,7 +3455,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "post": 115,
+   "post": 167,
    "badge": null,
    "parts": [
     {
@@ -3474,7 +3474,7 @@
      "n": 3,
      "eps": "37-54",
      "min": 29,
-     "locked": true
+     "locked": false
     }
    ]
   },
