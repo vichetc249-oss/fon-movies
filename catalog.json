@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797651939,
+ "updated": 1797652552,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -26,7 +26,7 @@
    "added": 1797650972,
    "show": "S0",
    "season": 12,
-   "views": 96,
+   "views": 106,
    "likes": 4,
    "comments": 0,
    "post": 170,
@@ -170,7 +170,7 @@
    "added": 1797612645,
    "show": "S563",
    "season": 3,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "post": 169,
@@ -404,7 +404,7 @@
    "added": 1797490401,
    "show": "S563",
    "season": 0,
-   "views": 103,
+   "views": 104,
    "likes": 1,
    "comments": 0,
    "post": 161,
@@ -1672,11 +1672,11 @@
    "cat": "modern",
    "poster": "posters/S45.jpg?v=1797047695",
    "eps": 280,
-   "free_eps": 40,
-   "price": "$0.25",
+   "free_eps": 220,
+   "price": "$0.15",
    "free_on": "26/12",
    "free_at": 1798257295,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797652495,
    "rel": 1798257295,
    "added": 1797047695,
@@ -1704,55 +1704,55 @@
      "n": 3,
      "eps": "41-60",
      "min": 30,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 27,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 24,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 23,
-     "locked": true
+     "locked": false
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
-     "locked": true
+     "locked": false
     },
     {
      "n": 12,
@@ -4319,7 +4319,7 @@
    "added": 1796189779,
    "show": "S525",
    "season": 1,
-   "views": 273,
+   "views": 274,
    "likes": 11,
    "comments": 1,
    "post": 107,
@@ -5750,7 +5750,7 @@
    "added": 1795886063,
    "show": "S18",
    "season": 3,
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "comments": 0,
    "post": 100,
@@ -8387,7 +8387,7 @@
    "added": 1795666255,
    "show": "S0",
    "season": 11,
-   "views": 773,
+   "views": 775,
    "likes": 53,
    "comments": 4,
    "post": 78,
@@ -9050,7 +9050,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1438,
+   "views": 1440,
    "likes": 46,
    "comments": 0,
    "post": 74,
@@ -9149,7 +9149,7 @@
    "added": 1795597690,
    "show": "S7",
    "season": 1,
-   "views": 265,
+   "views": 266,
    "likes": 7,
    "comments": 0,
    "post": 74,
@@ -9860,7 +9860,7 @@
    "added": 1795582426,
    "show": "S32",
    "season": 3,
-   "views": 214,
+   "views": 215,
    "likes": 2,
    "comments": 1,
    "post": 73,
