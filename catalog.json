@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797667282,
+ "updated": 1797667286,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -9,7 +9,7 @@
  "series": [
   {
    "code": "S02",
-   "title": "កងកម្លាំងពិសេស ឆ្លលពេលវេលា",
+   "title": "កងកម្លាំងពិសេស ឆ្លងពេលវេលា",
    "title_en": "",
    "intro": "",
    "tab": "new",
@@ -26,7 +26,7 @@
    "added": 1797650972,
    "show": "S0",
    "season": 12,
-   "views": 487,
+   "views": 489,
    "likes": 16,
    "comments": 0,
    "post": 170,
@@ -8384,7 +8384,7 @@
    "added": 1795666255,
    "show": "S0",
    "season": 11,
-   "views": 790,
+   "views": 791,
    "likes": 53,
    "comments": 4,
    "post": 78,
