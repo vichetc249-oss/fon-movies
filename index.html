@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="5d6aa512c1">
+<meta name="pv" content="3d34c2588e">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -107,9 +107,6 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .badge.newb.grn{background:linear-gradient(90deg,#00701f,#1fd25a,#00701f);background-size:200% 100%;box-shadow:0 0 10px rgba(31,210,90,.8)}
   .rel.grn{background:#0f9d3a}
   .rel.blu{background:#1f6fe0}
-  #home{display:flex;gap:6px;margin:8px 10px 0}
-  #home .homeb{flex:1;padding:10px;border-radius:12px;border:1px solid #e8be5c;background:linear-gradient(90deg,#3a2608,#6b4a10);color:#ffe7a8;font-weight:800;font-size:14px}
-  #home .homex{width:38px;border-radius:12px;border:1px solid #3a2a2c;background:#1b1214;color:#bba}
   .rel.gld{background:linear-gradient(90deg,#8a5a00,#ffc93c,#8a5a00);color:#2a1700}
   /* the paid window: red week (80% locked) -> blue week (20% locked) -> green (free) */
   .empty{color:var(--mut);text-align:center;padding:60px 20px;font-size:14px}
@@ -145,10 +142,13 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .talk{margin-top:10px;width:100%;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:12px;font:inherit;font-size:15px;cursor:pointer}
   .shr.top{position:absolute;right:14px;top:calc(14px + var(--top,0px));border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:10px;padding:6px 10px;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:inherit}
   .shr.top span{font-size:14px;color:var(--gold2)}
-  header .brand{padding-right:240px;min-height:36px}
-  .hbtns{position:absolute;right:14px;top:calc(14px + var(--top,0px));display:flex;gap:6px}
+  header .brand{min-height:30px}
+  .hbtns{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin:0 0 8px}
   .hbtns .shr.top{position:static;padding:6px 9px}
-  .shr.ct{background:#14532d;border-color:#16a34a;color:#fff;font-size:15px}.shr.ct span{color:#fff;font-weight:700}
+  .shr.ct{background:#14532d;border-color:#16a34a;color:#fff;font-size:15px}.hbtns .shr.ct{padding:6px 8px}
+  .shr.dl{background:linear-gradient(180deg,#7a5412,#3a2608);border-color:#e8be5c}.shr.dl span{color:#ffe7a8;font-weight:800}
+  .shr.dl[hidden]{display:none}
+  .hbtns .shr.top span{font-size:12.5px}
   .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .way{border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:13px;font:inherit;font-size:15px;cursor:pointer}
   .lnk{margin-top:12px;width:100%;box-sizing:border-box;background:#0d0a0b;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:13px}
@@ -165,7 +165,8 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 <body>
 <header>
   <div class="hbtns">
-    <button class="shr top ct" onclick="openBot('contact')" aria-label="message the admin">💬<span>Admin</span></button>
+    <button class="shr top dl" id="dlbtn" hidden onclick="try{tg.addToHomeScreen()}catch(e){}" aria-label="download the app">📲<span>ទាញយក FON App</span></button>
+    <button class="shr top ct" onclick="talkAdmin()" aria-label="message the admin">💬</button>
     <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP ឥតគិតថ្លៃ</span></button>
   </div>
   <div class="brand"><div><b>FON App</b></div></div>
@@ -176,24 +177,24 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   <input id="q" type="hidden" value="">
   <nav id="tabs"></nav>
 </header>
-<main><div id="home" hidden></div><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
+<main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
 <div class="sheet" id="sheet"><div class="box" id="box"></div></div>
 <div class="sheet" id="share"><div class="box" id="sbox"></div></div>
 <script>
 const tg = window.Telegram && Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); try { tg.setHeaderColor('#1b0d0f'); tg.setBackgroundColor('#0d0a0b'); } catch(e){} }
-// 📲 put FON App on the phone's home screen (Telegram 8.0+): an icon that opens the Mini App straight away, like an app
+// 💬 the admin's own Telegram chat (@bongfon)
+function talkAdmin(){
+  const u = 'https://t.me/bongfon';
+  try { if (tg && tg.openTelegramLink) { tg.openTelegramLink(u); return; } } catch(e){}
+  location.href = u;
+}
+// 📲 ទាញយក FON App (Telegram 8.0+): an icon on the phone's home screen that opens the Mini App straight away, like an app
 function homeIcon(){
-  const el = document.getElementById('home');
-  if (!el || !tg || !tg.isVersionAtLeast || !tg.isVersionAtLeast('8.0') || !tg.addToHomeScreen) return;
-  let gone = false; try { gone = localStorage.getItem('fon_home_x') === '1'; } catch(e){}
-  if (gone) return;
-  const show = () => { el.hidden = false;
-    el.innerHTML = `<button class="homeb" id="homego">📲 ដាក់ FON App លើអេក្រង់ទូរស័ព្ទ — ចុចម្តង បើកដូចកម្មវិធី</button><button class="homex" id="homex">✕</button>`;
-    document.getElementById('homego').onclick = () => { try { tg.addToHomeScreen(); } catch(e){} };
-    document.getElementById('homex').onclick = () => { el.hidden = true; try { localStorage.setItem('fon_home_x', '1'); } catch(e){} }; };
-  try { tg.onEvent('homeScreenAdded', () => { el.hidden = true; });
-        tg.checkHomeScreenStatus(st => { if (st !== 'added' && st !== 'unsupported') show(); }); } catch(e){ show(); }
+  const b = document.getElementById('dlbtn');
+  if (!b || !tg || !tg.isVersionAtLeast || !tg.isVersionAtLeast('8.0') || !tg.addToHomeScreen) return;
+  try { tg.onEvent('homeScreenAdded', () => { b.hidden = true; });
+        tg.checkHomeScreenStatus(st => { b.hidden = (st === 'added' || st === 'unsupported'); }); } catch(e){ b.hidden = false; }
 }
 setTimeout(homeIcon, 800);
 // full screen hides Telegram's title bar (the bot's name); leave room for the phone's status bar + Telegram's ✕ / ⋮ buttons
