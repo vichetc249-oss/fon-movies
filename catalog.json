@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797773093,
+ "updated": 1797773697,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -27,7 +27,7 @@
    "added": 1797754731,
    "show": "S32",
    "season": 8,
-   "views": 234,
+   "views": 235,
    "likes": 6,
    "comments": 1,
    "post": 73,
@@ -124,7 +124,7 @@
    "added": 1797749230,
    "show": "S0",
    "season": 12,
-   "views": 1805,
+   "views": 1808,
    "likes": 51,
    "comments": 0,
    "post": 170,
@@ -1433,16 +1433,16 @@
    "title": "ប្រពន្ធខ្លាំងគ្រប់គ្រងគ្រួសារដោយអាហារឆ្ងាញ់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S310.jpg?v=1797168606",
    "eps": 112,
-   "free_eps": 76,
-   "price": "$0.15",
-   "free_on": "20/12",
-   "free_at": 1797773406,
-   "phase": "blue",
-   "blue_at": 1797168606,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797773406,
    "upd": 0,
    "added": 1797168606,
@@ -1451,7 +1451,7 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "post": 126,
+   "post": 176,
    "badge": null,
    "parts": [
     {
@@ -1482,13 +1482,13 @@
      "n": 5,
      "eps": "77-94",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "95-112",
      "min": 21,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -8708,7 +8708,7 @@
    "added": 1795666255,
    "show": "S0",
    "season": 11,
-   "views": 857,
+   "views": 863,
    "likes": 55,
    "comments": 4,
    "post": 78,
@@ -9378,7 +9378,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1483,
+   "views": 1487,
    "likes": 46,
    "comments": 0,
    "post": 74,
@@ -9834,7 +9834,7 @@
    "added": 1795588729,
    "show": "S32",
    "season": 6,
-   "views": 506,
+   "views": 507,
    "likes": 9,
    "comments": 1,
    "post": 73,
