@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797731316,
+ "updated": 1797731450,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S567",
+   "title": "អធិរាជពិតប្រាកដ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S567.jpg?v=1797731305",
+   "eps": 129,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "03/01",
+   "free_at": 1798940905,
+   "phase": "red",
+   "blue_at": 1798336105,
+   "rel": 1798940905,
+   "added": 1797731305,
+   "show": "S518",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 30,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S02",
    "title": "កងកម្លាំងពិសេស ឆ្លងពេលវេលា",
@@ -3638,8 +3674,8 @@
    "added": 1796367753,
    "show": "S534",
    "season": 0,
-   "views": 20,
-   "likes": 2,
+   "views": 21,
+   "likes": 3,
    "comments": 0,
    "post": 118,
    "badge": null,
@@ -4763,7 +4799,7 @@
    "added": 1796100383,
    "show": "S518",
    "season": 3,
-   "views": 156,
+   "views": 157,
    "likes": 0,
    "comments": 0,
    "post": 149,
