@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797729185,
+ "updated": 1797729386,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -170,7 +170,7 @@
    "added": 1797612645,
    "show": "S563",
    "season": 3,
-   "views": 40,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "post": 169,
@@ -1330,11 +1330,11 @@
    "cat": "ancient",
    "poster": "posters/S39.jpg?v=1797124529",
    "eps": 220,
-   "free_eps": 40,
-   "price": "$0.25",
+   "free_eps": 160,
+   "price": "$0.15",
    "free_on": "27/12",
    "free_at": 1798334129,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797729329,
    "rel": 1798334129,
    "added": 1797124529,
@@ -1362,37 +1362,37 @@
      "n": 3,
      "eps": "41-60",
      "min": 36,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 30,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 29,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 30,
-     "locked": true
+     "locked": false
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 32,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
