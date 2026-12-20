@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797738875,
+ "updated": 1797738968,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S568",
+   "title": "សង្គ្រាមដណ្ដើមអំណាចរាជធានីទាំងពីរ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S568.jpg?v=1797738875",
+   "eps": 96,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "03/01",
+   "free_at": 1798948475,
+   "phase": "red",
+   "blue_at": 1798343675,
+   "rel": 1798948475,
+   "added": 1797738875,
+   "show": "S568",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S567",
    "title": "អធិរាជពិតប្រាកដ",
@@ -98,7 +134,7 @@
    "added": 1797650972,
    "show": "S0",
    "season": 12,
-   "views": 1599,
+   "views": 1601,
    "likes": 45,
    "comments": 0,
    "post": 170,
