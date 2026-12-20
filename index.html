@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="c3fa05d066">
+<meta name="pv" content="5d6aa512c1">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -107,6 +107,9 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .badge.newb.grn{background:linear-gradient(90deg,#00701f,#1fd25a,#00701f);background-size:200% 100%;box-shadow:0 0 10px rgba(31,210,90,.8)}
   .rel.grn{background:#0f9d3a}
   .rel.blu{background:#1f6fe0}
+  #home{display:flex;gap:6px;margin:8px 10px 0}
+  #home .homeb{flex:1;padding:10px;border-radius:12px;border:1px solid #e8be5c;background:linear-gradient(90deg,#3a2608,#6b4a10);color:#ffe7a8;font-weight:800;font-size:14px}
+  #home .homex{width:38px;border-radius:12px;border:1px solid #3a2a2c;background:#1b1214;color:#bba}
   .rel.gld{background:linear-gradient(90deg,#8a5a00,#ffc93c,#8a5a00);color:#2a1700}
   /* the paid window: red week (80% locked) -> blue week (20% locked) -> green (free) */
   .empty{color:var(--mut);text-align:center;padding:60px 20px;font-size:14px}
@@ -173,12 +176,26 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   <input id="q" type="hidden" value="">
   <nav id="tabs"></nav>
 </header>
-<main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
+<main><div id="home" hidden></div><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>មិនទាន់មានរឿងនៅទីនេះទេ។</div></main>
 <div class="sheet" id="sheet"><div class="box" id="box"></div></div>
 <div class="sheet" id="share"><div class="box" id="sbox"></div></div>
 <script>
 const tg = window.Telegram && Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); try { tg.setHeaderColor('#1b0d0f'); tg.setBackgroundColor('#0d0a0b'); } catch(e){} }
+// 📲 put FON App on the phone's home screen (Telegram 8.0+): an icon that opens the Mini App straight away, like an app
+function homeIcon(){
+  const el = document.getElementById('home');
+  if (!el || !tg || !tg.isVersionAtLeast || !tg.isVersionAtLeast('8.0') || !tg.addToHomeScreen) return;
+  let gone = false; try { gone = localStorage.getItem('fon_home_x') === '1'; } catch(e){}
+  if (gone) return;
+  const show = () => { el.hidden = false;
+    el.innerHTML = `<button class="homeb" id="homego">📲 ដាក់ FON App លើអេក្រង់ទូរស័ព្ទ — ចុចម្តង បើកដូចកម្មវិធី</button><button class="homex" id="homex">✕</button>`;
+    document.getElementById('homego').onclick = () => { try { tg.addToHomeScreen(); } catch(e){} };
+    document.getElementById('homex').onclick = () => { el.hidden = true; try { localStorage.setItem('fon_home_x', '1'); } catch(e){} }; };
+  try { tg.onEvent('homeScreenAdded', () => { el.hidden = true; });
+        tg.checkHomeScreenStatus(st => { if (st !== 'added' && st !== 'unsupported') show(); }); } catch(e){ show(); }
+}
+setTimeout(homeIcon, 800);
 // full screen hides Telegram's title bar (the bot's name); leave room for the phone's status bar + Telegram's ✕ / ⋮ buttons
 function topRoom(){
   const a = (tg.safeAreaInset && tg.safeAreaInset.top) || 0, b = (tg.contentSafeAreaInset && tg.contentSafeAreaInset.top) || 0;
@@ -304,9 +321,11 @@ function share(code){
   const s = code && DATA.series.find(x => x.code === code);
   const page = s ? `${base()}s/${s.code}.html` : `${base()}s/app.html`;   // app.html: title + the poster wall in link previews
   const day = new Date().toISOString().slice(0, 10).replace(/-/g, '');   // a new link each day: Facebook fetches the picture fresh
-  // the whole app: the bot's own Mini App link -- opens FON App in Telegram at once (no web page in between)
-  const url = pf => !s && DATA.bot ? `https://t.me/${DATA.bot}?startapp` + (ME ? `=r${ME}_${pf}` : '')
-    : `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // + my own id per platform (🎁 VIP for new viewers)
+  // the bot's own Mini App link (the app AND a series): opens FON App in Telegram at once, no web page in between
+  //   t.me/<bot>?startapp=S568__r<my id>_fb  -> the series opens; the share still gives 🎁 VIP to the sharer
+  const sp = pf => [s ? s.code : '', ME ? `r${ME}_${pf}` : ''].filter(Boolean).join('__');
+  const url = pf => DATA.bot ? `https://t.me/${DATA.bot}?startapp` + (sp(pf) ? '=' + sp(pf) : '')
+    : `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // (no bot name: the old web page)
   const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
   const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
   const ways = [
