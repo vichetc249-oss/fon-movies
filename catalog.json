@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797747945,
+ "updated": 1797748054,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S219",
+   "title": "សម្លាប់ទេវតា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S219.jpg?v=1797747944",
+   "eps": 98,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "03/01",
+   "free_at": 1798957544,
+   "phase": "red",
+   "blue_at": 1798352744,
+   "rel": 1798957544,
+   "added": 1797747944,
+   "show": "S17",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S568",
    "title": "សង្គ្រាមដណ្ដើមអំណាចរាជធានីទាំងពីរ",
