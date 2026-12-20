@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="3d34c2588e">
+<meta name="pv" content="9aecdb5aed">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -142,13 +142,15 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   .talk{margin-top:10px;width:100%;border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:12px;font:inherit;font-size:15px;cursor:pointer}
   .shr.top{position:absolute;right:14px;top:calc(14px + var(--top,0px));border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:10px;padding:6px 10px;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:6px;font-family:inherit}
   .shr.top span{font-size:14px;color:var(--gold2)}
-  header .brand{min-height:30px}
-  .hbtns{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin:0 0 8px}
-  .hbtns .shr.top{position:static;padding:6px 9px}
+  .toprow{display:flex;align-items:center;gap:6px;margin:0 0 8px}
+  .toprow .brand{flex:none;min-height:0}.toprow .brand b{font-size:14.5px;letter-spacing:0;white-space:nowrap}
+  .hbtns{display:flex;gap:5px;margin-left:auto;flex-wrap:nowrap;min-width:0}
+  .hbtns .shr.top{position:static;padding:5px 7px;font-size:15px;white-space:nowrap;gap:4px}
   .shr.ct{background:#14532d;border-color:#16a34a;color:#fff;font-size:15px}.hbtns .shr.ct{padding:6px 8px}
   .shr.dl{background:linear-gradient(180deg,#7a5412,#3a2608);border-color:#e8be5c}.shr.dl span{color:#ffe7a8;font-weight:800}
   .shr.dl[hidden]{display:none}
-  .hbtns .shr.top span{font-size:12.5px}
+  .hbtns .shr.top span{font-size:12px}
+  @media (max-width:370px){.toprow .brand b{font-size:13px}.hbtns .shr.top span{font-size:11px}.hbtns .shr.top{padding:5px 6px}}
   .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .way{border:1px solid var(--line);background:#160f11;color:var(--txt);border-radius:12px;padding:13px;font:inherit;font-size:15px;cursor:pointer}
   .lnk{margin-top:12px;width:100%;box-sizing:border-box;background:#0d0a0b;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:13px}
@@ -164,12 +166,12 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
 </head>
 <body>
 <header>
+  <div class="toprow"><div class="brand"><div><b>FON App</b></div></div>
   <div class="hbtns">
-    <button class="shr top dl" id="dlbtn" hidden onclick="try{tg.addToHomeScreen()}catch(e){}" aria-label="download the app">📲<span>ទាញយក FON App</span></button>
+    <button class="shr top dl" id="dlbtn" onclick="dlApp()" aria-label="download the app">📲<span>ទាញយក FON App</span></button>
     <button class="shr top ct" onclick="talkAdmin()" aria-label="message the admin">💬</button>
-    <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP ឥតគិតថ្លៃ</span></button>
-  </div>
-  <div class="brand"><div><b>FON App</b></div></div>
+    <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP</span></button>
+  </div></div>
   <div id="chat"><div id="chatlist"><div class="cm sys">💬 ឆាត — Admin និង VIP</div></div>
     <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form>
     <div id="ticker"><div class="lab">📢 FON</div><div class="run"><span id="tick"></span></div></div>
@@ -190,11 +192,18 @@ function talkAdmin(){
   location.href = u;
 }
 // 📲 ទាញយក FON App (Telegram 8.0+): an icon on the phone's home screen that opens the Mini App straight away, like an app
-function homeIcon(){
+const canHome = () => !!(tg && tg.isVersionAtLeast && tg.isVersionAtLeast('8.0') && tg.addToHomeScreen);
+let HOME_OK = true;    // false = this Telegram (e.g. on a computer) cannot put the app on a home screen
+function dlApp(){
+  if (canHome() && HOME_OK) { try { tg.addToHomeScreen(); return; } catch(e){} }
+  const m = 'សូមបើក FON App ក្នុង Telegram លើទូរស័ព្ទ រួចចុច «📲 ទាញយក FON App» ដើម្បីដាក់ FON App លើអេក្រង់ទូរស័ព្ទ។\n(បើមិនឃើញ សូម Update Telegram)';
+  try { tg.showAlert(m); } catch(e) { alert(m); }
+}
+function homeIcon(){                 // the button always shows; it hides only once the app is already on the phone
   const b = document.getElementById('dlbtn');
-  if (!b || !tg || !tg.isVersionAtLeast || !tg.isVersionAtLeast('8.0') || !tg.addToHomeScreen) return;
+  if (!b || !canHome()) return;
   try { tg.onEvent('homeScreenAdded', () => { b.hidden = true; });
-        tg.checkHomeScreenStatus(st => { b.hidden = (st === 'added' || st === 'unsupported'); }); } catch(e){ b.hidden = false; }
+        tg.checkHomeScreenStatus(st => { if (st === 'added') b.hidden = true; if (st === 'unsupported') HOME_OK = false; }); } catch(e){}
 }
 setTimeout(homeIcon, 800);
 // full screen hides Telegram's title bar (the bot's name); leave room for the phone's status bar + Telegram's ✕ / ⋮ buttons
