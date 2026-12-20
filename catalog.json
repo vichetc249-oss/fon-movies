@@ -1,12 +1,90 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797748991,
+ "updated": 1797749230,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S02",
+   "title": "កងកម្លាំងពិសេស ឆ្លងពេលវេលា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S02.jpg?v=1797643948",
+   "eps": 142,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "02/01",
+   "free_at": 1798853548,
+   "phase": "red",
+   "blue_at": 1798248748,
+   "rel": 1798853548,
+   "added": 1797749230,
+   "show": "S0",
+   "season": 12,
+   "views": 1696,
+   "likes": 47,
+   "comments": 0,
+   "post": 170,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 26,
+     "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 24,
+     "locked": true
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 28,
+     "locked": true
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 31,
+     "locked": true
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 29,
+     "locked": true
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 28,
+     "locked": true
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 28,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-142",
+     "min": 8,
+     "locked": true
+    }
+   ]
+  },
   {
    "code": "S219",
    "title": "សម្លាប់ទេវតា",
@@ -86,7 +164,7 @@
    "added": 1797738875,
    "show": "S568",
    "season": 0,
-   "views": 49,
+   "views": 50,
    "likes": 0,
    "comments": 0,
    "post": 175,
@@ -146,7 +224,7 @@
    "added": 1797731305,
    "show": "S518",
    "season": 4,
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 0,
    "post": 174,
@@ -195,84 +273,6 @@
      "n": 7,
      "eps": "112-129",
      "min": 20,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S02",
-   "title": "កងកម្លាំងពិសេស ឆ្លងពេលវេលា",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S02.jpg?v=1797643948",
-   "eps": 142,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "02/01",
-   "free_at": 1798853548,
-   "phase": "red",
-   "blue_at": 1798248748,
-   "rel": 1798853548,
-   "added": 1797650972,
-   "show": "S0",
-   "season": 12,
-   "views": 1696,
-   "likes": 47,
-   "comments": 0,
-   "post": 170,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 26,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 24,
-     "locked": true
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 28,
-     "locked": true
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 31,
-     "locked": true
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 29,
-     "locked": true
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 28,
-     "locked": true
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 28,
-     "locked": true
-    },
-    {
-     "n": 8,
-     "eps": "141-142",
-     "min": 8,
      "locked": true
     }
    ]
@@ -1124,7 +1124,7 @@
    "added": 1797299676,
    "show": "S559",
    "season": 0,
-   "views": 182,
+   "views": 183,
    "likes": 3,
    "comments": 0,
    "post": 146,
