@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="75f0e4eae5">
+<meta name="pv" content="ccc1f73d86">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -343,8 +343,10 @@ function share(code){
   // the bot's own Mini App link (the app AND a series): opens FON App in Telegram at once, no web page in between
   //   t.me/<bot>?startapp=S568__r<my id>_fb  -> the series opens; the share still gives 🎁 VIP to the sharer
   const sp = pf => [s ? s.code : '', ME ? `r${ME}_${pf}` : ''].filter(Boolean).join('__');
-  const url = pf => DATA.bot ? `https://t.me/${DATA.bot}?startapp` + (sp(pf) ? '=' + sp(pf) : '')
-    : `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');     // (no bot name: the old web page)
+  // Telegram: the bot link itself. Facebook / Messenger / TikTok / copy: the poster page s/<code>.html -- their link preview
+  // shows the POSTER + the series name, and the page goes straight on to the same t.me link (Telegram opens the series)
+  const url = pf => (DATA.bot && pf === 'tg') ? `https://t.me/${DATA.bot}?startapp` + (sp(pf) ? '=' + sp(pf) : '')
+    : `${page}?d=${day}` + (ME ? `&r=${ME}_${pf}` : '');
   const text = s ? `🎬 ${s.title} — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ` : '🎬 FON App — រឿងចិននិយាយខ្មែរ មើលឥតគិតថ្លៃ';
   const t = encodeURIComponent(text), u = pf => encodeURIComponent(url(pf));
   const ways = [
