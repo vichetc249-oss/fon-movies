@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797896662,
+ "updated": 1797896673,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1798499346,
    "rel": 1799104146,
    "upd": 0,
-   "added": 1797894546,
+   "added": 1797896673,
    "first": 1797894691,
    "show": "S61",
    "season": 4,
@@ -83,6 +83,12 @@
      "n": 8,
      "eps": "141-160",
      "min": 20,
+     "locked": true
+    },
+    {
+     "n": 9,
+     "eps": "161-161",
+     "min": 2,
      "locked": true
     }
    ]
