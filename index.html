@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="ccc1f73d86">
+<meta name="pv" content="3fb6039209">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -85,6 +85,8 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   @keyframes hotslide{to{background-position:200% 0}}
   .buy{display:flex!important;flex-direction:column;align-items:center;gap:1px}
   .buy .b1{font-size:16px;font-weight:800}.buy .b2{font-size:12px;opacity:.85;font-weight:600}
+  .buy.dlb{margin-top:8px;background:linear-gradient(180deg,#14532d,#0b2e19);color:#bbf7d0;border:1px solid #22c55e}
+  .buy.dlb.wait{background:#1c1a1f;color:#a8a29e;border:1px dashed #57534e}
   .buy.vipb{margin-top:8px;background:linear-gradient(180deg,#3a2a10,#22180a);color:#f3cf6b;border:1px solid #b8892d}
   /* season on the poster: white, black outline, orange glow ("My style") */
   .ssn{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-weight:900;font-size:19px;line-height:1.25;color:#fff;
@@ -312,6 +314,21 @@ const ssn = s => {                      // the seasons of the whole show on its 
   if (ns.length < 2 && hi < 2) return '';
   return `<div class="ssn">${lo === hi ? 'រដូវកាលទី ' + khnum(hi) : 'រដូវកាល ' + khnum(lo) + '-' + khnum(hi)}</div>`;
 };
+// ⬇️ buy a season for download (the bot sends the videos unprotected). Price by colour; a new season: 2 days watch-only first
+const DL_PRICE = {red: 2, blue: 1, green: 0.5}, DL_WAIT_DAYS = 2;      // 🟡 Gold: not sold for download
+function dlButton(s){
+  if (!s.parts || !s.parts.length) return '';
+  const col = s.tab === 'new' ? ph(s) : 'green';
+  if (!DL_PRICE[col]) return '';
+  const price = '$' + DL_PRICE[col];
+  const open = (s.first || s.added || 0) * 1000 + DL_WAIT_DAYS * 864e5;
+  if (Date.now() < open) {
+    const d = new Date(open), dd = String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
+    return `<button class="buy dlb wait" disabled><span class="b1">🆕 រឿងថ្មី — មើលក្នុង App សិន</span><span class="b2">⬇️ ទាញយកបាននៅថ្ងៃ ${dd}</span></button>`;
+  }
+  return `<button class="buy dlb" onclick="openBot('dl_${esc(s.code)}')"><span class="b1">⬇️ ទាញយករឿងនេះ · ${price}</span>`
+       + `<span class="b2">🏷 កំពុងលក់ — រក្សាទុកក្នុងទូរស័ព្ទ មើលពេលណាក៏បាន</span></button>`;
+}
 const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
 const hotOf = s => seasonsOf(s).slice().reverse().find(x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now());   // a new season still locked
 const locked = x => x.tab === 'new' && x.free_at && x.free_at * 1000 > Date.now();        // this season is still paid
@@ -416,6 +433,7 @@ function sheet(code){
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
     ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">${ph(s) === 'gold' ? 'ឬជាវ VIP មើលគ្រប់រឿង' : `ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ`}</span></button>` : ''}
     ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
+    ${dlButton(s)}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
     </div>`;
   $('.sbody').scrollTop = keep;
