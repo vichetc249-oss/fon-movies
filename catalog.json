@@ -1,12 +1,50 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797894621,
+ "updated": 1797894692,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S47",
+   "title": "ឃ្លោកបណ្តុះវិញ្ញាណ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S47.jpg?v=1797894546",
+   "eps": 161,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "05/01",
+   "free_at": 1799104146,
+   "phase": "red",
+   "blue_at": 1798499346,
+   "rel": 1799104146,
+   "upd": 0,
+   "added": 1797894546,
+   "first": 1797894691,
+   "show": "S61",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S83",
    "title": "អ្នកប្រុសទី៤",
@@ -5778,7 +5816,7 @@
    "first": 1795975482,
    "show": "S19",
    "season": 6,
-   "views": 303,
+   "views": 304,
    "likes": 10,
    "comments": 0,
    "post": 139,
