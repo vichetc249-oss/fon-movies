@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797827009,
+ "updated": 1797827014,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -459,7 +459,7 @@
    "eps": 108,
    "free_eps": 20,
    "price": "$0.25",
-   "free_on": "02/01",
+   "free_on": "01/01",
    "free_at": 1798832470,
    "phase": "red",
    "blue_at": 1798227670,
@@ -1719,7 +1719,7 @@
    "eps": 117,
    "free_eps": 40,
    "price": "$0.15",
-   "free_on": "27/12",
+   "free_on": "26/12",
    "free_at": 1798325795,
    "phase": "blue",
    "blue_at": 1797720995,
