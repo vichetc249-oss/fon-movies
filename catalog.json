@@ -1,12 +1,50 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797896672,
+ "updated": 1797896874,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S571",
+   "title": "ព្រះបុត្រាតូច ដំណាក់អានវ៉ា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S571.jpg?v=1797896673",
+   "eps": 219,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "05/01",
+   "free_at": 1799106273,
+   "phase": "red",
+   "blue_at": 1798501473,
+   "rel": 1799106273,
+   "upd": 0,
+   "added": 1797896673,
+   "first": 1797896874,
+   "show": "S56",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 34,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S47",
    "title": "ឃ្លោកបណ្តុះវិញ្ញាណ",
@@ -24,7 +62,7 @@
    "blue_at": 1798499346,
    "rel": 1799104146,
    "upd": 0,
-   "added": 1797894546,
+   "added": 1797896673,
    "first": 1797894691,
    "show": "S61",
    "season": 4,
@@ -1979,7 +2017,7 @@
    "first": 1797124771,
    "show": "S539",
    "season": 3,
-   "views": 108,
+   "views": 110,
    "likes": 0,
    "comments": 0,
    "post": 123,
