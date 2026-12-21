@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="bc25d47f77">
+<meta name="pv" content="75f0e4eae5">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -285,7 +285,10 @@ function grid(){
     if (s.badge && s.badge.c !== 'none') return {red: 1, blue: 2}[s.badge.c] ?? 3;
     return freshOf(s) ? 3 : 4; };
   // new episodes ADDED to a show in the last UPD_DAYS days -> that show goes to the very top (newest update first)
-  const upd = s => Math.max(0, ...seasonsOf(s).map(x => (x.upd && Date.now() - x.upd * 1000 < UPD_DAYS * 864e5) ? x.upd : 0));
+  // ...and so does a NEW series / season added in those days: the newest one (new episodes or new series) is first,
+  // so a show topped up yesterday moves down as soon as another show is topped up or a new series comes in
+  const recent = t => (t && Date.now() - t * 1000 < UPD_DAYS * 864e5) ? t : 0;
+  const upd = s => Math.max(0, ...seasonsOf(s).map(x => Math.max(recent(x.upd), recent(x.added))));
   const list = Object.values(best).sort((a,b) => (upd(b) - upd(a)) || (rank(a) - rank(b)) || (hot(b) - hot(a)) || (fr(b) - fr(a)) || (total(b).views - total(a).views) || (b.added - a.added));   // a new season first, then most viewed   // most viewed first (the whole show), then newest
   if (SORT === 'views') list.sort((a, b) => (total(b).views - total(a).views) || (b.added - a.added));     // most watched first
   if (FREE) list.sort((a, b) => (total(b).views - total(a).views) || ((b.rel || b.added) - (a.rel || a.added)));   // most watched first
