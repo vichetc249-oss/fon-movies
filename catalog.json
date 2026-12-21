@@ -1,12 +1,109 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797855571,
+ "updated": 1797855711,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S83",
+   "title": "អ្នកប្រុសទី៤",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S83.jpg?v=1797211076",
+   "eps": 240,
+   "free_eps": 180,
+   "price": "$0.15",
+   "free_on": "28/12",
+   "free_at": 1798420676,
+   "phase": "blue",
+   "blue_at": 1797815876,
+   "rel": 1798420676,
+   "upd": 1797754731,
+   "added": 1797855711,
+   "show": "S32",
+   "season": 8,
+   "views": 286,
+   "likes": 6,
+   "comments": 1,
+   "post": 73,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 28,
+     "locked": false
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 26,
+     "locked": false
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 25,
+     "locked": false
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 27,
+     "locked": false
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 25,
+     "locked": false
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 25,
+     "locked": false
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 28,
+     "locked": false
+    },
+    {
+     "n": 9,
+     "eps": "161-180",
+     "min": 26,
+     "locked": false
+    },
+    {
+     "n": 10,
+     "eps": "181-200",
+     "min": 24,
+     "locked": true
+    },
+    {
+     "n": 11,
+     "eps": "220-240",
+     "min": 26,
+     "locked": true
+    }
+   ]
+  },
   {
    "code": "S570",
    "title": "នាំកូនស្រីទាំង ៣ រត់គេចពីគ្រោះមហន្តរាយ",
@@ -27,10 +124,10 @@
    "added": 1797853646,
    "show": "S570",
    "season": 0,
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 178,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
@@ -306,103 +403,6 @@
      "n": 7,
      "eps": "121-130",
      "min": 13,
-     "locked": true
-    }
-   ]
-  },
-  {
-   "code": "S83",
-   "title": "អ្នកប្រុសទី៤",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S83.jpg?v=1797211076",
-   "eps": 220,
-   "free_eps": 160,
-   "price": "$0.15",
-   "free_on": "28/12",
-   "free_at": 1798420676,
-   "phase": "blue",
-   "blue_at": 1797815876,
-   "rel": 1798420676,
-   "upd": 1797754731,
-   "added": 1797754731,
-   "show": "S32",
-   "season": 8,
-   "views": 286,
-   "likes": 6,
-   "comments": 1,
-   "post": 73,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 27,
-     "locked": false
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 28,
-     "locked": false
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 26,
-     "locked": false
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 25,
-     "locked": false
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 27,
-     "locked": false
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 25,
-     "locked": false
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 25,
-     "locked": false
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 28,
-     "locked": false
-    },
-    {
-     "n": 9,
-     "eps": "161-180",
-     "min": 26,
-     "locked": true
-    },
-    {
-     "n": 10,
-     "eps": "181-200",
-     "min": 24,
-     "locked": true
-    },
-    {
-     "n": 11,
-     "eps": "201-220",
-     "min": 24,
      "locked": true
     }
    ]
@@ -3818,7 +3818,7 @@
    "added": 1796530304,
    "show": "S539",
    "season": 0,
-   "views": 160,
+   "views": 161,
    "likes": 1,
    "comments": 0,
    "post": 138,
@@ -9672,7 +9672,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1504,
+   "views": 1506,
    "likes": 46,
    "comments": 0,
    "post": 74,
@@ -9772,7 +9772,7 @@
    "added": 1795597690,
    "show": "S7",
    "season": 1,
-   "views": 267,
+   "views": 269,
    "likes": 7,
    "comments": 0,
    "post": 74,
@@ -10490,7 +10490,7 @@
    "added": 1795582426,
    "show": "S32",
    "season": 3,
-   "views": 251,
+   "views": 252,
    "likes": 2,
    "comments": 1,
    "post": 73,
