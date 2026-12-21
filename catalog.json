@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797897262,
+ "updated": 1797897322,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -31,7 +31,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 163,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -580,7 +580,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 1971,
+   "views": 1972,
    "likes": 57,
    "comments": 0,
    "post": 170,
