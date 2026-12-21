@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797844657,
+ "updated": 1797844752,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -17,12 +17,12 @@
    "poster": "posters/S46.jpg?v=1797842503",
    "eps": 246,
    "free_eps": 40,
-   "price": "$0.25",
-   "free_on": "04/01",
-   "free_at": 1799054257,
-   "phase": "red",
-   "blue_at": 1798449457,
-   "rel": 1799054257,
+   "price": "$0.50",
+   "free_on": null,
+   "free_at": 4951444752,
+   "phase": "gold",
+   "blue_at": null,
+   "rel": 1797844282,
    "upd": 0,
    "added": 1797844282,
    "show": "S539",
@@ -32,7 +32,7 @@
    "comments": 0,
    "post": 177,
    "badge": {
-    "c": "red",
+    "c": "gold",
     "t": "ថ្មី!"
    },
    "parts": [
@@ -9551,7 +9551,7 @@
    "added": 1795605217,
    "show": "S7",
    "season": 3,
-   "views": 1493,
+   "views": 1496,
    "likes": 46,
    "comments": 0,
    "post": 74,
