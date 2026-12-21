@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797854741,
+ "updated": 1797854844,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -15,7 +15,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S570.jpg?v=1797853646",
-   "eps": 140,
+   "eps": 160,
    "free_eps": 40,
    "price": "$0.15",
    "free_on": "28/12",
@@ -27,7 +27,7 @@
    "added": 1797853646,
    "show": "S570",
    "season": 0,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -76,6 +76,12 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
+     "locked": true
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 18,
      "locked": true
     }
    ]
@@ -5292,7 +5298,7 @@
    "added": 1796100383,
    "show": "S518",
    "season": 3,
-   "views": 164,
+   "views": 165,
    "likes": 0,
    "comments": 0,
    "post": 149,
