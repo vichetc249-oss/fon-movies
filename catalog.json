@@ -1,12 +1,49 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797820803,
+ "updated": 1797820856,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S74",
+   "title": "អាល្ងង់មហាកម្លាំង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S74.jpg?v=1797820652",
+   "eps": 130,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "04/01",
+   "free_at": 1799030252,
+   "phase": "red",
+   "blue_at": 1798425452,
+   "rel": 1799030252,
+   "upd": 0,
+   "added": 1797820652,
+   "show": "S19",
+   "season": 7,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 32,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S83",
    "title": "អ្នកប្រុសទី៤",
@@ -389,7 +426,7 @@
    "eps": 108,
    "free_eps": 20,
    "price": "$0.25",
-   "free_on": "02/01",
+   "free_on": "01/01",
    "free_at": 1798832470,
    "phase": "red",
    "blue_at": 1798227670,
@@ -1649,7 +1686,7 @@
    "eps": 117,
    "free_eps": 40,
    "price": "$0.15",
-   "free_on": "27/12",
+   "free_on": "26/12",
    "free_at": 1798325795,
    "phase": "blue",
    "blue_at": 1797720995,
