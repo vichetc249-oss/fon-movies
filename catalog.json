@@ -1,12 +1,49 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797853646,
+ "updated": 1797853797,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S570",
+   "title": "នាំកូនស្រីទាំង ៣ រត់គេចពីគ្រោះមហន្តរាយ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S570.jpg?v=1797853646",
+   "eps": 20,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "28/12",
+   "free_at": 1798458446,
+   "phase": "blue",
+   "blue_at": 1797853646,
+   "rel": 1798458446,
+   "upd": 0,
+   "added": 1797853646,
+   "show": "S570",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 23,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S46",
    "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
@@ -383,7 +420,7 @@
    "show": "S17",
    "season": 2,
    "views": 30,
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
    "post": 174,
    "badge": {
@@ -9427,7 +9464,7 @@
    "added": 1795613363,
    "show": "S13",
    "season": 1,
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "comments": 2,
    "post": 75,
