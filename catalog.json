@@ -1,12 +1,46 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797842568,
+ "updated": 1797842739,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S46",
+   "title": "អ្នកប្រាជ្ញពឹសពុល មហាឈាន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S46.jpg?v=1797842503",
+   "eps": 246,
+   "free_eps": 20,
+   "price": "$0.50",
+   "free_on": null,
+   "free_at": 4951442503,
+   "phase": "gold",
+   "blue_at": null,
+   "rel": 1797842503,
+   "upd": 0,
+   "added": 1797842503,
+   "show": "S539",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 40,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S74",
    "title": "អាល្ងង់មហាកម្លាំង",
