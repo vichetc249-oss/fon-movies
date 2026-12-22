@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797900842,
+ "updated": 1797900922,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -622,7 +622,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 1973,
+   "views": 1974,
    "likes": 57,
    "comments": 0,
    "post": 170,
@@ -1854,16 +1854,16 @@
    "title": "កាក់់ស្ពាន់មួយបង្កើនកំលាំងធាតុខ្ញុំមួយឆ្នាំ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S557.jpg?v=1797296057",
    "eps": 180,
-   "free_eps": 140,
-   "price": "$0.15",
-   "free_on": "22/12",
-   "free_at": 1797900857,
-   "phase": "blue",
-   "blue_at": 1797296057,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797900857,
    "upd": 0,
    "added": 1797296057,
@@ -1922,13 +1922,13 @@
      "n": 8,
      "eps": "141-160",
      "min": 17,
-     "locked": true
+     "locked": false
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 17,
-     "locked": true
+     "locked": false
     }
    ]
   },
