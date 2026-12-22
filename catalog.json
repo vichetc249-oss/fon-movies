@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797923634,
+ "updated": 1797923730,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -39,7 +39,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 60
     },
     {
      "n": 2,
@@ -113,7 +113,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 61
     },
     {
      "n": 2,
@@ -187,7 +187,7 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 0
+     "ch": 62
     },
     {
      "n": 2,
@@ -2058,7 +2058,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 200,
+   "views": 201,
    "likes": 3,
    "comments": 0,
    "post": 146,
@@ -10395,7 +10395,7 @@
    "first": 1795666357,
    "show": "S0",
    "season": 11,
-   "views": 893,
+   "views": 894,
    "likes": 56,
    "comments": 4,
    "post": 78,
@@ -12411,6 +12411,6 @@
   }
  ],
  "members": 5,
- "channel": "fonmovieskh",
+ "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
