@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797951937,
+ "updated": 1797951953,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1798553655,
    "rel": 1799158455,
    "upd": 0,
-   "added": 1797948855,
+   "added": 1797951953,
    "first": 1797951054,
    "show": "S573",
    "season": 0,
@@ -83,6 +83,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-144",
+     "min": 4,
      "locked": true,
      "ch": 0
     }
