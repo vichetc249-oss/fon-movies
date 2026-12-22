@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797926821,
+ "updated": 1797927232,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797915778,
    "show": "S572",
    "season": 0,
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "post": 168,
@@ -39,7 +39,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -99,7 +99,7 @@
    "first": 1797906012,
    "show": "S25",
    "season": 4,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "post": 90,
@@ -113,7 +113,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -187,14 +187,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -296,7 +296,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -391,7 +391,7 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
@@ -834,7 +834,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2013,
+   "views": 2014,
    "likes": 59,
    "comments": 0,
    "post": 170,
@@ -4186,7 +4186,7 @@
    "first": 1796693452,
    "show": "S64",
    "season": 5,
-   "views": 283,
+   "views": 284,
    "likes": 5,
    "comments": 0,
    "post": 181,
@@ -8826,7 +8826,7 @@
    "first": 1795785554,
    "show": "S64",
    "season": 3,
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "post": 88,
@@ -8904,7 +8904,7 @@
    "first": 1795783047,
    "show": "S64",
    "season": 2,
-   "views": 26,
+   "views": 28,
    "likes": 0,
    "comments": 0,
    "post": 88,
@@ -12410,7 +12410,7 @@
    ]
   }
  ],
- "members": 971,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
