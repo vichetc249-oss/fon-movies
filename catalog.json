@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797902723,
+ "updated": 1797903278,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -3658,16 +3658,16 @@
    "title": "ឃ្លោកប្រឆាំងមេឃ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S541.jpg?v=1796693321",
    "eps": 212,
-   "free_eps": 160,
-   "price": "$0.15",
-   "free_on": "22/12",
-   "free_at": 1797902921,
-   "phase": "blue",
-   "blue_at": 1797298121,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797902921,
    "upd": 0,
    "added": 1796693321,
@@ -3677,7 +3677,7 @@
    "views": 278,
    "likes": 5,
    "comments": 0,
-   "post": 88,
+   "post": 181,
    "badge": null,
    "parts": [
     {
@@ -3732,19 +3732,19 @@
      "n": 9,
      "eps": "161-180",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 11,
      "eps": "201-212",
      "min": 11,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -6850,7 +6850,7 @@
    "first": 1795863884,
    "show": "S518",
    "season": 1,
-   "views": 170,
+   "views": 171,
    "likes": 2,
    "comments": 0,
    "post": 98,
@@ -10451,7 +10451,7 @@
    "first": 1795588819,
    "show": "S32",
    "season": 6,
-   "views": 527,
+   "views": 528,
    "likes": 9,
    "comments": 1,
    "post": 73,
