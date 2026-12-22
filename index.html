@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="3fb6039209">
+<meta name="pv" content="47e497c15c">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -439,6 +439,12 @@ function sheet(code){
   $('.sbody').scrollTop = keep;
   document.querySelectorAll('.part').forEach(b => b.onclick = () => {
     const p = parts.find(x => x.n == b.dataset.n);
+    // 📢 a FREE Part opens right at its post in the public channel (its views count there); came through a share link
+    // (REF) -> through the bot, so the sharer still gets the VIP day
+    if (!p.locked && p.ch && DATA.channel && !REF && tg && tg.openTelegramLink) {
+      tg.openTelegramLink(`https://t.me/${DATA.channel}/${p.ch}`);
+      return;
+    }
     // a locked Part asks the bot for the Part itself: the bot sends it when this user bought the series, else offers to buy
     openBot(`w_${s.code}_${p.n}`);
   });
