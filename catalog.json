@@ -1,12 +1,50 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797905873,
+ "updated": 1797906013,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S48",
+   "title": "បីសាចគីង្គក់លេបមេឃ ម៉ូហ្វាន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S48.jpg?v=1797905872",
+   "eps": 101,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "05/01",
+   "free_at": 1799115472,
+   "phase": "red",
+   "blue_at": 1798510672,
+   "rel": 1799115472,
+   "upd": 0,
+   "added": 1797905872,
+   "first": 1797906012,
+   "show": "S25",
+   "season": 4,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false
+    }
+   ]
+  },
   {
    "code": "S571",
    "title": "ព្រះបុត្រាតូច ដំណាក់អានវ៉ា",
