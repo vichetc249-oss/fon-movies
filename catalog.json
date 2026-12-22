@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797950979,
+ "updated": 1797951136,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S573",
+   "title": "ពន្លឺវេទមន្តព្យាបាលឆ្លងកាត់សម័យកាល",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S573.jpg?v=1797948855",
+   "eps": 144,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "05/01",
+   "free_at": 1799158455,
+   "phase": "red",
+   "blue_at": 1798553655,
+   "rel": 1799158455,
+   "upd": 0,
+   "added": 1797948855,
+   "first": 1797951054,
+   "show": "S573",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 158,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 30,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S572",
    "title": "លាក់ខ្លួនដប់ឆ្នាំ ដើម្បីថ្ងៃនេះ",
