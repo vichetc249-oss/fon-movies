@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797913743,
+ "updated": 1797913750,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -102,7 +102,7 @@
    "first": 1797896874,
    "show": "S56",
    "season": 3,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "post": 163,
@@ -774,7 +774,7 @@
      "eps": "1-20",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 195
     },
     {
      "n": 2,
