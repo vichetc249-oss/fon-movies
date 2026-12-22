@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797903887,
+ "updated": 1797904495,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -316,7 +316,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 52,
+   "views": 53,
    "likes": 0,
    "comments": 0,
    "post": 178,
@@ -827,10 +827,7 @@
    "likes": 1,
    "comments": 0,
    "post": 174,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -1722,11 +1719,11 @@
    "cat": "ancient",
    "poster": "posters/S559.jpg?v=1797299676",
    "eps": 142,
-   "free_eps": 18,
-   "price": "$0.25",
+   "free_eps": 108,
+   "price": "$0.15",
    "free_on": "29/12",
    "free_at": 1798509276,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1797904476,
    "rel": 1798509276,
    "upd": 0,
@@ -1750,31 +1747,31 @@
      "n": 2,
      "eps": "19-36",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 22,
-     "locked": true
+     "locked": false
     },
     {
      "n": 4,
      "eps": "55-72",
      "min": 21,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "73-90",
      "min": 18,
-     "locked": true
+     "locked": false
     },
     {
      "n": 6,
      "eps": "91-108",
      "min": 20,
-     "locked": true
+     "locked": false
     },
     {
      "n": 7,
@@ -10451,7 +10448,7 @@
    "first": 1795588819,
    "show": "S32",
    "season": 6,
-   "views": 528,
+   "views": 529,
    "likes": 9,
    "comments": 1,
    "post": 73,
