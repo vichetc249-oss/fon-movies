@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797951456,
+ "updated": 1797951567,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797951054,
    "show": "S573",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -48,6 +48,13 @@
      "n": 2,
      "eps": "21-40",
      "min": 28,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 29,
      "locked": true,
      "ch": 0
     }
@@ -2104,7 +2111,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 208,
+   "views": 209,
    "likes": 3,
    "comments": 0,
    "post": 146,
@@ -6561,7 +6568,7 @@
    "first": 1796081585,
    "show": "S32",
    "season": 7,
-   "views": 825,
+   "views": 826,
    "likes": 4,
    "comments": 0,
    "post": 143,
