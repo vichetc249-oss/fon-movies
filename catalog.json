@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797927445,
+ "updated": 1797928030,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -493,7 +493,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 87,
+   "views": 88,
    "likes": 0,
    "comments": 0,
    "post": 178,
@@ -834,7 +834,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2014,
+   "views": 2016,
    "likes": 59,
    "comments": 0,
    "post": 170,
@@ -2058,7 +2058,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 203,
+   "views": 204,
    "likes": 3,
    "comments": 0,
    "post": 146,
@@ -4186,7 +4186,7 @@
    "first": 1796693452,
    "show": "S64",
    "season": 5,
-   "views": 284,
+   "views": 285,
    "likes": 5,
    "comments": 0,
    "post": 181,
@@ -6295,7 +6295,7 @@
    "first": 1796100470,
    "show": "S518",
    "season": 3,
-   "views": 178,
+   "views": 179,
    "likes": 0,
    "comments": 0,
    "post": 149,
@@ -12410,7 +12410,7 @@
    ]
   }
  ],
- "members": 971,
+ "members": 970,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
