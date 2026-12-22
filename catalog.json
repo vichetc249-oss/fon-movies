@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797923623,
+ "updated": 1797923634,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -493,7 +493,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 76,
+   "views": 77,
    "likes": 0,
    "comments": 0,
    "post": 178,
@@ -12410,7 +12410,7 @@
    ]
   }
  ],
- "members": 975,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
