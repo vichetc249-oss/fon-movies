@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797971519,
+ "updated": 1797971672,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -127,7 +127,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -201,7 +201,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -275,14 +275,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -384,7 +384,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -479,14 +479,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 66
+     "ch": 0
     },
     {
      "n": 3,
@@ -595,14 +595,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 67
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 68
+     "ch": 0
     },
     {
      "n": 3,
@@ -12498,7 +12498,7 @@
    ]
   }
  ],
- "members": 971,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
