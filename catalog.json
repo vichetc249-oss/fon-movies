@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797905431,
+ "updated": 1797905712,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1656,16 +1656,16 @@
    "title": "ឆ្នាំងខបុរាណ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S560.jpg?v=1797300667",
    "eps": 82,
-   "free_eps": 50,
-   "price": "$0.15",
-   "free_on": "22/12",
-   "free_at": 1797905467,
-   "phase": "blue",
-   "blue_at": 1797300667,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1797905467,
    "upd": 0,
    "added": 1797300667,
@@ -1675,7 +1675,7 @@
    "views": 23,
    "likes": 0,
    "comments": 0,
-   "post": 147,
+   "post": 182,
    "badge": null,
    "parts": [
     {
@@ -1700,13 +1700,13 @@
      "n": 4,
      "eps": "51-66",
      "min": 10,
-     "locked": true
+     "locked": false
     },
     {
      "n": 5,
      "eps": "67-82",
      "min": 10,
-     "locked": true
+     "locked": false
     }
    ]
   },
@@ -2074,7 +2074,7 @@
    "first": 1797124771,
    "show": "S539",
    "season": 3,
-   "views": 115,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "post": 123,
