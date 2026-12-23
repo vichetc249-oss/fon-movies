@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798025540,
+ "updated": 1798025603,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -14,7 +14,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S576.jpg?v=1797993556",
+   "poster": "posters/S576.jpg?v=0",
    "eps": 68,
    "free_eps": 17,
    "price": "$0.25",
@@ -42,7 +42,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 69
     },
     {
      "n": 2,
@@ -74,11 +74,11 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S575.jpg?v=1797967107",
+   "poster": "posters/S575.jpg?v=0",
    "eps": 109,
    "free_eps": 19,
    "price": "$0.25",
-   "free_on": "06/01",
+   "free_on": "05/01",
    "free_at": 1799176707,
    "phase": "red",
    "blue_at": 1798571907,
@@ -102,7 +102,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 70
     },
     {
      "n": 2,
@@ -148,11 +148,11 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S116.jpg?v=1797976025",
+   "poster": "posters/S116.jpg?v=0",
    "eps": 81,
    "free_eps": 20,
    "price": "$0.25",
-   "free_on": "06/01",
+   "free_on": "05/01",
    "free_at": 1799185625,
    "phase": "red",
    "blue_at": 1798580825,
@@ -176,7 +176,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 71
     },
     {
      "n": 2,
@@ -215,7 +215,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S573.jpg?v=1797948855",
+   "poster": "posters/S573.jpg?v=0",
    "eps": 144,
    "free_eps": 20,
    "price": "$0.25",
@@ -243,7 +243,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 72
     },
     {
      "n": 2,
@@ -303,7 +303,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S572.jpg?v=1797915661",
+   "poster": "posters/S572.jpg?v=0",
    "eps": 102,
    "free_eps": 20,
    "price": "$0.25",
@@ -328,7 +328,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 60
     },
     {
      "n": 2,
@@ -374,7 +374,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S48.jpg?v=1797905872",
+   "poster": "posters/S48.jpg?v=0",
    "eps": 101,
    "free_eps": 20,
    "price": "$0.25",
@@ -402,7 +402,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 61
     },
     {
      "n": 2,
@@ -448,11 +448,11 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S571.jpg?v=1797896673",
+   "poster": "posters/S571.jpg?v=0",
    "eps": 219,
    "free_eps": 40,
    "price": "$0.25",
-   "free_on": "05/01",
+   "free_on": "04/01",
    "free_at": 1799106273,
    "phase": "red",
    "blue_at": 1798501473,
@@ -476,14 +476,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 0
+     "ch": 62
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 63
     },
     {
      "n": 3,
@@ -557,11 +557,11 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S47.jpg?v=1797894546",
+   "poster": "posters/S47.jpg?v=0",
    "eps": 161,
    "free_eps": 20,
    "price": "$0.25",
-   "free_on": "05/01",
+   "free_on": "04/01",
    "free_at": 1799104146,
    "phase": "red",
    "blue_at": 1798499346,
@@ -585,7 +585,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 64
     },
     {
      "n": 2,
@@ -652,7 +652,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S83.jpg?v=1797211076",
+   "poster": "posters/S83.jpg?v=0",
    "eps": 240,
    "free_eps": 40,
    "price": "$0.25",
@@ -680,14 +680,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 65
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 66
     },
     {
      "n": 3,
@@ -768,7 +768,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S570.jpg?v=1797853646",
+   "poster": "posters/S570.jpg?v=0",
    "eps": 300,
    "free_eps": 40,
    "price": "$0.15",
@@ -796,14 +796,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 67
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 68
     },
     {
      "n": 3,
@@ -905,7 +905,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S46.jpg?v=1797842503",
+   "poster": "posters/S46.jpg?v=0",
    "eps": 246,
    "free_eps": 40,
    "price": "$0.25",
@@ -930,14 +930,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 0
+     "ch": 73
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 74
     },
     {
      "n": 3,
@@ -1025,7 +1025,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S74.jpg?v=1797820652",
+   "poster": "posters/S74.jpg?v=0",
    "eps": 130,
    "free_eps": 20,
    "price": "$0.25",
@@ -1050,7 +1050,7 @@
      "eps": "1-20",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 75
     },
     {
      "n": 2,
@@ -1103,7 +1103,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S02.jpg?v=1797643948",
+   "poster": "posters/S02.jpg?v=0",
    "eps": 142,
    "free_eps": 20,
    "price": "$0.25",
@@ -1128,7 +1128,7 @@
      "eps": "1-20",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 76
     },
     {
      "n": 2,
@@ -1188,7 +1188,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S219.jpg?v=1797747944",
+   "poster": "posters/S219.jpg?v=0",
    "eps": 98,
    "free_eps": 20,
    "price": "$0.25",
@@ -1213,7 +1213,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 77
     },
     {
      "n": 2,
@@ -1252,7 +1252,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S568.jpg?v=1797738875",
+   "poster": "posters/S568.jpg?v=0",
    "eps": 96,
    "free_eps": 20,
    "price": "$0.25",
@@ -1277,7 +1277,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 78
     },
     {
      "n": 2,
@@ -1316,7 +1316,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S567.jpg?v=1797731305",
+   "poster": "posters/S567.jpg?v=0",
    "eps": 129,
    "free_eps": 19,
    "price": "$0.25",
@@ -1341,7 +1341,7 @@
      "eps": "1-19",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 79
     },
     {
      "n": 2,
@@ -1394,11 +1394,11 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S566.jpg?v=1797622870",
+   "poster": "posters/S566.jpg?v=0",
    "eps": 108,
    "free_eps": 20,
    "price": "$0.25",
-   "free_on": "02/01",
+   "free_on": "01/01",
    "free_at": 1798832470,
    "phase": "red",
    "blue_at": 1798227670,
@@ -1419,7 +1419,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 80
     },
     {
      "n": 2,
@@ -1465,7 +1465,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S311.jpg?v=1797612645",
+   "poster": "posters/S311.jpg?v=0",
    "eps": 153,
    "free_eps": 20,
    "price": "$0.25",
@@ -1490,7 +1490,7 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 81
     },
     {
      "n": 2,
@@ -1550,7 +1550,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S565.jpg?v=1797588361",
+   "poster": "posters/S565.jpg?v=0",
    "eps": 144,
    "free_eps": 20,
    "price": "$0.25",
@@ -1575,7 +1575,7 @@
      "eps": "1-20",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 82
     },
     {
      "n": 2,
@@ -1635,7 +1635,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S218.jpg?v=1797506720",
+   "poster": "posters/S218.jpg?v=0",
    "eps": 157,
    "free_eps": 20,
    "price": "$0.25",
@@ -1660,7 +1660,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 83
     },
     {
      "n": 2,
@@ -1720,7 +1720,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S563.jpg?v=1797490401",
+   "poster": "posters/S563.jpg?v=0",
    "eps": 191,
    "free_eps": 39,
    "price": "$0.25",
@@ -1745,14 +1745,14 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 84
     },
     {
      "n": 2,
      "eps": "21-39",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 85
     },
     {
      "n": 3,
@@ -1819,7 +1819,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S115.jpg?v=1797439586",
+   "poster": "posters/S115.jpg?v=0",
    "eps": 793,
    "free_eps": 40,
    "price": "$0.15",
@@ -1844,14 +1844,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 86
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 87
     },
     {
      "n": 3,
@@ -2128,7 +2128,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S562.jpg?v=1797435502",
+   "poster": "posters/S562.jpg?v=0",
    "eps": 64,
    "free_eps": 48,
    "price": "$0.15",
@@ -2185,7 +2185,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S561.jpg?v=1797407444",
+   "poster": "posters/S561.jpg?v=0",
    "eps": 131,
    "free_eps": 100,
    "price": "$0.15",
@@ -2263,7 +2263,7 @@
    "intro": "",
    "tab": "ancient",
    "cat": "ancient",
-   "poster": "posters/S560.jpg?v=1797300667",
+   "poster": "posters/S560.jpg?v=0",
    "eps": 82,
    "free_eps": null,
    "price": null,
@@ -2327,7 +2327,7 @@
    "intro": "",
    "tab": "new",
    "cat": "ancient",
-   "poster": "posters/S559.jpg?v=1797299676",
+   "poster": "posters/S559.jpg?v=0",
    "eps": 142,
    "free_eps": 108,
    "price": "$0.15",
@@ -2412,7 +2412,7 @@
    "intro": "",
    "tab": "ancient",
    "cat": "ancient",
-   "poster": "posters/S558.jpg?v=1797297614",
+   "poster": "posters/S558.jpg?v=0",
    "eps": 100,
    "free_eps": null,
    "price": null,
@@ -2476,7 +2476,7 @@
    "intro": "",
    "tab": "ancient",
    "cat": "ancient",
-   "poster": "posters/S557.jpg?v=1797296057",
+   "poster": "posters/S557.jpg?v=0",
    "eps": 180,
    "free_eps": null,
    "price": null,
@@ -2813,7 +2813,7 @@
    "eps": 117,
    "free_eps": 40,
    "price": "$0.15",
-   "free_on": "27/12",
+   "free_on": "26/12",
    "free_at": 1798325795,
    "phase": "blue",
    "blue_at": 1797720995,
@@ -12693,7 +12693,7 @@
    ]
   }
  ],
- "members": 5,
- "channel": "fonmovieskh",
+ "members": 962,
+ "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
