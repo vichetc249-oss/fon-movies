@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="47e497c15c">
+<meta name="pv" content="0015eede5b">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -326,7 +326,7 @@ function dlButton(s){
     const d = new Date(open), dd = String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
     return `<button class="buy dlb wait" disabled><span class="b1">🆕 រឿងថ្មី — មើលក្នុង App សិន</span><span class="b2">⬇️ ទាញយកបាននៅថ្ងៃ ${dd}</span></button>`;
   }
-  return `<button class="buy dlb" onclick="openBot('dl_${esc(s.code)}')"><span class="b1">⬇️ ទាញយករឿងនេះ · ${price}</span>`
+  return `<button class="buy dlb" onclick="openBot('dl_${esc(s.code)}')"><span class="b1">⬇️ ទាញយករឿងនេះ (Download) · ${price}</span>`
        + `<span class="b2">🏷 កំពុងលក់ — រក្សាទុកក្នុងទូរស័ព្ទ មើលពេលណាក៏បាន</span></button>`;
 }
 const daysLeft = s => s.free_at ? Math.max(1, Math.ceil((s.free_at * 1000 - Date.now()) / 864e5)) : 0;
@@ -431,7 +431,7 @@ function sheet(code){
     </div><div class="sbody">
     <div class="parts">${parts.map(p => `<button class="part ${p.locked?'lock':''}" data-n="${p.n}">
         <span class="ic">${p.locked?'🔒':'▶'}</span><span><b>វីដេអូទី ${p.n}</b><small>${p.eps ? 'ភាគ '+esc(p.eps) : ''}${p.min ? ' · '+p.min+' នាទី' : ''}</small></span></button>`).join('')}</div>
-    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ · ${esc(s.price)}</span><span class="b2">${ph(s) === 'gold' ? 'ឬជាវ VIP មើលគ្រប់រឿង' : `ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ`}</span></button>` : ''}
+    ${anyLock ? `<button class="buy" onclick="openBot('buy_${esc(s.code)}')"><span class="b1">🔓 បង់ម្តង មើលរឿងនេះ (Watch) · ${esc(s.price)}</span><span class="b2">${ph(s) === 'gold' ? 'ឬជាវ VIP មើលគ្រប់រឿង' : `ឬរង់ចាំ ${khnum(daysLeft(s))} ថ្ងៃទៀតដោះសោរ`}</span></button>` : ''}
     ${anyLock && DATA.vip ? `<button class="buy vipb" onclick="openBot('buy_VIP')"><span class="b1">⭐ ឬជា VIP · ${esc(DATA.vip)}</span><span class="b2">មើលគ្រប់រឿងទាំងអស់ + ជជែក</span></button>` : ''}
     ${dlButton(s)}
     <button class="talk" onclick="share('${esc(s.code)}')">📤 ចែករំលែករឿងនេះ — Facebook · Telegram · Messenger…</button>
