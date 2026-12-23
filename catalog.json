@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798024668,
+ "updated": 1798025540,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -42,7 +42,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 69
+     "ch": 0
     },
     {
      "n": 2,
@@ -88,7 +88,7 @@
    "first": 1797992718,
    "show": "S575",
    "season": 0,
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "comments": 0,
    "post": 183,
@@ -102,7 +102,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 70
+     "ch": 0
     },
     {
      "n": 2,
@@ -176,7 +176,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 71
+     "ch": 0
     },
     {
      "n": 2,
@@ -243,7 +243,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 72
+     "ch": 0
     },
     {
      "n": 2,
@@ -328,7 +328,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -402,7 +402,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -476,14 +476,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -585,7 +585,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -680,14 +680,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 66
+     "ch": 0
     },
     {
      "n": 3,
@@ -782,7 +782,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 114,
+   "views": 115,
    "likes": 0,
    "comments": 0,
    "post": 178,
@@ -796,14 +796,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 67
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 68
+     "ch": 0
     },
     {
      "n": 3,
@@ -930,14 +930,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 73
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 74
+     "ch": 0
     },
     {
      "n": 3,
@@ -1050,7 +1050,7 @@
      "eps": "1-20",
      "min": 32,
      "locked": false,
-     "ch": 75
+     "ch": 0
     },
     {
      "n": 2,
@@ -1117,7 +1117,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2160,
+   "views": 2161,
    "likes": 69,
    "comments": 0,
    "post": 170,
@@ -1128,7 +1128,7 @@
      "eps": "1-20",
      "min": 26,
      "locked": false,
-     "ch": 76
+     "ch": 0
     },
     {
      "n": 2,
@@ -1213,7 +1213,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 77
+     "ch": 0
     },
     {
      "n": 2,
@@ -1277,7 +1277,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 78
+     "ch": 0
     },
     {
      "n": 2,
@@ -1341,7 +1341,7 @@
      "eps": "1-19",
      "min": 30,
      "locked": false,
-     "ch": 79
+     "ch": 0
     },
     {
      "n": 2,
@@ -1419,7 +1419,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 80
+     "ch": 0
     },
     {
      "n": 2,
@@ -1490,7 +1490,7 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 81
+     "ch": 0
     },
     {
      "n": 2,
@@ -1575,7 +1575,7 @@
      "eps": "1-20",
      "min": 29,
      "locked": false,
-     "ch": 82
+     "ch": 0
     },
     {
      "n": 2,
@@ -1660,7 +1660,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 83
+     "ch": 0
     },
     {
      "n": 2,
@@ -1745,14 +1745,14 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 84
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-39",
      "min": 19,
      "locked": false,
-     "ch": 85
+     "ch": 0
     },
     {
      "n": 3,
@@ -1844,14 +1844,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 86
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 87
+     "ch": 0
     },
     {
      "n": 3,
@@ -2894,7 +2894,7 @@
    "first": 1797209353,
    "show": "S43",
    "season": 9,
-   "views": 179,
+   "views": 180,
    "likes": 5,
    "comments": 0,
    "post": 133,
@@ -4292,7 +4292,7 @@
    "first": 1796700173,
    "show": "S114",
    "season": 1,
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 0,
    "post": 148,
@@ -7321,7 +7321,7 @@
    "first": 1795916363,
    "show": "S19",
    "season": 4,
-   "views": 211,
+   "views": 212,
    "likes": 2,
    "comments": 0,
    "post": 102,
@@ -10678,7 +10678,7 @@
    "first": 1795666357,
    "show": "S0",
    "season": 11,
-   "views": 903,
+   "views": 905,
    "likes": 56,
    "comments": 4,
    "post": 78,
@@ -12693,7 +12693,7 @@
    ]
   }
  ],
- "members": 962,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
