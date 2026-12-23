@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798012456,
+ "updated": 1798013328,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797993913,
    "show": "S576",
    "season": 0,
-   "views": 7,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -42,7 +42,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 69
+     "ch": 0
     },
     {
      "n": 2,
@@ -102,7 +102,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 70
+     "ch": 0
     },
     {
      "n": 2,
@@ -162,7 +162,7 @@
    "first": 1797991605,
    "show": "S116",
    "season": 1,
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -176,7 +176,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 71
+     "ch": 0
     },
     {
      "n": 2,
@@ -229,7 +229,7 @@
    "first": 1797951054,
    "show": "S573",
    "season": 0,
-   "views": 40,
+   "views": 41,
    "likes": 1,
    "comments": 0,
    "post": 158,
@@ -243,7 +243,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 72
+     "ch": 0
     },
     {
      "n": 2,
@@ -328,7 +328,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -402,7 +402,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -476,14 +476,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -585,7 +585,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -680,14 +680,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 66
+     "ch": 0
     },
     {
      "n": 3,
@@ -796,14 +796,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 67
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 68
+     "ch": 0
     },
     {
      "n": 3,
@@ -933,14 +933,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 73
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 74
+     "ch": 0
     },
     {
      "n": 3,
@@ -1120,7 +1120,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2123,
+   "views": 2124,
    "likes": 67,
    "comments": 0,
    "post": 170,
@@ -4352,7 +4352,7 @@
    "first": 1796697244,
    "show": "S525",
    "season": 2,
-   "views": 471,
+   "views": 472,
    "likes": 8,
    "comments": 0,
    "post": 183,
@@ -4897,7 +4897,7 @@
    "first": 1796530617,
    "show": "S539",
    "season": 0,
-   "views": 169,
+   "views": 170,
    "likes": 1,
    "comments": 0,
    "post": 138,
@@ -9446,7 +9446,7 @@
    "first": 1795740960,
    "show": "S61",
    "season": 1,
-   "views": 38,
+   "views": 39,
    "likes": 0,
    "comments": 0,
    "post": 91,
@@ -10146,7 +10146,7 @@
    "first": 1795710382,
    "show": "S57",
    "season": 1,
-   "views": 341,
+   "views": 342,
    "likes": 5,
    "comments": 0,
    "post": 81,
@@ -10681,7 +10681,7 @@
    "first": 1795666357,
    "show": "S0",
    "season": 11,
-   "views": 900,
+   "views": 901,
    "likes": 56,
    "comments": 4,
    "post": 78,
@@ -12696,7 +12696,7 @@
    ]
   }
  ],
- "members": 967,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
