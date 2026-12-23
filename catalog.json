@@ -1,79 +1,12 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797993437,
+ "updated": 1797993556,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
-  {
-   "code": "S116",
-   "title": "ឆ្នាំងទេពប្រមូលទ្រព្យ",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S116.jpg?v=1797976025",
-   "eps": 81,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "06/01",
-   "free_at": 1799185625,
-   "phase": "red",
-   "blue_at": 1798580825,
-   "rel": 1799185625,
-   "upd": 0,
-   "added": 1797992599,
-   "first": 1797991605,
-   "show": "S116",
-   "season": 1,
-   "views": 5,
-   "likes": 0,
-   "comments": 0,
-   "post": 158,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 20,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 24,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "81-81",
-     "min": 1,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
   {
    "code": "S575",
    "title": "បុរសទំនេរ ក្នុងរជ្ជកាលចិនក្វាន់",
@@ -91,7 +24,7 @@
    "blue_at": 1798571907,
    "rel": 1799176707,
    "upd": 0,
-   "added": 1797967107,
+   "added": 1797993555,
    "first": 1797992718,
    "show": "S575",
    "season": 0,
@@ -136,6 +69,80 @@
      "n": 5,
      "eps": "74-91",
      "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "92-109",
+     "min": 21,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S116",
+   "title": "ឆ្នាំងទេពប្រមូលទ្រព្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S116.jpg?v=1797976025",
+   "eps": 81,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "06/01",
+   "free_at": 1799185625,
+   "phase": "red",
+   "blue_at": 1798580825,
+   "rel": 1799185625,
+   "upd": 0,
+   "added": 1797992599,
+   "first": 1797991605,
+   "show": "S116",
+   "season": 1,
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "post": 158,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 20,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 24,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-81",
+     "min": 1,
      "locked": true,
      "ch": 0
     }
@@ -250,7 +257,7 @@
    "first": 1797915778,
    "show": "S572",
    "season": 0,
-   "views": 62,
+   "views": 63,
    "likes": 0,
    "comments": 0,
    "post": 168,
@@ -979,10 +986,7 @@
    "likes": 2,
    "comments": 0,
    "post": 177,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
