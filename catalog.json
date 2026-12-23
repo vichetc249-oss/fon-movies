@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798013716,
+ "updated": 1798014227,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797993913,
    "show": "S576",
    "season": 0,
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -42,7 +42,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 69
+     "ch": 0
     },
     {
      "n": 2,
@@ -102,7 +102,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 70
+     "ch": 0
     },
     {
      "n": 2,
@@ -176,7 +176,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 71
+     "ch": 0
     },
     {
      "n": 2,
@@ -243,7 +243,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 72
+     "ch": 0
     },
     {
      "n": 2,
@@ -328,7 +328,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -402,7 +402,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -476,14 +476,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -585,7 +585,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -680,14 +680,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 66
+     "ch": 0
     },
     {
      "n": 3,
@@ -796,14 +796,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 67
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 68
+     "ch": 0
     },
     {
      "n": 3,
@@ -933,14 +933,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 73
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 74
+     "ch": 0
     },
     {
      "n": 3,
@@ -6801,7 +6801,7 @@
    "first": 1796081585,
    "show": "S32",
    "season": 7,
-   "views": 853,
+   "views": 854,
    "likes": 4,
    "comments": 0,
    "post": 143,
@@ -12696,7 +12696,7 @@
    ]
   }
  ],
- "members": 966,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
