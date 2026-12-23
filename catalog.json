@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798044070,
+ "updated": 1798044673,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1111,7 +1111,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2194,
+   "views": 2195,
    "likes": 70,
    "comments": 0,
    "post": 170,
@@ -1558,7 +1558,7 @@
    "first": 1797588519,
    "show": "S64",
    "season": 6,
-   "views": 182,
+   "views": 183,
    "likes": 5,
    "comments": 0,
    "post": 168,
@@ -1811,16 +1811,16 @@
    "title": "ត្រឡប់ទៅឆ្នាំ1977វិញ៖ ចាប់ផ្ដើមពីកាំភ្លើងបរបាញ់",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S115.jpg?v=0",
    "eps": 793,
-   "free_eps": 40,
-   "price": "$0.15",
-   "free_on": "23/12",
-   "free_at": 1798044386,
-   "phase": "blue",
-   "blue_at": 1797439586,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798044386,
    "upd": 0,
    "added": 1797439586,
@@ -1851,266 +1851,266 @@
      "n": 3,
      "eps": "41-60",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 12,
      "eps": "221-240",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 13,
      "eps": "241-260",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 14,
      "eps": "261-280",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 15,
      "eps": "281-300",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 16,
      "eps": "301-320",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 17,
      "eps": "321-340",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 18,
      "eps": "341-360",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 19,
      "eps": "361-380",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 20,
      "eps": "381-400",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 21,
      "eps": "401-420",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 22,
      "eps": "421-440",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 23,
      "eps": "441-460",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 24,
      "eps": "461-480",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 25,
      "eps": "481-500",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 26,
      "eps": "501-520",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 27,
      "eps": "521-540",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 28,
      "eps": "541-560",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 29,
      "eps": "561-580",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 30,
      "eps": "581-600",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 31,
      "eps": "601-620",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 32,
      "eps": "621-640",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 33,
      "eps": "641-660",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 34,
      "eps": "661-679",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 35,
      "eps": "680-698",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 36,
      "eps": "699-717",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 37,
      "eps": "718-736",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 38,
      "eps": "737-755",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 39,
      "eps": "756-774",
      "min": 15,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 40,
      "eps": "775-793",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -7046,7 +7046,7 @@
    "first": 1795949977,
    "show": "S110",
    "season": 2,
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "post": 101,
