@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797991604,
+ "updated": 1797991605,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S116",
+   "title": "ឆ្នាំងទេពប្រមូលទ្រព្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S116.jpg?v=1797976025",
+   "eps": 81,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "06/01",
+   "free_at": 1799185625,
+   "phase": "red",
+   "blue_at": 1798580825,
+   "rel": 1799185625,
+   "upd": 0,
+   "added": 1797976025,
+   "first": 1797991605,
+   "show": "S116",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 20,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S573",
    "title": "ពន្លឺវេទមន្តព្យាបាលឆ្លងកាត់សម័យកាល",
