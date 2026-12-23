@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797992408,
+ "updated": 1797992591,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797991605,
    "show": "S116",
    "season": 1,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "post": 158,
@@ -54,6 +54,13 @@
     {
      "n": 3,
      "eps": "41-60",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
      "min": 23,
      "locked": true,
      "ch": 0
@@ -12551,7 +12558,7 @@
    ]
   }
  ],
- "members": 970,
+ "members": 969,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
