@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798029564,
+ "updated": 1798030168,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -88,7 +88,7 @@
    "first": 1797992718,
    "show": "S575",
    "season": 0,
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "post": 183,
@@ -670,10 +670,7 @@
    "likes": 6,
    "comments": 1,
    "post": 73,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -1114,7 +1111,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2167,
+   "views": 2172,
    "likes": 69,
    "comments": 0,
    "post": 170,
@@ -2338,7 +2335,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 215,
+   "views": 216,
    "likes": 3,
    "comments": 0,
    "post": 146,
@@ -6064,7 +6061,7 @@
    "first": 1796190011,
    "show": "S525",
    "season": 1,
-   "views": 279,
+   "views": 280,
    "likes": 11,
    "comments": 1,
    "post": 107,
@@ -7318,7 +7315,7 @@
    "first": 1795916363,
    "show": "S19",
    "season": 4,
-   "views": 215,
+   "views": 216,
    "likes": 2,
    "comments": 0,
    "post": 102,
@@ -9943,7 +9940,7 @@
    "show": "S57",
    "season": 2,
    "views": 288,
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
    "post": 81,
    "badge": null,
@@ -12690,7 +12687,7 @@
    ]
   }
  ],
- "members": 962,
+ "members": 961,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
