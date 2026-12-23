@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797992600,
+ "updated": 1797992719,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -70,6 +70,45 @@
      "eps": "81-81",
      "min": 1,
      "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S575",
+   "title": "បុរសទំនេរ ក្នុងរជ្ជកាលចិនក្វាន់",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S575.jpg?v=1797967107",
+   "eps": 109,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "06/01",
+   "free_at": 1799176707,
+   "phase": "red",
+   "blue_at": 1798571907,
+   "rel": 1799176707,
+   "upd": 0,
+   "added": 1797967107,
+   "first": 1797992718,
+   "show": "S575",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 21,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -4341,7 +4380,7 @@
    "first": 1796693452,
    "show": "S64",
    "season": 5,
-   "views": 331,
+   "views": 332,
    "likes": 5,
    "comments": 0,
    "post": 181,
@@ -11926,7 +11965,7 @@
    "first": 1795587323,
    "show": "S32",
    "season": 5,
-   "views": 232,
+   "views": 233,
    "likes": 2,
    "comments": 1,
    "post": 73,
