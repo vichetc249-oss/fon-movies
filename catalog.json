@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798034399,
+ "updated": 1798034419,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -2335,7 +2335,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 217,
+   "views": 218,
    "likes": 3,
    "comments": 0,
    "post": 146,
@@ -2658,21 +2658,21 @@
      "eps": "1-19",
      "min": 50,
      "locked": false,
-     "ch": 0
+     "ch": 127
     },
     {
      "n": 2,
      "eps": "20-38",
      "min": 38,
      "locked": false,
-     "ch": 0
+     "ch": 128
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 42,
      "locked": false,
-     "ch": 0
+     "ch": 129
     },
     {
      "n": 4,
