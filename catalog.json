@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798007619,
+ "updated": 1798007982,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797993913,
    "show": "S576",
    "season": 0,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -328,7 +328,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 60
     },
     {
      "n": 2,
@@ -402,7 +402,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 61
     },
     {
      "n": 2,
@@ -476,14 +476,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 0
+     "ch": 62
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 63
     },
     {
      "n": 3,
@@ -585,7 +585,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 64
     },
     {
      "n": 2,
@@ -680,14 +680,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 65
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 66
     },
     {
      "n": 3,
@@ -796,14 +796,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 67
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 68
     },
     {
      "n": 3,
@@ -2897,7 +2897,7 @@
    "first": 1797209353,
    "show": "S43",
    "season": 9,
-   "views": 173,
+   "views": 174,
    "likes": 5,
    "comments": 0,
    "post": 133,
@@ -7324,7 +7324,7 @@
    "first": 1795916363,
    "show": "S19",
    "season": 4,
-   "views": 198,
+   "views": 199,
    "likes": 2,
    "comments": 0,
    "post": 102,
@@ -7451,7 +7451,7 @@
    "first": 1795912260,
    "show": "S19",
    "season": 3,
-   "views": 146,
+   "views": 147,
    "likes": 4,
    "comments": 0,
    "post": 102,
@@ -11958,7 +11958,7 @@
    "first": 1795588819,
    "show": "S32",
    "season": 6,
-   "views": 552,
+   "views": 553,
    "likes": 9,
    "comments": 1,
    "post": 73,
@@ -12696,7 +12696,7 @@
    ]
   }
  ],
- "members": 5,
- "channel": "fonmovieskh",
+ "members": 969,
+ "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
