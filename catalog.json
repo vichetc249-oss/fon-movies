@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798031993,
+ "updated": 1798032586,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1797993913,
    "show": "S576",
    "season": 0,
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -462,7 +462,7 @@
    "first": 1797896874,
    "show": "S56",
    "season": 3,
-   "views": 36,
+   "views": 38,
    "likes": 0,
    "comments": 0,
    "post": 163,
@@ -666,7 +666,7 @@
    "first": 1797211278,
    "show": "S32",
    "season": 8,
-   "views": 385,
+   "views": 386,
    "likes": 6,
    "comments": 1,
    "post": 73,
@@ -1111,7 +1111,7 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2178,
+   "views": 2179,
    "likes": 69,
    "comments": 0,
    "post": 170,
@@ -7612,7 +7612,7 @@
    "first": 1795907555,
    "show": "S19",
    "season": 1,
-   "views": 113,
+   "views": 114,
    "likes": 3,
    "comments": 0,
    "post": 102,
@@ -9939,7 +9939,7 @@
    "first": 1795714564,
    "show": "S57",
    "season": 2,
-   "views": 289,
+   "views": 290,
    "likes": 8,
    "comments": 0,
    "post": 81,
@@ -12687,7 +12687,7 @@
    ]
   }
  ],
- "members": 961,
+ "members": 959,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
