@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1797994779,
+ "updated": 1797994963,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1798598356,
    "rel": 1799203156,
    "upd": 0,
-   "added": 1797994267,
+   "added": 1797994963,
    "first": 1797993913,
    "show": "S576",
    "season": 0,
@@ -57,6 +57,13 @@
      "min": 30,
      "locked": true,
      "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "52-68",
+     "min": 33,
+     "locked": true,
+     "ch": 0
     }
    ]
   },
@@ -81,7 +88,7 @@
    "first": 1797992718,
    "show": "S575",
    "season": 0,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "post": 183,
