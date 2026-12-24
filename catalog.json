@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798083216,
+ "updated": 1798083332,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -70,6 +70,45 @@
      "eps": "69-84",
      "min": 30,
      "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S220",
+   "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S220.jpg?v=1798012355",
+   "eps": 20,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "06/01",
+   "free_at": 1799221955,
+   "phase": "red",
+   "blue_at": 1798617155,
+   "rel": 1799221955,
+   "upd": 0,
+   "added": 1798012355,
+   "first": 1798083332,
+   "show": "S220",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 28,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -3746,16 +3785,16 @@
    "title": "រដូវកាលទី១ និស្សិតក្រីក្រ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S547.jpg?v=1796873712",
    "eps": 150,
-   "free_eps": 114,
-   "price": "$0.15",
-   "free_on": "24/12",
-   "free_at": 1798083312,
-   "phase": "blue",
-   "blue_at": 1797478512,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798083312,
    "upd": 0,
    "added": 1796873712,
@@ -3814,14 +3853,14 @@
      "n": 7,
      "eps": "115-132",
      "min": 27,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 8,
      "eps": "133-150",
      "min": 30,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
