@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798082881,
+ "updated": 1798083056,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -15,7 +15,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S578.jpg?v=1798081617",
-   "eps": 51,
+   "eps": 68,
    "free_eps": 34,
    "price": "$0.25",
    "free_on": "07/01",
@@ -55,6 +55,13 @@
      "n": 3,
      "eps": "35-51",
      "min": 32,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "52-68",
+     "min": 27,
      "locked": true,
      "ch": 0
     }
@@ -6616,7 +6623,7 @@
    "first": 1796100470,
    "show": "S518",
    "season": 3,
-   "views": 188,
+   "views": 189,
    "likes": 0,
    "comments": 0,
    "post": 149,
@@ -8835,7 +8842,7 @@
    "first": 1795802549,
    "show": "S25",
    "season": 2,
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 0,
    "post": 90,
