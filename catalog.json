@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798083981,
+ "updated": 1798084090,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -82,7 +82,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S220.jpg?v=1798012355",
-   "eps": 80,
+   "eps": 96,
    "free_eps": 40,
    "price": "$0.25",
    "free_on": "06/01",
@@ -129,6 +129,13 @@
      "n": 4,
      "eps": "61-80",
      "min": 30,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-96",
+     "min": 22,
      "locked": true,
      "ch": 0
     }
@@ -6910,7 +6917,7 @@
    "first": 1796081585,
    "show": "S32",
    "season": 7,
-   "views": 866,
+   "views": 867,
    "likes": 4,
    "comments": 0,
    "post": 143,
