@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798081632,
+ "updated": 1798081718,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -3216,28 +3216,28 @@
      "eps": "1-17",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 205
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 206
     },
     {
      "n": 3,
      "eps": "35-51",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 207
     },
     {
      "n": 4,
      "eps": "52-68",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 208
     },
     {
      "n": 5,
@@ -3780,7 +3780,7 @@
    "first": 1796870522,
    "show": "S536",
    "season": 2,
-   "views": 50,
+   "views": 51,
    "likes": 0,
    "comments": 0,
    "post": 203,
