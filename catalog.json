@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798093067,
+ "updated": 1798093319,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -31,7 +31,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "post": 183,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -39,7 +39,7 @@
      "eps": "1-10",
      "min": 10,
      "locked": false,
-     "ch": 213
+     "ch": 0
     },
     {
      "n": 2,
@@ -102,7 +102,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "post": 212,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -113,7 +113,7 @@
      "eps": "1-10",
      "min": 19,
      "locked": false,
-     "ch": 212
+     "ch": 0
     },
     {
      "n": 2,
@@ -166,10 +166,10 @@
    "first": 1798084542,
    "show": "S116",
    "season": 2,
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
-   "post": 211,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -180,7 +180,7 @@
      "eps": "1-20",
      "min": 22,
      "locked": false,
-     "ch": 211
+     "ch": 0
     },
     {
      "n": 2,
@@ -236,7 +236,7 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "post": 211,
+   "post": 0,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
@@ -247,14 +247,14 @@
      "eps": "1-17",
      "min": 27,
      "locked": false,
-     "ch": 209
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 27,
      "locked": false,
-     "ch": 210
+     "ch": 0
     },
     {
      "n": 3,
@@ -303,7 +303,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "post": 212,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -314,14 +314,14 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 214
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 29,
      "locked": false,
-     "ch": 215
+     "ch": 0
     },
     {
      "n": 3,
@@ -370,7 +370,7 @@
    "views": 22,
    "likes": 0,
    "comments": 0,
-   "post": 109,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -381,7 +381,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 69
+     "ch": 0
     },
     {
      "n": 2,
@@ -430,7 +430,7 @@
    "views": 43,
    "likes": 0,
    "comments": 0,
-   "post": 183,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -441,7 +441,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 70
+     "ch": 0
     },
     {
      "n": 2,
@@ -504,7 +504,7 @@
    "views": 21,
    "likes": 0,
    "comments": 0,
-   "post": 158,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -515,7 +515,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 71
+     "ch": 0
     },
     {
      "n": 2,
@@ -571,7 +571,7 @@
    "views": 43,
    "likes": 1,
    "comments": 0,
-   "post": 158,
+   "post": 0,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -582,7 +582,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 72
+     "ch": 0
     },
     {
      "n": 2,
@@ -659,7 +659,7 @@
    "views": 71,
    "likes": 0,
    "comments": 0,
-   "post": 168,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -667,7 +667,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 60
+     "ch": 0
     },
     {
      "n": 2,
@@ -730,7 +730,7 @@
    "views": 23,
    "likes": 0,
    "comments": 0,
-   "post": 90,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -738,7 +738,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 61
+     "ch": 0
     },
     {
      "n": 2,
@@ -801,7 +801,7 @@
    "views": 41,
    "likes": 0,
    "comments": 0,
-   "post": 163,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -809,14 +809,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 62
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 63
+     "ch": 0
     },
     {
      "n": 3,
@@ -907,7 +907,7 @@
    "views": 40,
    "likes": 0,
    "comments": 0,
-   "post": 91,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -915,7 +915,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 64
+     "ch": 0
     },
     {
      "n": 2,
@@ -999,7 +999,7 @@
    "views": 398,
    "likes": 6,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1007,14 +1007,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 65
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 66
+     "ch": 0
     },
     {
      "n": 3,
@@ -1112,7 +1112,7 @@
    "views": 118,
    "likes": 0,
    "comments": 0,
-   "post": 178,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1120,14 +1120,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 67
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 68
+     "ch": 0
     },
     {
      "n": 3,
@@ -1246,7 +1246,7 @@
    "views": 76,
    "likes": 1,
    "comments": 0,
-   "post": 177,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1254,14 +1254,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 73
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 74
+     "ch": 0
     },
     {
      "n": 3,
@@ -1366,7 +1366,7 @@
    "views": 89,
    "likes": 2,
    "comments": 0,
-   "post": 177,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1374,7 +1374,7 @@
      "eps": "1-20",
      "min": 32,
      "locked": false,
-     "ch": 75
+     "ch": 0
     },
     {
      "n": 2,
@@ -1444,7 +1444,7 @@
    "views": 2213,
    "likes": 71,
    "comments": 0,
-   "post": 170,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1452,7 +1452,7 @@
      "eps": "1-20",
      "min": 26,
      "locked": false,
-     "ch": 76
+     "ch": 0
     },
     {
      "n": 2,
@@ -1529,7 +1529,7 @@
    "views": 34,
    "likes": 3,
    "comments": 0,
-   "post": 174,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1537,7 +1537,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 77
+     "ch": 0
     },
     {
      "n": 2,
@@ -1593,7 +1593,7 @@
    "views": 103,
    "likes": 3,
    "comments": 0,
-   "post": 175,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1601,7 +1601,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 78
+     "ch": 0
     },
     {
      "n": 2,
@@ -1657,7 +1657,7 @@
    "views": 75,
    "likes": 1,
    "comments": 0,
-   "post": 174,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1665,7 +1665,7 @@
      "eps": "1-19",
      "min": 30,
      "locked": false,
-     "ch": 79
+     "ch": 0
     },
     {
      "n": 2,
@@ -1735,7 +1735,7 @@
    "views": 81,
    "likes": 1,
    "comments": 0,
-   "post": 170,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1743,7 +1743,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 80
+     "ch": 0
     },
     {
      "n": 2,
@@ -1806,7 +1806,7 @@
    "views": 77,
    "likes": 1,
    "comments": 0,
-   "post": 169,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1814,7 +1814,7 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 81
+     "ch": 0
     },
     {
      "n": 2,
@@ -1891,7 +1891,7 @@
    "views": 183,
    "likes": 5,
    "comments": 0,
-   "post": 168,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1899,7 +1899,7 @@
      "eps": "1-20",
      "min": 29,
      "locked": false,
-     "ch": 82
+     "ch": 0
     },
     {
      "n": 2,
@@ -1976,7 +1976,7 @@
    "views": 58,
    "likes": 0,
    "comments": 0,
-   "post": 161,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -1984,7 +1984,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 83
+     "ch": 0
     },
     {
      "n": 2,
@@ -2061,7 +2061,7 @@
    "views": 126,
    "likes": 2,
    "comments": 0,
-   "post": 161,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2069,14 +2069,14 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 84
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-39",
      "min": 19,
      "locked": false,
-     "ch": 85
+     "ch": 0
     },
     {
      "n": 3,
@@ -2160,7 +2160,7 @@
    "views": 193,
    "likes": 1,
    "comments": 0,
-   "post": 158,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2168,280 +2168,280 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 86
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 87
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 17,
      "locked": false,
-     "ch": 140
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 19,
      "locked": false,
-     "ch": 141
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 19,
      "locked": false,
-     "ch": 142
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 19,
      "locked": false,
-     "ch": 143
+     "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 18,
      "locked": false,
-     "ch": 144
+     "ch": 0
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 18,
      "locked": false,
-     "ch": 145
+     "ch": 0
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 19,
      "locked": false,
-     "ch": 146
+     "ch": 0
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 19,
      "locked": false,
-     "ch": 147
+     "ch": 0
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
      "locked": false,
-     "ch": 148
+     "ch": 0
     },
     {
      "n": 12,
      "eps": "221-240",
      "min": 17,
      "locked": false,
-     "ch": 149
+     "ch": 0
     },
     {
      "n": 13,
      "eps": "241-260",
      "min": 17,
      "locked": false,
-     "ch": 150
+     "ch": 0
     },
     {
      "n": 14,
      "eps": "261-280",
      "min": 18,
      "locked": false,
-     "ch": 151
+     "ch": 0
     },
     {
      "n": 15,
      "eps": "281-300",
      "min": 18,
      "locked": false,
-     "ch": 152
+     "ch": 0
     },
     {
      "n": 16,
      "eps": "301-320",
      "min": 18,
      "locked": false,
-     "ch": 153
+     "ch": 0
     },
     {
      "n": 17,
      "eps": "321-340",
      "min": 18,
      "locked": false,
-     "ch": 154
+     "ch": 0
     },
     {
      "n": 18,
      "eps": "341-360",
      "min": 19,
      "locked": false,
-     "ch": 155
+     "ch": 0
     },
     {
      "n": 19,
      "eps": "361-380",
      "min": 18,
      "locked": false,
-     "ch": 156
+     "ch": 0
     },
     {
      "n": 20,
      "eps": "381-400",
      "min": 19,
      "locked": false,
-     "ch": 157
+     "ch": 0
     },
     {
      "n": 21,
      "eps": "401-420",
      "min": 16,
      "locked": false,
-     "ch": 158
+     "ch": 0
     },
     {
      "n": 22,
      "eps": "421-440",
      "min": 15,
      "locked": false,
-     "ch": 159
+     "ch": 0
     },
     {
      "n": 23,
      "eps": "441-460",
      "min": 15,
      "locked": false,
-     "ch": 160
+     "ch": 0
     },
     {
      "n": 24,
      "eps": "461-480",
      "min": 15,
      "locked": false,
-     "ch": 161
+     "ch": 0
     },
     {
      "n": 25,
      "eps": "481-500",
      "min": 16,
      "locked": false,
-     "ch": 162
+     "ch": 0
     },
     {
      "n": 26,
      "eps": "501-520",
      "min": 16,
      "locked": false,
-     "ch": 163
+     "ch": 0
     },
     {
      "n": 27,
      "eps": "521-540",
      "min": 16,
      "locked": false,
-     "ch": 164
+     "ch": 0
     },
     {
      "n": 28,
      "eps": "541-560",
      "min": 17,
      "locked": false,
-     "ch": 165
+     "ch": 0
     },
     {
      "n": 29,
      "eps": "561-580",
      "min": 16,
      "locked": false,
-     "ch": 166
+     "ch": 0
     },
     {
      "n": 30,
      "eps": "581-600",
      "min": 16,
      "locked": false,
-     "ch": 167
+     "ch": 0
     },
     {
      "n": 31,
      "eps": "601-620",
      "min": 16,
      "locked": false,
-     "ch": 168
+     "ch": 0
     },
     {
      "n": 32,
      "eps": "621-640",
      "min": 15,
      "locked": false,
-     "ch": 169
+     "ch": 0
     },
     {
      "n": 33,
      "eps": "641-660",
      "min": 17,
      "locked": false,
-     "ch": 170
+     "ch": 0
     },
     {
      "n": 34,
      "eps": "661-679",
      "min": 15,
      "locked": false,
-     "ch": 171
+     "ch": 0
     },
     {
      "n": 35,
      "eps": "680-698",
      "min": 15,
      "locked": false,
-     "ch": 172
+     "ch": 0
     },
     {
      "n": 36,
      "eps": "699-717",
      "min": 15,
      "locked": false,
-     "ch": 173
+     "ch": 0
     },
     {
      "n": 37,
      "eps": "718-736",
      "min": 15,
      "locked": false,
-     "ch": 174
+     "ch": 0
     },
     {
      "n": 38,
      "eps": "737-755",
      "min": 16,
      "locked": false,
-     "ch": 175
+     "ch": 0
     },
     {
      "n": 39,
      "eps": "756-774",
      "min": 15,
      "locked": false,
-     "ch": 176
+     "ch": 0
     },
     {
      "n": 40,
      "eps": "775-793",
      "min": 16,
      "locked": false,
-     "ch": 177
+     "ch": 0
     }
    ]
   },
@@ -2469,7 +2469,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "post": 157,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2477,28 +2477,28 @@
      "eps": "1-16",
      "min": 20,
      "locked": false,
-     "ch": 88
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "17-32",
      "min": 11,
      "locked": false,
-     "ch": 89
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "33-48",
      "min": 10,
      "locked": false,
-     "ch": 90
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "49-64",
      "min": 11,
      "locked": false,
-     "ch": 178
+     "ch": 0
     }
    ]
   },
@@ -2526,7 +2526,7 @@
    "views": 142,
    "likes": 5,
    "comments": 0,
-   "post": 162,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2534,35 +2534,35 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 91
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 92
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 26,
      "locked": false,
-     "ch": 93
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 20,
      "locked": false,
-     "ch": 94
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 20,
      "locked": false,
-     "ch": 95
+     "ch": 0
     },
     {
      "n": 6,
@@ -2604,7 +2604,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "post": 182,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2612,35 +2612,35 @@
      "eps": "1-17",
      "min": 14,
      "locked": false,
-     "ch": 96
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 11,
      "locked": false,
-     "ch": 97
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "35-50",
      "min": 10,
      "locked": false,
-     "ch": 98
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "51-66",
      "min": 10,
      "locked": false,
-     "ch": 99
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "67-82",
      "min": 10,
      "locked": false,
-     "ch": 100
+     "ch": 0
     }
    ]
   },
@@ -2668,7 +2668,7 @@
    "views": 223,
    "likes": 3,
    "comments": 0,
-   "post": 146,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2676,42 +2676,42 @@
      "eps": "1-18",
      "min": 27,
      "locked": false,
-     "ch": 101
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 22,
      "locked": false,
-     "ch": 102
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 22,
      "locked": false,
-     "ch": 103
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "55-72",
      "min": 21,
      "locked": false,
-     "ch": 104
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "73-90",
      "min": 18,
      "locked": false,
-     "ch": 105
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "91-108",
      "min": 20,
      "locked": false,
-     "ch": 106
+     "ch": 0
     },
     {
      "n": 7,
@@ -2753,7 +2753,7 @@
    "views": 100,
    "likes": 3,
    "comments": 0,
-   "post": 145,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2761,35 +2761,35 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 107
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 29,
      "locked": false,
-     "ch": 108
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 25,
      "locked": false,
-     "ch": 109
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 26,
      "locked": false,
-     "ch": 110
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 29,
      "locked": false,
-     "ch": 111
+     "ch": 0
     }
    ]
   },
@@ -2817,7 +2817,7 @@
    "views": 45,
    "likes": 0,
    "comments": 0,
-   "post": 179,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2825,63 +2825,63 @@
      "eps": "1-20",
      "min": 19,
      "locked": false,
-     "ch": 112
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 113
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 17,
      "locked": false,
-     "ch": 114
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 17,
      "locked": false,
-     "ch": 115
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 17,
      "locked": false,
-     "ch": 116
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 17,
      "locked": false,
-     "ch": 117
+     "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 16,
      "locked": false,
-     "ch": 118
+     "ch": 0
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 17,
      "locked": false,
-     "ch": 119
+     "ch": 0
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 17,
      "locked": false,
-     "ch": 120
+     "ch": 0
     }
    ]
   },
@@ -2909,7 +2909,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "post": 176,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2917,42 +2917,42 @@
      "eps": "1-19",
      "min": 23,
      "locked": false,
-     "ch": 121
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "20-38",
      "min": 20,
      "locked": false,
-     "ch": 122
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 20,
      "locked": false,
-     "ch": 123
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "58-76",
      "min": 21,
      "locked": false,
-     "ch": 124
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "77-94",
      "min": 22,
      "locked": false,
-     "ch": 125
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "95-112",
      "min": 21,
      "locked": false,
-     "ch": 126
+     "ch": 0
     }
    ]
   },
@@ -2980,7 +2980,7 @@
    "views": 60,
    "likes": 2,
    "comments": 1,
-   "post": 137,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -2988,21 +2988,21 @@
      "eps": "1-19",
      "min": 50,
      "locked": false,
-     "ch": 127
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "20-38",
      "min": 38,
      "locked": false,
-     "ch": 128
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 42,
      "locked": false,
-     "ch": 129
+     "ch": 0
     },
     {
      "n": 4,
@@ -3044,7 +3044,7 @@
    "views": 129,
    "likes": 0,
    "comments": 0,
-   "post": 123,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3052,56 +3052,56 @@
      "eps": "1-20",
      "min": 43,
      "locked": false,
-     "ch": 130
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 38,
      "locked": false,
-     "ch": 131
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 36,
      "locked": false,
-     "ch": 132
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
      "locked": false,
-     "ch": 133
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 30,
      "locked": false,
-     "ch": 134
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 29,
      "locked": false,
-     "ch": 135
+     "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 30,
      "locked": false,
-     "ch": 136
+     "ch": 0
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 32,
      "locked": false,
-     "ch": 137
+     "ch": 0
     },
     {
      "n": 9,
@@ -3150,7 +3150,7 @@
    "views": 48,
    "likes": 2,
    "comments": 0,
-   "post": 136,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3158,14 +3158,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 138
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 33,
      "locked": false,
-     "ch": 139
+     "ch": 0
     },
     {
      "n": 3,
@@ -3221,7 +3221,7 @@
    "views": 189,
    "likes": 5,
    "comments": 0,
-   "post": 133,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3229,49 +3229,49 @@
      "eps": "1-20",
      "min": 36,
      "locked": false,
-     "ch": 179
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 180
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 28,
      "locked": false,
-     "ch": 181
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
      "locked": false,
-     "ch": 182
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
      "locked": false,
-     "ch": 183
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "101-119",
      "min": 26,
      "locked": false,
-     "ch": 184
+     "ch": 0
     },
     {
      "n": 7,
      "eps": "120-138",
      "min": 24,
      "locked": false,
-     "ch": 185
+     "ch": 0
     },
     {
      "n": 8,
@@ -3313,7 +3313,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "post": 172,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3321,28 +3321,28 @@
      "eps": "1-18",
      "min": 33,
      "locked": false,
-     "ch": 186
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 32,
      "locked": false,
-     "ch": 187
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 31,
      "locked": false,
-     "ch": 188
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "55-71",
      "min": 29,
      "locked": false,
-     "ch": 189
+     "ch": 0
     }
    ]
   },
@@ -3370,7 +3370,7 @@
    "views": 8,
    "likes": 0,
    "comments": 0,
-   "post": 171,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3378,21 +3378,21 @@
      "eps": "1-20",
      "min": 35,
      "locked": false,
-     "ch": 190
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 30,
      "locked": false,
-     "ch": 191
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 25,
      "locked": false,
-     "ch": 192
+     "ch": 0
     }
    ]
   },
@@ -3420,7 +3420,7 @@
    "views": 45,
    "likes": 0,
    "comments": 0,
-   "post": 133,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3428,77 +3428,77 @@
      "eps": "1-20",
      "min": 31,
      "locked": false,
-     "ch": 193
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 26,
      "locked": false,
-     "ch": 194
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 30,
      "locked": false,
-     "ch": 195
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 29,
      "locked": false,
-     "ch": 196
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
      "locked": false,
-     "ch": 197
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 27,
      "locked": false,
-     "ch": 198
+     "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 23,
      "locked": false,
-     "ch": 199
+     "ch": 0
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 24,
      "locked": false,
-     "ch": 200
+     "ch": 0
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 21,
      "locked": false,
-     "ch": 201
+     "ch": 0
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 23,
      "locked": false,
-     "ch": 202
+     "ch": 0
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
      "locked": false,
-     "ch": 204
+     "ch": 0
     },
     {
      "n": 12,
@@ -3547,7 +3547,7 @@
    "views": 53,
    "likes": 0,
    "comments": 0,
-   "post": 136,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3555,28 +3555,28 @@
      "eps": "1-17",
      "min": 23,
      "locked": false,
-     "ch": 205
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 26,
      "locked": false,
-     "ch": 206
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "35-51",
      "min": 22,
      "locked": false,
-     "ch": 207
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "52-68",
      "min": 24,
      "locked": false,
-     "ch": 208
+     "ch": 0
     },
     {
      "n": 5,
@@ -3611,7 +3611,7 @@
    "views": 128,
    "likes": 2,
    "comments": 16,
-   "post": 135,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3619,28 +3619,28 @@
      "eps": "1-18",
      "min": 46,
      "locked": false,
-     "ch": 216
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 27,
      "locked": false,
-     "ch": 217
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "37-53",
      "min": 24,
      "locked": false,
-     "ch": 218
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "54-70",
      "min": 27,
      "locked": false,
-     "ch": 219
+     "ch": 0
     },
     {
      "n": 5,
@@ -3682,7 +3682,7 @@
    "views": 64,
    "likes": 2,
    "comments": 0,
-   "post": 134,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3690,28 +3690,28 @@
      "eps": "1-18",
      "min": 28,
      "locked": false,
-     "ch": 220
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "19-35",
      "min": 34,
      "locked": false,
-     "ch": 221
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "36-52",
      "min": 20,
      "locked": false,
-     "ch": 222
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "53-69",
      "min": 17,
      "locked": false,
-     "ch": 223
+     "ch": 0
     },
     {
      "n": 5,
@@ -3753,7 +3753,7 @@
    "views": 58,
    "likes": 2,
    "comments": 0,
-   "post": 133,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3761,7 +3761,7 @@
      "eps": "1-17",
      "min": 40,
      "locked": false,
-     "ch": 224
+     "ch": 0
     },
     {
      "n": 2,
@@ -3817,7 +3817,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "post": 133,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3825,42 +3825,42 @@
      "eps": "1-18",
      "min": 29,
      "locked": false,
-     "ch": 225
+     "ch": 0
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 22,
      "locked": false,
-     "ch": 226
+     "ch": 0
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 24,
      "locked": false,
-     "ch": 227
+     "ch": 0
     },
     {
      "n": 4,
      "eps": "55-72",
      "min": 18,
      "locked": false,
-     "ch": 228
+     "ch": 0
     },
     {
      "n": 5,
      "eps": "73-90",
      "min": 18,
      "locked": false,
-     "ch": 229
+     "ch": 0
     },
     {
      "n": 6,
      "eps": "91-107",
      "min": 19,
      "locked": false,
-     "ch": 230
+     "ch": 0
     },
     {
      "n": 7,
@@ -3902,7 +3902,7 @@
    "views": 13,
    "likes": 0,
    "comments": 0,
-   "post": 164,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -3952,7 +3952,7 @@
    "views": 67,
    "likes": 0,
    "comments": 0,
-   "post": 163,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4037,7 +4037,7 @@
    "views": 150,
    "likes": 4,
    "comments": 0,
-   "post": 127,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4263,7 +4263,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "post": 156,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4348,7 +4348,7 @@
    "views": 29,
    "likes": 0,
    "comments": 0,
-   "post": 154,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4391,7 +4391,7 @@
    "views": 31,
    "likes": 0,
    "comments": 0,
-   "post": 153,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4441,7 +4441,7 @@
    "views": 13,
    "likes": 0,
    "comments": 0,
-   "post": 152,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4498,7 +4498,7 @@
    "views": 25,
    "likes": 0,
    "comments": 0,
-   "post": 151,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4555,7 +4555,7 @@
    "views": 60,
    "likes": 2,
    "comments": 0,
-   "post": 128,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4619,7 +4619,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "post": 148,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4676,7 +4676,7 @@
    "views": 484,
    "likes": 8,
    "comments": 0,
-   "post": 183,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4796,7 +4796,7 @@
    "views": 336,
    "likes": 5,
    "comments": 0,
-   "post": 181,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4902,7 +4902,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "post": 141,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -4980,7 +4980,7 @@
    "views": 22,
    "likes": 1,
    "comments": 0,
-   "post": 140,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5072,7 +5072,7 @@
    "views": 144,
    "likes": 1,
    "comments": 0,
-   "post": 177,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5171,7 +5171,7 @@
    "views": 32,
    "likes": 1,
    "comments": 0,
-   "post": 124,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5221,7 +5221,7 @@
    "views": 179,
    "likes": 1,
    "comments": 0,
-   "post": 138,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5285,7 +5285,7 @@
    "views": 257,
    "likes": 6,
    "comments": 0,
-   "post": 173,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5363,7 +5363,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "post": 122,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5420,7 +5420,7 @@
    "views": 128,
    "likes": 6,
    "comments": 0,
-   "post": 121,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5477,7 +5477,7 @@
    "views": 101,
    "likes": 2,
    "comments": 0,
-   "post": 120,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5541,7 +5541,7 @@
    "views": 90,
    "likes": 1,
    "comments": 0,
-   "post": 119,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5640,7 +5640,7 @@
    "views": 21,
    "likes": 3,
    "comments": 0,
-   "post": 118,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5697,7 +5697,7 @@
    "views": 22,
    "likes": 0,
    "comments": 0,
-   "post": 104,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5747,7 +5747,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "post": 167,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5797,7 +5797,7 @@
    "views": 89,
    "likes": 3,
    "comments": 0,
-   "post": 166,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5889,7 +5889,7 @@
    "views": 133,
    "likes": 6,
    "comments": 0,
-   "post": 165,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -5960,7 +5960,7 @@
    "views": 79,
    "likes": 0,
    "comments": 0,
-   "post": 114,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6017,7 +6017,7 @@
    "views": 80,
    "likes": 0,
    "comments": 0,
-   "post": 160,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6102,7 +6102,7 @@
    "views": 50,
    "likes": 2,
    "comments": 0,
-   "post": 159,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6187,7 +6187,7 @@
    "views": 27,
    "likes": 2,
    "comments": 0,
-   "post": 111,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6237,7 +6237,7 @@
    "views": 23,
    "likes": 0,
    "comments": 0,
-   "post": 110,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6301,7 +6301,7 @@
    "views": 37,
    "likes": 1,
    "comments": 0,
-   "post": 109,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6358,7 +6358,7 @@
    "views": 24,
    "likes": 4,
    "comments": 0,
-   "post": 108,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6394,7 +6394,7 @@
    "views": 291,
    "likes": 11,
    "comments": 1,
-   "post": 107,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6465,7 +6465,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "post": 104,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6515,7 +6515,7 @@
    "views": 216,
    "likes": 4,
    "comments": 0,
-   "post": 116,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6593,7 +6593,7 @@
    "views": 74,
    "likes": 1,
    "comments": 0,
-   "post": 106,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6657,7 +6657,7 @@
    "views": 213,
    "likes": 5,
    "comments": 0,
-   "post": 150,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6770,7 +6770,7 @@
    "views": 57,
    "likes": 1,
    "comments": 0,
-   "post": 105,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6841,7 +6841,7 @@
    "views": 47,
    "likes": 1,
    "comments": 0,
-   "post": 104,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6905,7 +6905,7 @@
    "views": 191,
    "likes": 0,
    "comments": 0,
-   "post": 149,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -6976,7 +6976,7 @@
    "views": 100,
    "likes": 3,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7061,7 +7061,7 @@
    "views": 255,
    "likes": 11,
    "comments": 0,
-   "post": 98,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7125,7 +7125,7 @@
    "views": 867,
    "likes": 4,
    "comments": 0,
-   "post": 143,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7301,7 +7301,7 @@
    "views": 313,
    "likes": 11,
    "comments": 0,
-   "post": 139,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7379,7 +7379,7 @@
    "views": 32,
    "likes": 0,
    "comments": 0,
-   "post": 101,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7464,7 +7464,7 @@
    "views": 14,
    "likes": 1,
    "comments": 0,
-   "post": 101,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7549,7 +7549,7 @@
    "views": 221,
    "likes": 2,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7648,7 +7648,7 @@
    "views": 220,
    "likes": 2,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7775,7 +7775,7 @@
    "views": 147,
    "likes": 4,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7867,7 +7867,7 @@
    "views": 93,
    "likes": 1,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -7945,7 +7945,7 @@
    "views": 116,
    "likes": 3,
    "comments": 0,
-   "post": 102,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8016,7 +8016,7 @@
    "views": 49,
    "likes": 0,
    "comments": 0,
-   "post": 100,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8080,7 +8080,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "post": 100,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8144,7 +8144,7 @@
    "views": 15,
    "likes": 1,
    "comments": 0,
-   "post": 100,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8208,7 +8208,7 @@
    "views": 64,
    "likes": 4,
    "comments": 0,
-   "post": 99,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8279,7 +8279,7 @@
    "views": 189,
    "likes": 3,
    "comments": 0,
-   "post": 98,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8364,7 +8364,7 @@
    "views": 108,
    "likes": 1,
    "comments": 0,
-   "post": 98,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8428,7 +8428,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "post": 97,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8478,7 +8478,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "post": 96,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8528,7 +8528,7 @@
    "views": 27,
    "likes": 0,
    "comments": 0,
-   "post": 95,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8585,7 +8585,7 @@
    "views": 7,
    "likes": 1,
    "comments": 0,
-   "post": 94,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8635,7 +8635,7 @@
    "views": 24,
    "likes": 1,
    "comments": 0,
-   "post": 93,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8720,7 +8720,7 @@
    "views": 25,
    "likes": 1,
    "comments": 0,
-   "post": 92,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8798,7 +8798,7 @@
    "views": 102,
    "likes": 1,
    "comments": 0,
-   "post": 91,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8876,7 +8876,7 @@
    "views": 49,
    "likes": 0,
    "comments": 0,
-   "post": 91,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -8975,7 +8975,7 @@
    "views": 121,
    "likes": 4,
    "comments": 0,
-   "post": 90,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9053,7 +9053,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "post": 90,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9124,7 +9124,7 @@
    "views": 29,
    "likes": 0,
    "comments": 0,
-   "post": 90,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9202,7 +9202,7 @@
    "views": 204,
    "likes": 3,
    "comments": 0,
-   "post": 89,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9280,7 +9280,7 @@
    "views": 157,
    "likes": 3,
    "comments": 0,
-   "post": 89,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9351,7 +9351,7 @@
    "views": 118,
    "likes": 6,
    "comments": 0,
-   "post": 88,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9436,7 +9436,7 @@
    "views": 32,
    "likes": 0,
    "comments": 0,
-   "post": 88,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9514,7 +9514,7 @@
    "views": 32,
    "likes": 0,
    "comments": 0,
-   "post": 88,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9578,7 +9578,7 @@
    "views": 36,
    "likes": 0,
    "comments": 0,
-   "post": 88,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9635,7 +9635,7 @@
    "views": 23,
    "likes": 0,
    "comments": 0,
-   "post": 87,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9713,7 +9713,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "post": 86,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9770,7 +9770,7 @@
    "views": 39,
    "likes": 0,
    "comments": 0,
-   "post": 91,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9827,7 +9827,7 @@
    "views": 20,
    "likes": 0,
    "comments": 0,
-   "post": 85,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9912,7 +9912,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "post": 84,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -9997,7 +9997,7 @@
    "views": 25,
    "likes": 0,
    "comments": 0,
-   "post": 83,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10145,7 +10145,7 @@
    "views": 89,
    "likes": 5,
    "comments": 0,
-   "post": 82,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10272,7 +10272,7 @@
    "views": 300,
    "likes": 8,
    "comments": 0,
-   "post": 81,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10392,7 +10392,7 @@
    "views": 158,
    "likes": 9,
    "comments": 2,
-   "post": 80,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10470,7 +10470,7 @@
    "views": 353,
    "likes": 5,
    "comments": 0,
-   "post": 81,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10667,7 +10667,7 @@
    "views": 140,
    "likes": 0,
    "comments": 0,
-   "post": 82,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -10927,7 +10927,7 @@
    "views": 25,
    "likes": 1,
    "comments": 0,
-   "post": 79,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11005,7 +11005,7 @@
    "views": 909,
    "likes": 57,
    "comments": 4,
-   "post": 78,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11076,7 +11076,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "post": 72,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11154,7 +11154,7 @@
    "views": 113,
    "likes": 5,
    "comments": 0,
-   "post": 77,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11239,7 +11239,7 @@
    "views": 29,
    "likes": 0,
    "comments": 0,
-   "post": 76,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11331,7 +11331,7 @@
    "views": 8,
    "likes": 1,
    "comments": 0,
-   "post": 76,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11416,7 +11416,7 @@
    "views": 133,
    "likes": 2,
    "comments": 2,
-   "post": 75,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11620,7 +11620,7 @@
    "views": 37,
    "likes": 0,
    "comments": 2,
-   "post": 75,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11761,7 +11761,7 @@
    "views": 1533,
    "likes": 47,
    "comments": 0,
-   "post": 74,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -11874,7 +11874,7 @@
    "views": 298,
    "likes": 7,
    "comments": 0,
-   "post": 74,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12078,7 +12078,7 @@
    "views": 306,
    "likes": 7,
    "comments": 0,
-   "post": 74,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12282,7 +12282,7 @@
    "views": 557,
    "likes": 9,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12381,7 +12381,7 @@
    "views": 234,
    "likes": 2,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12466,7 +12466,7 @@
    "views": 217,
    "likes": 3,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12544,7 +12544,7 @@
    "views": 181,
    "likes": 1,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12615,7 +12615,7 @@
    "views": 222,
    "likes": 5,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12686,7 +12686,7 @@
    "views": 267,
    "likes": 3,
    "comments": 1,
-   "post": 73,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12778,7 +12778,7 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "post": 72,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12870,7 +12870,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "post": 72,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -12955,7 +12955,7 @@
    "views": 24,
    "likes": 0,
    "comments": 0,
-   "post": 77,
+   "post": 0,
    "badge": null,
    "parts": [
     {
@@ -13017,7 +13017,7 @@
    ]
   }
  ],
- "members": 941,
- "channel": "FONAction",
+ "members": 5,
+ "channel": "fonmovieskh",
  "vip": "$3.00/ខែ"
 }
