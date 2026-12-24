@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798112236,
+ "updated": 1798112368,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S102",
+   "title": "មេជាងមេកានិច ឆ្លងភព",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S102.jpg?v=1798112168",
+   "eps": 138,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "07/01",
+   "free_at": 1799321768,
+   "phase": "red",
+   "blue_at": 1798716968,
+   "rel": 1799321768,
+   "upd": 0,
+   "added": 1798112168,
+   "first": 1798112367,
+   "show": "S43",
+   "season": 10,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 35,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S580",
    "title": "ស្តារត្រកូលអភិជន",
@@ -233,7 +272,7 @@
    "first": 1798081842,
    "show": "S220",
    "season": 1,
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "post": 212,
