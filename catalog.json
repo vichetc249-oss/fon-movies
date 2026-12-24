@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798081718,
+ "updated": 1798081843,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S578",
+   "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S578.jpg?v=1798081617",
+   "eps": 17,
+   "free_eps": 17,
+   "price": "$0.25",
+   "free_on": "07/01",
+   "free_at": 1799291217,
+   "phase": "red",
+   "blue_at": 1798686417,
+   "rel": 1799291217,
+   "upd": 0,
+   "added": 1798081617,
+   "first": 1798081842,
+   "show": "S220",
+   "season": 1,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-17",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S576",
    "title": "កាំបិតកាប់អុសផ្តាច់វិញ្ញាណ",
@@ -12678,7 +12717,7 @@
    ]
   }
  ],
- "members": 5,
+ "members": 947,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
