@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798076080,
+ "updated": 1798076546,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -2893,49 +2893,49 @@
      "eps": "1-20",
      "min": 36,
      "locked": false,
-     "ch": 0
+     "ch": 179
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 180
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 181
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 182
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 183
     },
     {
      "n": 6,
      "eps": "101-119",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 184
     },
     {
      "n": 7,
      "eps": "120-138",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 185
     },
     {
      "n": 8,
@@ -7210,7 +7210,7 @@
    "first": 1795919115,
    "show": "S19",
    "season": 5,
-   "views": 212,
+   "views": 213,
    "likes": 2,
    "comments": 0,
    "post": 102,
@@ -8785,7 +8785,7 @@
    "first": 1795802549,
    "show": "S25",
    "season": 2,
-   "views": 22,
+   "views": 23,
    "likes": 0,
    "comments": 0,
    "post": 90,
