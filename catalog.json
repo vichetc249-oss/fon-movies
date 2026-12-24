@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798078495,
+ "updated": 1798078966,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -392,10 +392,7 @@
    "likes": 0,
    "comments": 0,
    "post": 90,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -3042,21 +3039,21 @@
      "eps": "1-20",
      "min": 35,
      "locked": false,
-     "ch": 0
+     "ch": 190
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 191
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 192
     }
    ]
   },
@@ -8785,7 +8782,7 @@
    "first": 1795802549,
    "show": "S25",
    "season": 2,
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 0,
    "post": 90,
