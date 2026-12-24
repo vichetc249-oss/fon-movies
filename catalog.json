@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798083201,
+ "updated": 1798083215,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -31,7 +31,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 211,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
@@ -42,14 +42,14 @@
      "eps": "1-17",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 209
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 210
     },
     {
      "n": 3,
@@ -724,7 +724,7 @@
    "first": 1797211278,
    "show": "S32",
    "season": 8,
-   "views": 396,
+   "views": 397,
    "likes": 6,
    "comments": 1,
    "post": 73,
