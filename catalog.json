@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798084790,
+ "updated": 1798084860,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1798689248,
    "rel": 1799294048,
    "upd": 0,
-   "added": 1798084448,
+   "added": 1798084860,
    "first": 1798084542,
    "show": "S116",
    "season": 2,
@@ -62,6 +62,13 @@
      "n": 4,
      "eps": "61-80",
      "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-97",
+     "min": 17,
      "locked": true,
      "ch": 0
     }
