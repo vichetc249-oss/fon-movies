@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798083464,
+ "updated": 1798083734,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -82,7 +82,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S220.jpg?v=1798012355",
-   "eps": 40,
+   "eps": 60,
    "free_eps": 40,
    "price": "$0.25",
    "free_on": "06/01",
@@ -95,7 +95,7 @@
    "first": 1798083332,
    "show": "S220",
    "season": 2,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -116,6 +116,13 @@
      "eps": "21-40",
      "min": 29,
      "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 28,
+     "locked": true,
      "ch": 0
     }
    ]
@@ -678,7 +685,7 @@
    "first": 1797894691,
    "show": "S61",
    "season": 4,
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "comments": 0,
    "post": 91,
@@ -770,7 +777,7 @@
    "first": 1797211278,
    "show": "S32",
    "season": 8,
-   "views": 397,
+   "views": 398,
    "likes": 6,
    "comments": 1,
    "post": 73,
@@ -5056,7 +5063,7 @@
    "first": 1796510102,
    "show": "S43",
    "season": 8,
-   "views": 251,
+   "views": 252,
    "likes": 6,
    "comments": 0,
    "post": 173,
@@ -7320,7 +7327,7 @@
    "first": 1795919115,
    "show": "S19",
    "season": 5,
-   "views": 216,
+   "views": 217,
    "likes": 2,
    "comments": 0,
    "post": 102,
@@ -12791,7 +12798,7 @@
    ]
   }
  ],
- "members": 946,
+ "members": 945,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
