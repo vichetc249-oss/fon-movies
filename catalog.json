@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798084703,
+ "updated": 1798084790,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -55,6 +55,13 @@
      "n": 3,
      "eps": "41-60",
      "min": 17,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 20,
      "locked": true,
      "ch": 0
     }
@@ -12865,7 +12872,7 @@
    ]
   }
  ],
- "members": 944,
+ "members": 945,
  "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
