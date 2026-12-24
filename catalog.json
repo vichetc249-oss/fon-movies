@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798088062,
+ "updated": 1798088266,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -39,7 +39,7 @@
      "eps": "1-10",
      "min": 10,
      "locked": false,
-     "ch": 0
+     "ch": 213
     },
     {
      "n": 2,
@@ -113,7 +113,7 @@
      "eps": "1-10",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 212
     },
     {
      "n": 2,
@@ -166,7 +166,7 @@
    "first": 1798084542,
    "show": "S116",
    "season": 2,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "post": 211,
@@ -180,7 +180,7 @@
      "eps": "1-20",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 211
     },
     {
      "n": 2,
@@ -247,14 +247,14 @@
      "eps": "1-17",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 209
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 210
     },
     {
      "n": 3,
@@ -314,14 +314,14 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 214
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 215
     },
     {
      "n": 3,
@@ -381,7 +381,7 @@
      "eps": "1-17",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 69
     },
     {
      "n": 2,
@@ -441,7 +441,7 @@
      "eps": "1-19",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 70
     },
     {
      "n": 2,
@@ -515,7 +515,7 @@
      "eps": "1-20",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 71
     },
     {
      "n": 2,
@@ -582,7 +582,7 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 72
     },
     {
      "n": 2,
@@ -667,7 +667,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 60
     },
     {
      "n": 2,
@@ -738,7 +738,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 61
     },
     {
      "n": 2,
@@ -809,14 +809,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 0
+     "ch": 62
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 63
     },
     {
      "n": 3,
@@ -915,7 +915,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 64
     },
     {
      "n": 2,
@@ -1007,14 +1007,14 @@
      "eps": "1-20",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 65
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 66
     },
     {
      "n": 3,
@@ -1120,14 +1120,14 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 67
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 68
     },
     {
      "n": 3,
@@ -1254,14 +1254,14 @@
      "eps": "1-20",
      "min": 40,
      "locked": false,
-     "ch": 0
+     "ch": 73
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 74
     },
     {
      "n": 3,
@@ -1374,7 +1374,7 @@
      "eps": "1-20",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 75
     },
     {
      "n": 2,
@@ -1452,7 +1452,7 @@
      "eps": "1-20",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 76
     },
     {
      "n": 2,
@@ -1537,7 +1537,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 77
     },
     {
      "n": 2,
@@ -1601,7 +1601,7 @@
      "eps": "1-20",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 78
     },
     {
      "n": 2,
@@ -1665,7 +1665,7 @@
      "eps": "1-19",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 79
     },
     {
      "n": 2,
@@ -1743,7 +1743,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 80
     },
     {
      "n": 2,
@@ -1814,7 +1814,7 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 81
     },
     {
      "n": 2,
@@ -1899,7 +1899,7 @@
      "eps": "1-20",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 82
     },
     {
      "n": 2,
@@ -1984,7 +1984,7 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 83
     },
     {
      "n": 2,
@@ -2069,14 +2069,14 @@
      "eps": "1-20",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 84
     },
     {
      "n": 2,
      "eps": "21-39",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 85
     },
     {
      "n": 3,
@@ -2168,280 +2168,280 @@
      "eps": "1-20",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 86
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 87
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 140
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 141
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 142
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 143
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 144
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 145
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 146
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 147
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 148
     },
     {
      "n": 12,
      "eps": "221-240",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 149
     },
     {
      "n": 13,
      "eps": "241-260",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 150
     },
     {
      "n": 14,
      "eps": "261-280",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 151
     },
     {
      "n": 15,
      "eps": "281-300",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 152
     },
     {
      "n": 16,
      "eps": "301-320",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 153
     },
     {
      "n": 17,
      "eps": "321-340",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 154
     },
     {
      "n": 18,
      "eps": "341-360",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 155
     },
     {
      "n": 19,
      "eps": "361-380",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 156
     },
     {
      "n": 20,
      "eps": "381-400",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 157
     },
     {
      "n": 21,
      "eps": "401-420",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 158
     },
     {
      "n": 22,
      "eps": "421-440",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 159
     },
     {
      "n": 23,
      "eps": "441-460",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 160
     },
     {
      "n": 24,
      "eps": "461-480",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 161
     },
     {
      "n": 25,
      "eps": "481-500",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 162
     },
     {
      "n": 26,
      "eps": "501-520",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 163
     },
     {
      "n": 27,
      "eps": "521-540",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 164
     },
     {
      "n": 28,
      "eps": "541-560",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 165
     },
     {
      "n": 29,
      "eps": "561-580",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 166
     },
     {
      "n": 30,
      "eps": "581-600",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 167
     },
     {
      "n": 31,
      "eps": "601-620",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 168
     },
     {
      "n": 32,
      "eps": "621-640",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 169
     },
     {
      "n": 33,
      "eps": "641-660",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 170
     },
     {
      "n": 34,
      "eps": "661-679",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 171
     },
     {
      "n": 35,
      "eps": "680-698",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 172
     },
     {
      "n": 36,
      "eps": "699-717",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 173
     },
     {
      "n": 37,
      "eps": "718-736",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 174
     },
     {
      "n": 38,
      "eps": "737-755",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 175
     },
     {
      "n": 39,
      "eps": "756-774",
      "min": 15,
      "locked": false,
-     "ch": 0
+     "ch": 176
     },
     {
      "n": 40,
      "eps": "775-793",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 177
     }
    ]
   },
@@ -2477,28 +2477,28 @@
      "eps": "1-16",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 88
     },
     {
      "n": 2,
      "eps": "17-32",
      "min": 11,
      "locked": false,
-     "ch": 0
+     "ch": 89
     },
     {
      "n": 3,
      "eps": "33-48",
      "min": 10,
      "locked": false,
-     "ch": 0
+     "ch": 90
     },
     {
      "n": 4,
      "eps": "49-64",
      "min": 11,
      "locked": false,
-     "ch": 0
+     "ch": 178
     }
    ]
   },
@@ -2534,35 +2534,35 @@
      "eps": "1-20",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 91
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 92
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 93
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 94
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 95
     },
     {
      "n": 6,
@@ -2612,35 +2612,35 @@
      "eps": "1-17",
      "min": 14,
      "locked": false,
-     "ch": 0
+     "ch": 96
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 11,
      "locked": false,
-     "ch": 0
+     "ch": 97
     },
     {
      "n": 3,
      "eps": "35-50",
      "min": 10,
      "locked": false,
-     "ch": 0
+     "ch": 98
     },
     {
      "n": 4,
      "eps": "51-66",
      "min": 10,
      "locked": false,
-     "ch": 0
+     "ch": 99
     },
     {
      "n": 5,
      "eps": "67-82",
      "min": 10,
      "locked": false,
-     "ch": 0
+     "ch": 100
     }
    ]
   },
@@ -2676,42 +2676,42 @@
      "eps": "1-18",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 101
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 102
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 103
     },
     {
      "n": 4,
      "eps": "55-72",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 104
     },
     {
      "n": 5,
      "eps": "73-90",
      "min": 18,
      "locked": false,
-     "ch": 0
+     "ch": 105
     },
     {
      "n": 6,
      "eps": "91-108",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 106
     },
     {
      "n": 7,
@@ -2761,35 +2761,35 @@
      "eps": "1-20",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 107
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 108
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 109
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 110
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 111
     }
    ]
   },
@@ -2825,63 +2825,63 @@
      "eps": "1-20",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 112
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 113
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 114
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 115
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 116
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 117
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 16,
      "locked": false,
-     "ch": 0
+     "ch": 118
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 119
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 17,
      "locked": false,
-     "ch": 0
+     "ch": 120
     }
    ]
   },
@@ -2917,42 +2917,42 @@
      "eps": "1-19",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 121
     },
     {
      "n": 2,
      "eps": "20-38",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 122
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 20,
      "locked": false,
-     "ch": 0
+     "ch": 123
     },
     {
      "n": 4,
      "eps": "58-76",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 124
     },
     {
      "n": 5,
      "eps": "77-94",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 125
     },
     {
      "n": 6,
      "eps": "95-112",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 126
     }
    ]
   },
@@ -2988,21 +2988,21 @@
      "eps": "1-19",
      "min": 50,
      "locked": false,
-     "ch": 0
+     "ch": 127
     },
     {
      "n": 2,
      "eps": "20-38",
      "min": 38,
      "locked": false,
-     "ch": 0
+     "ch": 128
     },
     {
      "n": 3,
      "eps": "39-57",
      "min": 42,
      "locked": false,
-     "ch": 0
+     "ch": 129
     },
     {
      "n": 4,
@@ -3052,56 +3052,56 @@
      "eps": "1-20",
      "min": 43,
      "locked": false,
-     "ch": 0
+     "ch": 130
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 38,
      "locked": false,
-     "ch": 0
+     "ch": 131
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 36,
      "locked": false,
-     "ch": 0
+     "ch": 132
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 133
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 134
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 135
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 136
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 137
     },
     {
      "n": 9,
@@ -3158,14 +3158,14 @@
      "eps": "1-20",
      "min": 34,
      "locked": false,
-     "ch": 0
+     "ch": 138
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 33,
      "locked": false,
-     "ch": 0
+     "ch": 139
     },
     {
      "n": 3,
@@ -3229,49 +3229,49 @@
      "eps": "1-20",
      "min": 36,
      "locked": false,
-     "ch": 0
+     "ch": 179
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 180
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 181
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 28,
      "locked": false,
-     "ch": 0
+     "ch": 182
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 183
     },
     {
      "n": 6,
      "eps": "101-119",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 184
     },
     {
      "n": 7,
      "eps": "120-138",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 185
     },
     {
      "n": 8,
@@ -3321,28 +3321,28 @@
      "eps": "1-18",
      "min": 33,
      "locked": false,
-     "ch": 0
+     "ch": 186
     },
     {
      "n": 2,
      "eps": "19-36",
      "min": 32,
      "locked": false,
-     "ch": 0
+     "ch": 187
     },
     {
      "n": 3,
      "eps": "37-54",
      "min": 31,
      "locked": false,
-     "ch": 0
+     "ch": 188
     },
     {
      "n": 4,
      "eps": "55-71",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 189
     }
    ]
   },
@@ -3378,21 +3378,21 @@
      "eps": "1-20",
      "min": 35,
      "locked": false,
-     "ch": 0
+     "ch": 190
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 191
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 25,
      "locked": false,
-     "ch": 0
+     "ch": 192
     }
    ]
   },
@@ -3428,77 +3428,77 @@
      "eps": "1-20",
      "min": 31,
      "locked": false,
-     "ch": 0
+     "ch": 193
     },
     {
      "n": 2,
      "eps": "21-40",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 194
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 30,
      "locked": false,
-     "ch": 0
+     "ch": 195
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 29,
      "locked": false,
-     "ch": 0
+     "ch": 196
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 197
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 27,
      "locked": false,
-     "ch": 0
+     "ch": 198
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 199
     },
     {
      "n": 8,
      "eps": "141-160",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 200
     },
     {
      "n": 9,
      "eps": "161-180",
      "min": 21,
      "locked": false,
-     "ch": 0
+     "ch": 201
     },
     {
      "n": 10,
      "eps": "181-200",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 202
     },
     {
      "n": 11,
      "eps": "201-220",
      "min": 19,
      "locked": false,
-     "ch": 0
+     "ch": 204
     },
     {
      "n": 12,
@@ -3555,28 +3555,28 @@
      "eps": "1-17",
      "min": 23,
      "locked": false,
-     "ch": 0
+     "ch": 205
     },
     {
      "n": 2,
      "eps": "18-34",
      "min": 26,
      "locked": false,
-     "ch": 0
+     "ch": 206
     },
     {
      "n": 3,
      "eps": "35-51",
      "min": 22,
      "locked": false,
-     "ch": 0
+     "ch": 207
     },
     {
      "n": 4,
      "eps": "52-68",
      "min": 24,
      "locked": false,
-     "ch": 0
+     "ch": 208
     },
     {
      "n": 5,
@@ -6391,7 +6391,7 @@
    "first": 1796190011,
    "show": "S525",
    "season": 1,
-   "views": 290,
+   "views": 291,
    "likes": 11,
    "comments": 1,
    "post": 107,
@@ -8972,7 +8972,7 @@
    "first": 1795805257,
    "show": "S25",
    "season": 3,
-   "views": 116,
+   "views": 118,
    "likes": 4,
    "comments": 0,
    "post": 90,
@@ -13018,6 +13018,6 @@
   }
  ],
  "members": 5,
- "channel": "fonmovieskh",
+ "channel": "FONAction",
  "vip": "$3.00/ខែ"
 }
