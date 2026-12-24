@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798084461,
+ "updated": 1798084543,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S221",
+   "title": "ឆ្នាំងទេពប្រមូលទ្រព្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S221.jpg?v=1798084448",
+   "eps": 97,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "07/01",
+   "free_at": 1799294048,
+   "phase": "red",
+   "blue_at": 1798689248,
+   "rel": 1799294048,
+   "upd": 0,
+   "added": 1798084448,
+   "first": 1798084542,
+   "show": "S116",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 22,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S578",
    "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
