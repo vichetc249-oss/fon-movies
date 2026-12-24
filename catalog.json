@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798086065,
+ "updated": 1798086108,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S580",
+   "title": "ស្តារត្រកូលអភិជន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S580.jpg?v=1798086065",
+   "eps": 60,
+   "free_eps": 10,
+   "price": "$0.25",
+   "free_on": "07/01",
+   "free_at": 1799295665,
+   "phase": "red",
+   "blue_at": 1798690865,
+   "rel": 1799295665,
+   "upd": 0,
+   "added": 1798086065,
+   "first": 1798086108,
+   "show": "S580",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-10",
+     "min": 10,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S579",
    "title": "ត្រឡប់មកវិញជាមួយកងទ័ពទំនើប",
