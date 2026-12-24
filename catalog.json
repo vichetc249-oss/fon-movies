@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798084544,
+ "updated": 1798084616,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -43,6 +43,13 @@
      "min": 22,
      "locked": false,
      "ch": 211
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 16,
+     "locked": true,
+     "ch": 0
     }
    ]
   },
@@ -6736,7 +6743,7 @@
    "first": 1796100470,
    "show": "S518",
    "season": 3,
-   "views": 189,
+   "views": 190,
    "likes": 0,
    "comments": 0,
    "post": 149,
