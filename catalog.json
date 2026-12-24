@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798083824,
+ "updated": 1798083981,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -82,7 +82,7 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S220.jpg?v=1798012355",
-   "eps": 60,
+   "eps": 80,
    "free_eps": 40,
    "price": "$0.25",
    "free_on": "06/01",
@@ -122,6 +122,13 @@
      "n": 3,
      "eps": "41-60",
      "min": 28,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 30,
      "locked": true,
      "ch": 0
     }
@@ -10854,7 +10861,7 @@
    "first": 1795660168,
    "show": "S54",
    "season": 1,
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "post": 72,
