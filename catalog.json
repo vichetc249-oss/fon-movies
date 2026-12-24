@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798085932,
+ "updated": 1798086019,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1798085509,
    "show": "S579",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 212,
@@ -55,6 +55,13 @@
      "n": 3,
      "eps": "21-30",
      "min": 18,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "31-40",
+     "min": 19,
      "locked": true,
      "ch": 0
     }
