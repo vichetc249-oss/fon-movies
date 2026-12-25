@@ -8,6 +8,94 @@
  },
  "series": [
   {
+   "code": "S312",
+   "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S312.jpg?v=1798139299",
+   "eps": 160,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "08/01",
+   "free_at": 1799377546,
+   "phase": "red",
+   "blue_at": 1798772746,
+   "rel": 1799377546,
+   "upd": 0,
+   "added": 1798169724,
+   "first": 1798168299,
+   "show": "S220",
+   "season": 3,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "post": 212,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 32,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 34,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 33,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 37,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 34,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 29,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 34,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 37,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
    "code": "S83",
    "title": "អ្នកប្រុសទី៤",
    "title_en": "",
@@ -132,94 +220,6 @@
      "n": 14,
      "eps": "261-280",
      "min": 25,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
-  {
-   "code": "S312",
-   "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S312.jpg?v=1798139299",
-   "eps": 160,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "08/01",
-   "free_at": 1799377546,
-   "phase": "red",
-   "blue_at": 1798772746,
-   "rel": 1799377546,
-   "upd": 0,
-   "added": 1798139299,
-   "first": 1798168299,
-   "show": "S220",
-   "season": 3,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "post": 212,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 32,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 34,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 33,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 37,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 34,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 29,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 34,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 37,
      "locked": true,
      "ch": 0
     }
@@ -942,7 +942,7 @@
    "added": 1797916244,
    "first": 1797915778,
    "show": "S572",
-   "season": 0,
+   "season": 1,
    "views": 74,
    "likes": 0,
    "comments": 0,
