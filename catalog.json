@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798164003,
+ "updated": 1798164394,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -232,7 +232,7 @@
    "first": 1798086108,
    "show": "S580",
    "season": 0,
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "comments": 0,
    "post": 183,
@@ -709,10 +709,7 @@
    "likes": 0,
    "comments": 0,
    "post": 158,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
