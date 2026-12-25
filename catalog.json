@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798169523,
+ "updated": 1798169724,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -213,6 +213,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 34,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 37,
      "locked": true,
      "ch": 0
     }
@@ -3830,16 +3837,16 @@
    "title": "អធិរាជសង្គ្រាមនៃឆ្នាំងបុរាណដ៏អស្ចារ្យ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S551.jpg?v=1796960084",
    "eps": 103,
-   "free_eps": 69,
-   "price": "$0.15",
-   "free_on": "25/12",
-   "free_at": 1798169684,
-   "phase": "blue",
-   "blue_at": 1797564884,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798169684,
    "upd": 0,
    "added": 1796960084,
@@ -3884,14 +3891,14 @@
      "n": 5,
      "eps": "70-86",
      "min": 26,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "87-103",
      "min": 35,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
