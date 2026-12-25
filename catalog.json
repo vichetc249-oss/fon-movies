@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798170072,
+ "updated": 1798170236,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -44,6 +44,13 @@
     {
      "n": 2,
      "eps": "21-40",
+     "min": 26,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
      "min": 26,
      "locked": true,
      "ch": 0
@@ -7989,7 +7996,7 @@
    "first": 1795912260,
    "show": "S19",
    "season": 3,
-   "views": 153,
+   "views": 154,
    "likes": 4,
    "comments": 0,
    "post": 194,
