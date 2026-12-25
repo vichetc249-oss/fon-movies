@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798168608,
+ "updated": 1798168764,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -158,7 +158,7 @@
    "first": 1798168299,
    "show": "S220",
    "season": 3,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 0,
@@ -178,6 +178,13 @@
      "n": 2,
      "eps": "21-40",
      "min": 34,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 33,
      "locked": true,
      "ch": 0
     }
