@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798176521,
+ "updated": 1798176863,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -285,6 +285,45 @@
      "eps": "261-280",
      "min": 25,
      "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S582",
+   "title": "កាំបិតកាប់អុសផ្តាច់វិញ្ញាណ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S582.jpg?v=1798148331",
+   "eps": 131,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "08/01",
+   "free_at": 1799374025,
+   "phase": "red",
+   "blue_at": 1798769225,
+   "rel": 1799374025,
+   "upd": 0,
+   "added": 1798148331,
+   "first": 1798176862,
+   "show": "S576",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 27,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -5932,7 +5971,7 @@
    "first": 1796366802,
    "show": "S533",
    "season": 0,
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 0,
    "post": 174,
