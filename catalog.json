@@ -8,6 +8,87 @@
  },
  "series": [
   {
+   "code": "S582",
+   "title": "កាំបិតកាប់អុសផ្តាច់វិញ្ញាណ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S582.jpg?v=1798148331",
+   "eps": 131,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "08/01",
+   "free_at": 1799374025,
+   "phase": "red",
+   "blue_at": 1798769225,
+   "rel": 1799374025,
+   "upd": 0,
+   "added": 1798177917,
+   "first": 1798176862,
+   "show": "S576",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 109,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "20-38",
+     "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "39-57",
+     "min": 18,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "58-76",
+     "min": 17,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "77-95",
+     "min": 16,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "96-113",
+     "min": 15,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "114-131",
+     "min": 16,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
    "code": "S222",
    "title": "លាក់ខ្លួនដប់ឆ្នាំ ដើម្បីថ្ងៃនេះ",
    "title_en": "",
@@ -284,87 +365,6 @@
      "n": 14,
      "eps": "261-280",
      "min": 25,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
-  {
-   "code": "S582",
-   "title": "កាំបិតកាប់អុសផ្តាច់វិញ្ញាណ",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S582.jpg?v=1798148331",
-   "eps": 131,
-   "free_eps": 19,
-   "price": "$0.25",
-   "free_on": "08/01",
-   "free_at": 1799374025,
-   "phase": "red",
-   "blue_at": 1798769225,
-   "rel": 1799374025,
-   "upd": 0,
-   "added": 1798148331,
-   "first": 1798176862,
-   "show": "S576",
-   "season": 2,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "post": 109,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-19",
-     "min": 27,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "20-38",
-     "min": 20,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "39-57",
-     "min": 18,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "58-76",
-     "min": 17,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "77-95",
-     "min": 16,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 6,
-     "eps": "96-113",
-     "min": 15,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 7,
-     "eps": "114-131",
-     "min": 16,
      "locked": true,
      "ch": 0
     }
