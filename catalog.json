@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798170550,
+ "updated": 1798170660,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -31,7 +31,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 214,
    "badge": null,
    "parts": [
     {
@@ -310,7 +310,7 @@
    "first": 1798112367,
    "show": "S43",
    "season": 10,
-   "views": 56,
+   "views": 57,
    "likes": 2,
    "comments": 0,
    "post": 173,
@@ -3830,16 +3830,16 @@
    "title": "រដូវកាលទី១ និស្សិតក្រីក្រ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S552.jpg?v=1796960962",
    "eps": 104,
-   "free_eps": 70,
-   "price": "$0.15",
-   "free_on": "25/12",
-   "free_at": 1798170562,
-   "phase": "blue",
-   "blue_at": 1797565762,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798170562,
    "upd": 0,
    "added": 1796960962,
@@ -3884,14 +3884,14 @@
      "n": 5,
      "eps": "71-87",
      "min": 29,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "88-104",
      "min": 25,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
