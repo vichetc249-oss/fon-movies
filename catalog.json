@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798168000,
+ "updated": 1798168299,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -133,6 +133,45 @@
      "eps": "261-280",
      "min": 25,
      "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S312",
+   "title": "ផ្កាយទាំង ១៤ នៃចូវធាន៖ឃាតករលេខ៧",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S312.jpg?v=1798139299",
+   "eps": 160,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "08/01",
+   "free_at": 1799377546,
+   "phase": "red",
+   "blue_at": 1798772746,
+   "rel": 1799377546,
+   "upd": 0,
+   "added": 1798139299,
+   "first": 1798168299,
+   "show": "S220",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 32,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -3820,16 +3859,16 @@
    "title": "ចានទិព្វរុយអ៊ី",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S550.jpg?v=1796958609",
    "eps": 81,
-   "free_eps": 17,
-   "price": "$0.15",
-   "free_on": "25/12",
-   "free_at": 1798168209,
-   "phase": "blue",
-   "blue_at": 1797563409,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798168209,
    "upd": 0,
    "added": 1796958609,
@@ -3853,28 +3892,28 @@
      "n": 2,
      "eps": "18-33",
      "min": 34,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 3,
      "eps": "34-49",
      "min": 32,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 4,
      "eps": "50-65",
      "min": 30,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "66-81",
      "min": 29,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -7858,7 +7897,7 @@
    "first": 1795912260,
    "show": "S19",
    "season": 3,
-   "views": 152,
+   "views": 153,
    "likes": 4,
    "comments": 0,
    "post": 194,
