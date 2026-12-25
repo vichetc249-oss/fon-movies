@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798193157,
+ "updated": 1798193438,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -261,7 +261,7 @@
    "first": 1797211278,
    "show": "S32",
    "season": 8,
-   "views": 464,
+   "views": 465,
    "likes": 6,
    "comments": 0,
    "post": 189,
@@ -2195,11 +2195,11 @@
    "cat": "ancient",
    "poster": "posters/S565.jpg?v=1797588361",
    "eps": 144,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 100,
+   "price": "$0.15",
    "free_on": "01/01",
    "free_at": 1798797961,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1798193161,
    "rel": 1798797961,
    "upd": 0,
@@ -2224,28 +2224,28 @@
      "n": 2,
      "eps": "21-40",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 21,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 20,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
