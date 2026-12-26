@@ -10,7 +10,16 @@
 <meta property="og:image" content="https://vichetc249-oss.github.io/fon-movies/posters/S555.jpg?v=1797051107">
 <meta name="twitter:card" content="summary_large_image">
 <script>var b='vipmoviekh_bot',c='S555',r=new URLSearchParams(location.search).get('r');
-if(b){var sp=[c,r?'r'+r:''].filter(Boolean).join('__');location.replace('https://t.me/'+b+'?startapp'+(sp?'='+sp:''));}
-else location.replace('../'+(c?'?s='+c+(r?'&r='+encodeURIComponent(r):''):(r?'?r='+encodeURIComponent(r):'')));</script>
-</head><body style="background:#0d0a0b;color:#f5ece4;font-family:sans-serif;text-align:center;padding:40px">
-<p>នាំកូនគេចពីការតាមចាប់ខ្លួន</p><p><a style="color:#e8be5c" href="https://t.me/vipmoviekh_bot?startapp=S555">▶ មើលឥឡូវនេះ</a></p></body></html>
+// v3 (26/12, 'from Facebook it asks Continue'): open the Telegram APP itself (tg:// -- on Android an intent with the t.me page
+// as fallback), not Telegram's web page with its Continue button; the t.me page only when the app did not open
+var sp=[c,r?'r'+r:''].filter(Boolean).join('__'),q='startapp'+(sp?'='+sp:'');
+var tme=b?'https://t.me/'+b+'?'+q:'',tgu=b?'tg://resolve?domain='+b+'&'+q:'';
+function openTg(){if(!b){location.replace('../'+(c?'?s='+c+(r?'&r='+encodeURIComponent(r):''):(r?'?r='+encodeURIComponent(r):'')));return;}
+ if(/Android/i.test(navigator.userAgent))location.href='intent://resolve?domain='+b+'&'+q+'#Intent;scheme=tg;S.browser_fallback_url='+encodeURIComponent(tme)+';end';
+ else location.href=tgu;
+ setTimeout(function(){if(!document.hidden)location.replace(tme);},2500);}
+openTg();</script>
+</head><body style="background:#0d0a0b;color:#f5ece4;font-family:sans-serif;text-align:center;padding:40px 20px">
+<p style="font-size:18px">នាំកូនគេចពីការតាមចាប់ខ្លួន</p>
+<p><a onclick="openTg();return false" href="https://t.me/vipmoviekh_bot?startapp=S555" style="display:inline-block;background:#2aabee;color:#fff;font-size:20px;font-weight:bold;padding:16px 28px;border-radius:14px;text-decoration:none">▶ បើកមើលក្នុង Telegram</a></p>
+<p><a style="color:#e8be5c" href="https://t.me/vipmoviekh_bot?startapp=S555">ឬចុចទីនេះ</a></p></body></html>
