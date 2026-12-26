@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798325438,
+ "updated": 1798326174,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1624,7 +1624,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 140,
+   "views": 141,
    "likes": 0,
    "comments": 0,
    "post": 191,
@@ -2318,7 +2318,7 @@
    "first": 1797612765,
    "show": "S563",
    "season": 3,
-   "views": 225,
+   "views": 226,
    "likes": 5,
    "comments": 0,
    "post": 205,
@@ -3646,16 +3646,16 @@
    "title": "ប្រមាញ់មនុស្សអាក្រក់ បង្កើនថាមពល",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S556.jpg?v=1797116195",
    "eps": 117,
-   "free_eps": 40,
-   "price": "$0.15",
-   "free_on": "26/12",
-   "free_at": 1798325795,
-   "phase": "blue",
-   "blue_at": 1797720995,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798325795,
    "upd": 0,
    "added": 1797116195,
@@ -3665,7 +3665,7 @@
    "views": 48,
    "likes": 2,
    "comments": 0,
-   "post": 177,
+   "post": 219,
    "badge": null,
    "parts": [
     {
@@ -3686,28 +3686,28 @@
      "n": 3,
      "eps": "41-60",
      "min": 35,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 4,
      "eps": "61-79",
      "min": 31,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "80-98",
      "min": 25,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "99-117",
      "min": 29,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
