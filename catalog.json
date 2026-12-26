@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798257987,
+ "updated": 1798258037,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S313.jpg?v=1798257670",
    "eps": 250,
-   "free_eps": 20,
+   "free_eps": 40,
    "price": "$0.25",
    "free_on": "09/01",
    "free_at": 1799467270,
@@ -28,7 +28,7 @@
    "first": 1798257882,
    "show": "S57",
    "season": 3,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "post": 170,
@@ -41,6 +41,13 @@
      "n": 1,
      "eps": "1-20",
      "min": 34,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 23,
      "locked": false,
      "ch": 0
     }
