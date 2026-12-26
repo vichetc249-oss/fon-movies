@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798254463,
+ "updated": 1798254502,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1798858379,
    "rel": 1799463179,
    "upd": 0,
-   "added": 1798253579,
+   "added": 1798254502,
    "first": 1798253770,
    "show": "S64",
    "season": 7,
@@ -83,6 +83,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-147",
+     "min": 7,
      "locked": true,
      "ch": 0
     }
