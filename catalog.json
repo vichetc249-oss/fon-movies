@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798340377,
+ "updated": 1798340894,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1798331105,
    "show": "S584",
    "season": 0,
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 0,
    "post": 220,
@@ -179,8 +179,8 @@
    "first": 1798257882,
    "show": "S57",
    "season": 3,
-   "views": 46,
-   "likes": 0,
+   "views": 50,
+   "likes": 1,
    "comments": 0,
    "post": 170,
    "badge": {
@@ -539,10 +539,7 @@
    "likes": 1,
    "comments": 0,
    "post": 212,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -1906,7 +1903,7 @@
    "first": 1797842738,
    "show": "S539",
    "season": 4,
-   "views": 90,
+   "views": 91,
    "likes": 1,
    "comments": 0,
    "post": 193,
@@ -2466,7 +2463,7 @@
    "first": 1797612765,
    "show": "S563",
    "season": 3,
-   "views": 281,
+   "views": 287,
    "likes": 6,
    "comments": 0,
    "post": 205,
@@ -3328,7 +3325,7 @@
    "first": 1797299805,
    "show": "S559",
    "season": 0,
-   "views": 240,
+   "views": 241,
    "likes": 4,
    "comments": 0,
    "post": 146,
@@ -12421,8 +12418,8 @@
    "first": 1795607037,
    "show": "S7",
    "season": 3,
-   "views": 1575,
-   "likes": 48,
+   "views": 1577,
+   "likes": 49,
    "comments": 0,
    "post": 74,
    "badge": null,
