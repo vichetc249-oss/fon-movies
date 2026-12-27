@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798352760,
+ "updated": 1798352792,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -23,7 +23,7 @@
    "phase": "gold",
    "blue_at": null,
    "rel": 1798341394,
-   "upd": 0,
+   "upd": 1798352791,
    "added": 1798341394,
    "first": 1798331105,
    "show": "S584",
@@ -180,6 +180,13 @@
     {
      "n": 21,
      "eps": "401-420",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 22,
+     "eps": "421-440",
      "min": 23,
      "locked": true,
      "ch": 0
