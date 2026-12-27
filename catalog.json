@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798330923,
+ "updated": 1798331106,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S584",
+   "title": "ធ្វើឆ្កួត៣ឆ្នាំ ដើម្បីឡើងគ្រងរាជ្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S584.jpg?v=1798330920",
+   "eps": 469,
+   "free_eps": 20,
+   "price": "$0.50",
+   "free_on": null,
+   "free_at": 4951930920,
+   "phase": "gold",
+   "blue_at": null,
+   "rel": 1798330920,
+   "upd": 0,
+   "added": 1798330920,
+   "first": 1798331105,
+   "show": "S584",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "gold",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 33,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S313",
    "title": "ទាហានព្រំដែនកំទេចសត្រូវ ក្លាយជាស្តេច",
@@ -28,7 +67,7 @@
    "first": 1798257882,
    "show": "S57",
    "season": 3,
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "post": 170,
