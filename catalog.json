@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798432174,
+ "updated": 1798432326,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S586",
+   "title": "ឡបម្លែងទេវតា",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S586.jpg?v=1798432008",
+   "eps": 152,
+   "free_eps": 20,
+   "price": "$0.50",
+   "free_on": "11/01",
+   "free_at": 1799641608,
+   "phase": "red",
+   "blue_at": 1799036808,
+   "rel": 1799641608,
+   "upd": 0,
+   "added": 1798432008,
+   "first": 1798432325,
+   "show": "S586",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 29,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S117",
    "title": "ប្រព័ន្ធកែសម្ផស្សធ្វើឱ្យេ ព្រះអង្គម្ចាស់លង់ស្នេហ៍",
@@ -88,7 +127,7 @@
    "first": 1798420968,
    "show": "S585",
    "season": 0,
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "post": 220,
@@ -11127,7 +11166,7 @@
    "first": 1795714564,
    "show": "S57",
    "season": 2,
-   "views": 370,
+   "views": 371,
    "likes": 8,
    "comments": 0,
    "post": 170,
