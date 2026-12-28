@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798501174,
+ "updated": 1798501778,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -370,7 +370,7 @@
    "first": 1797612765,
    "show": "S563",
    "season": 3,
-   "views": 811,
+   "views": 813,
    "likes": 18,
    "comments": 0,
    "post": 205,
@@ -2026,11 +2026,11 @@
    "cat": "ancient",
    "poster": "posters/S571.jpg?v=0",
    "eps": 219,
-   "free_eps": 40,
-   "price": "$0.25",
+   "free_eps": 100,
+   "price": "$0.15",
    "free_on": "04/01",
    "free_at": 1799106273,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1798501473,
    "rel": 1799106273,
    "upd": 0,
@@ -2062,21 +2062,21 @@
      "n": 3,
      "eps": "41-60",
      "min": 23,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 4,
      "eps": "61-80",
      "min": 22,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 22,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
@@ -2236,7 +2236,7 @@
    "first": 1797853796,
    "show": "S570",
    "season": 0,
-   "views": 165,
+   "views": 166,
    "likes": 2,
    "comments": 0,
    "post": 224,
