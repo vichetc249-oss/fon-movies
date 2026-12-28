@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="3b64cc19e3">
+<meta name="pv" content="ec2fe631a4">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -51,6 +51,13 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   #chatform{margin:6px 0 8px}
   #ticker{display:none;align-items:center;height:28px;margin:0 0 8px;background:#3a0b10;border:1px solid #7a1a22;border-radius:8px;overflow:hidden;position:relative}
   #ticker.on{display:flex}
+  /* ⭐ my VIP: end date + days left; under 3 days a warning that opens the bot to renew */
+  #vipbar{display:none;margin:0 0 8px;padding:7px 10px;border-radius:10px;font-size:13px;line-height:1.35;cursor:pointer;
+    background:linear-gradient(180deg,#3a2a10,#22180a);border:1px solid #b8892d;color:#f3cf6b}
+  #vipbar.on{display:block}#vipbar b{color:#ffe08a}
+  #vipbar.warn{background:linear-gradient(180deg,#5a0f16,#2c070b);border-color:#e63946;color:#ffd6d9;animation:vipblink 1.6s ease-in-out infinite}
+  #vipbar.warn b{color:#fff}#vipbar .rn{display:inline-block;margin-top:4px;padding:3px 10px;border-radius:8px;background:#e63946;color:#fff;font-weight:700}
+  @keyframes vipblink{50%{box-shadow:0 0 0 3px rgba(230,57,70,.35)}}
   #ticker .lab{flex:none;height:100%;display:flex;align-items:center;padding:0 9px;background:#c1121f;color:#fff;font-weight:800;font-size:12px;letter-spacing:.3px;z-index:1}
   #ticker .run{flex:1;overflow:hidden;white-space:nowrap;position:relative;height:100%;display:flex;align-items:center}
   #ticker .run span{display:inline-block;padding-left:100%;color:#fff;font-size:13.5px;animation:tick var(--dur,20s) linear infinite}
@@ -176,6 +183,7 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
     <button class="shr top ct" onclick="talkAdmin()" aria-label="message the admin">💬</button>
     <button class="shr top fb" onclick="share()" aria-label="share"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13 5.5V2l9 8.5-9 8.5v-3.6c-6.3 0-9.8 2-12 6.1.9-6.6 4.2-12.1 12-14z"/></svg><span>🎁 VIP</span></button>
   </div></div>
+  <div id="vipbar" onclick="openBot('buy_VIP')"></div>
   <div id="chat"><div id="chatlist"><div class="cm sys">💬 ឆាត — Admin និង VIP</div></div>
     <form id="chatform" class="search" onsubmit="return chatSend(event)"><input id="chatin" placeholder="សរសេរសារ..." autocomplete="off" maxlength="300"><button class="send" aria-label="send">➤</button></form>
     <div id="ticker"><div class="lab">📢 FON</div><div class="run"><span id="tick"></span></div></div>
@@ -458,8 +466,36 @@ window.OWN_UPDATE = function(m){
   let o = (m && m.owned) || [];
   if (!Array.isArray(o)) o = String(o).toUpperCase().match(/[A-Z0-9_]+/g) || [];     // an older record holds it as text
   window.OWN = { codes: new Set(o.map(x => String(x).toUpperCase())), vip: Number((m && m.vip_until) || 0) };
+  vipBar();
   if (SHEET) sheet(SHEET);
 };
+// ⭐ my VIP (28/12): when it ends and how many days are left; under 3 days a red warning (and one pop-up a day) to renew
+function vipBar(){
+  const el = document.getElementById('vipbar'); if (!el) return;
+  const end = window.OWN.vip * 1000, left = end - Date.now();
+  if (!end || left < -7 * 864e5) { el.className = ''; el.innerHTML = ''; return; }   // never VIP / ended over a week ago
+  const d = new Date(end), dd = khnum(String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear());
+  const days = Math.ceil(left / 864e5), hours = Math.max(1, Math.ceil(left / 36e5));
+  if (left <= 0) {
+    el.className = 'on warn';
+    el.innerHTML = `⚠️ VIP របស់អ្នក<b>ផុតកំណត់ហើយ</b> (${dd})<br><span class="rn">⭐ ចុចបន្ត VIP</span>`;
+  } else if (left < 3 * 864e5) {
+    el.className = 'on warn';
+    el.innerHTML = `⚠️ VIP នៅសល់តែ <b>${left < 864e5 ? khnum(hours) + ' ម៉ោង' : khnum(days) + ' ថ្ងៃ'}</b> · ផុតកំណត់ ${dd}<br><span class="rn">⭐ ចុចបន្ត VIP</span>`;
+    try {                                              // one pop-up a day, not at every refresh
+      const k = 'vipwarn_' + new Date().toDateString();
+      if (!localStorage.getItem(k)) {
+        localStorage.setItem(k, '1');
+        const msg = 'VIP របស់អ្នកនៅសល់តែ ' + (left < 864e5 ? khnum(hours) + ' ម៉ោង' : khnum(days) + ' ថ្ងៃ') + ' (ផុត ' + dd + ')។ បន្ត VIP ឥឡូវនេះ?';
+        if (tg && tg.showConfirm) tg.showConfirm(msg, ok => { if (ok) openBot('buy_VIP'); });
+      }
+    } catch (e) {}
+  } else {
+    el.className = 'on';
+    el.innerHTML = `⭐ អ្នកជា <b>VIP</b> · ផុតកំណត់ ${dd} · នៅសល់ <b>${khnum(days)} ថ្ងៃ</b>`;
+  }
+}
+setInterval(vipBar, 10 * 60 * 1000);
 function hide(){ SHEET = ''; SHEET_SHOWN = ''; $('#sheet').classList.remove('on'); if (tg && tg.BackButton) tg.BackButton.hide(); }
 $('#sheet').onclick = e => { if (e.target.id === 'sheet') hide(); };
 $('#share').onclick = e => { if (e.target.id === 'share') $('#share').classList.remove('on'); };
