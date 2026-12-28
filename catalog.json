@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798420737,
+ "updated": 1798420970,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S585",
+   "title": "ទ្វារអាថ៌កំបាំង ស្តេចឆ្លងសម័យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S585.jpg?v=1798420735",
+   "eps": 165,
+   "free_eps": 20,
+   "price": "$0.50",
+   "free_on": "11/01",
+   "free_at": 1799630335,
+   "phase": "red",
+   "blue_at": 1799025535,
+   "rel": 1799630335,
+   "upd": 0,
+   "added": 1798420735,
+   "first": 1798420968,
+   "show": "S585",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 23,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S311",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រងក្រោមមេឃ",
@@ -28,7 +67,7 @@
    "first": 1797612765,
    "show": "S563",
    "season": 3,
-   "views": 639,
+   "views": 640,
    "likes": 14,
    "comments": 0,
    "post": 205,
@@ -113,7 +152,7 @@
    "first": 1798331105,
    "show": "S584",
    "season": 0,
-   "views": 103,
+   "views": 104,
    "likes": 1,
    "comments": 0,
    "post": 220,
@@ -2445,7 +2484,7 @@
    "first": 1797731450,
    "show": "S518",
    "season": 4,
-   "views": 86,
+   "views": 87,
    "likes": 1,
    "comments": 0,
    "post": 198,
@@ -2764,7 +2803,7 @@
    "first": 1797490534,
    "show": "S563",
    "season": 0,
-   "views": 192,
+   "views": 196,
    "likes": 3,
    "comments": 0,
    "post": 205,
@@ -7608,7 +7647,7 @@
    "first": 1796100470,
    "show": "S518",
    "season": 3,
-   "views": 204,
+   "views": 205,
    "likes": 0,
    "comments": 0,
    "post": 198,
