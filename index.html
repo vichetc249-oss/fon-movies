@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="ec2fe631a4">
+<meta name="pv" content="57647b0c92">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -52,11 +52,12 @@ setInterval(function(){ if (!document.hidden) pvCheck(); }, 600000);
   #ticker{display:none;align-items:center;height:28px;margin:0 0 8px;background:#3a0b10;border:1px solid #7a1a22;border-radius:8px;overflow:hidden;position:relative}
   #ticker.on{display:flex}
   /* ⭐ my VIP: end date + days left; under 3 days a warning that opens the bot to renew */
-  #vipbar{display:none;margin:0 0 8px;padding:7px 10px;border-radius:10px;font-size:13px;line-height:1.35;cursor:pointer;
+  #vipbar{display:none;margin:0 0 6px;padding:3px 9px;border-radius:8px;font-size:12px;line-height:1.5;cursor:pointer;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
     background:linear-gradient(180deg,#3a2a10,#22180a);border:1px solid #b8892d;color:#f3cf6b}
   #vipbar.on{display:block}#vipbar b{color:#ffe08a}
   #vipbar.warn{background:linear-gradient(180deg,#5a0f16,#2c070b);border-color:#e63946;color:#ffd6d9;animation:vipblink 1.6s ease-in-out infinite}
-  #vipbar.warn b{color:#fff}#vipbar .rn{display:inline-block;margin-top:4px;padding:3px 10px;border-radius:8px;background:#e63946;color:#fff;font-weight:700}
+  #vipbar.warn b{color:#fff}#vipbar .rn{display:inline-block;margin-left:6px;padding:0 8px;border-radius:6px;background:#e63946;color:#fff;font-weight:700}
   @keyframes vipblink{50%{box-shadow:0 0 0 3px rgba(230,57,70,.35)}}
   #ticker .lab{flex:none;height:100%;display:flex;align-items:center;padding:0 9px;background:#c1121f;color:#fff;font-weight:800;font-size:12px;letter-spacing:.3px;z-index:1}
   #ticker .run{flex:1;overflow:hidden;white-space:nowrap;position:relative;height:100%;display:flex;align-items:center}
@@ -478,10 +479,10 @@ function vipBar(){
   const days = Math.ceil(left / 864e5), hours = Math.max(1, Math.ceil(left / 36e5));
   if (left <= 0) {
     el.className = 'on warn';
-    el.innerHTML = `⚠️ VIP របស់អ្នក<b>ផុតកំណត់ហើយ</b> (${dd})<br><span class="rn">⭐ ចុចបន្ត VIP</span>`;
+    el.innerHTML = `⚠️ VIP <b>ផុតកំណត់ហើយ</b> ${dd}<span class="rn">⭐ បន្ត VIP</span>`;
   } else if (left < 3 * 864e5) {
     el.className = 'on warn';
-    el.innerHTML = `⚠️ VIP នៅសល់តែ <b>${left < 864e5 ? khnum(hours) + ' ម៉ោង' : khnum(days) + ' ថ្ងៃ'}</b> · ផុតកំណត់ ${dd}<br><span class="rn">⭐ ចុចបន្ត VIP</span>`;
+    el.innerHTML = `⚠️ VIP នៅសល់ <b>${left < 864e5 ? khnum(hours) + ' ម៉ោង' : khnum(days) + ' ថ្ងៃ'}</b> · ${dd}<span class="rn">⭐ បន្ត VIP</span>`;
     try {                                              // one pop-up a day, not at every refresh
       const k = 'vipwarn_' + new Date().toDateString();
       if (!localStorage.getItem(k)) {
@@ -492,7 +493,7 @@ function vipBar(){
     } catch (e) {}
   } else {
     el.className = 'on';
-    el.innerHTML = `⭐ អ្នកជា <b>VIP</b> · ផុតកំណត់ ${dd} · នៅសល់ <b>${khnum(days)} ថ្ងៃ</b>`;
+    el.innerHTML = `⭐ <b>VIP</b> · ផុតកំណត់ ${dd} · នៅសល់ <b>${khnum(days)} ថ្ងៃ</b>`;
   }
 }
 setInterval(vipBar, 10 * 60 * 1000);
