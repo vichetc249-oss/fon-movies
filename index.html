@@ -2,7 +2,7 @@
 <html lang="km">
 <head>
 <meta charset="utf-8">
-<meta name="pv" content="57647b0c92">
+<meta name="pv" content="23394549e8">
 <meta http-equiv="Cache-Control" content="no-cache">
 <script>
 /* Telegram keeps an old copy of this page: ask GitHub for the newest one; if its version differs, load it once */
@@ -267,7 +267,8 @@ function openBot(payload){
   } else location.href = url;
 }
 function poster(s, cls){
-  return s.poster ? `<img class="${cls||'poster'}" loading="lazy" src="${esc(s.poster)}" alt="">`
+  // a brand-new poster may not be on the site yet (GitHub Pages lags behind the repository): the repository's copy then
+  return s.poster ? `<img class="${cls||'poster'}" loading="lazy" src="${esc(s.poster)}" alt="" onerror="posterRaw(this)">`
                   : `<div class="ph">${esc(s.title)}</div>`;
 }
 function tabs(){                          // the main tabs: all / most watched / free (every movie, sorted or filtered)
@@ -351,6 +352,12 @@ const freshOf = s => { const ss = seasonsOf(s);  // the newest free season (a sh
 // (no blue_at = a catalog made before the rule: red, never blue by mistake)
 const UPD_DAYS = 3;                     // a show with new episodes added stays at the top this many days
 const ph = x => !x ? 'red' : x.phase === 'gold' ? 'gold' : x.blue_at ? (Date.now() < x.blue_at * 1000 ? 'red' : 'blue') : (x.phase === 'blue' ? 'blue' : 'red');
+function posterRaw(img){
+  if (img.dataset.raw) return;
+  img.dataset.raw = '1';
+  const p = (img.getAttribute('src') || '').replace(/^\.?\//, '');
+  if (!/^https?:/.test(p)) img.src = 'https://raw.githubusercontent.com/vichetc249-oss/fon-movies/main/' + p;
+}
 const khnum = n => String(n).replace(/\d/g, d => '០១២៣៤៥៦៧៨៩'[d]);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'')+'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,'')+'K' : String(n||0);
 const stats = s => [s.views ? '👁 '+fmt(s.views) : '', s.likes ? '❤️ '+fmt(s.likes) : '']
