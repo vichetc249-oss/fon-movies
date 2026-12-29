@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798544617,
+ "updated": 1798544839,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S589",
+   "title": "ធ្នូរទេព្យនៃរាជវង្សថាង",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S589.jpg?v=1798544617",
+   "eps": 74,
+   "free_eps": 19,
+   "price": "$0.25",
+   "free_on": "12/01",
+   "free_at": 1799754217,
+   "phase": "red",
+   "blue_at": 1799149417,
+   "rel": 1799754217,
+   "upd": 0,
+   "added": 1798544617,
+   "first": 1798544838,
+   "show": "S589",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "none",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-19",
+     "min": 35,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S588",
    "title": "ពុកខ្ញុំជាកពូលមេទ័ពការពារព្រំដែន",
@@ -10315,7 +10354,7 @@
    "first": 1795802549,
    "show": "S25",
    "season": 2,
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "post": 184,
