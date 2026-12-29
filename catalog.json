@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798561237,
+ "updated": 1798561355,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -111,6 +111,13 @@
      "n": 11,
      "eps": "200-219",
      "min": 21,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 12,
+     "eps": "220-239",
+     "min": 20,
      "locked": true,
      "ch": 0
     }
@@ -779,7 +786,7 @@
    "first": 1798331105,
    "show": "S584",
    "season": 0,
-   "views": 293,
+   "views": 294,
    "likes": 3,
    "comments": 0,
    "post": 220,
