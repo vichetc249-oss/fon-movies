@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798553587,
+ "updated": 1798553670,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 88,
+   "views": 93,
    "likes": 1,
    "comments": 0,
    "post": 229,
@@ -2085,11 +2085,11 @@
    "cat": "ancient",
    "poster": "posters/S573.jpg?v=1797948855",
    "eps": 144,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 60,
+   "price": "$0.15",
    "free_on": "05/01",
    "free_at": 1799158455,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1798553655,
    "rel": 1799158455,
    "upd": 0,
@@ -2114,14 +2114,14 @@
      "n": 2,
      "eps": "21-40",
      "min": 28,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 3,
      "eps": "41-60",
      "min": 29,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
