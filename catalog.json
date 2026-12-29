@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798509025,
+ "updated": 1798509629,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -455,7 +455,7 @@
    "first": 1798331105,
    "show": "S584",
    "season": 0,
-   "views": 252,
+   "views": 253,
    "likes": 1,
    "comments": 0,
    "post": 220,
@@ -655,7 +655,7 @@
    "first": 1798257882,
    "show": "S57",
    "season": 3,
-   "views": 146,
+   "views": 147,
    "likes": 1,
    "comments": 0,
    "post": 170,
@@ -3691,16 +3691,16 @@
    "title": "ពីកូនអត់ប្រយោជន៍ក្លាយជាកំពូលបណ្ឌិត",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S559.jpg?v=0",
    "eps": 142,
-   "free_eps": 54,
-   "price": "$0.15",
-   "free_on": "29/12",
-   "free_at": 1798509276,
-   "phase": "blue",
-   "blue_at": 1797904476,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798509276,
    "upd": 0,
    "added": 1797299676,
@@ -3710,7 +3710,7 @@
    "views": 255,
    "likes": 4,
    "comments": 0,
-   "post": 146,
+   "post": 225,
    "badge": null,
    "parts": [
     {
@@ -3738,35 +3738,35 @@
      "n": 4,
      "eps": "55-72",
      "min": 21,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "73-90",
      "min": 18,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "91-108",
      "min": 20,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 7,
      "eps": "109-125",
      "min": 17,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 8,
      "eps": "126-142",
      "min": 16,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
