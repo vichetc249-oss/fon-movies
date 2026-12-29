@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798521612,
+ "updated": 1798521764,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S588",
+   "title": "ពុកខ្ញុំជាកពូលមេទ័ពការពារព្រំដែន",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S588.jpg?v=1798521612",
+   "eps": 76,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "12/01",
+   "free_at": 1799731212,
+   "phase": "red",
+   "blue_at": 1799126412,
+   "rel": 1799731212,
+   "upd": 0,
+   "added": 1798521612,
+   "first": 1798521763,
+   "show": "S588",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 25,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S587",
    "title": "កាក់់ស្ពាន់មួយបង្កើនកំលាំងធាតុខ្ញុំមួយឆ្នាំ",
@@ -28,7 +67,7 @@
    "first": 1798519126,
    "show": "S557",
    "season": 2,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "post": 226,
@@ -10485,7 +10524,7 @@
    "first": 1795786996,
    "show": "S64",
    "season": 4,
-   "views": 118,
+   "views": 119,
    "likes": 6,
    "comments": 0,
    "post": 202,
