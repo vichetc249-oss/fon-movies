@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798514818,
+ "updated": 1798514892,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -30,7 +30,7 @@
    "season": 3,
    "views": 51,
    "likes": 0,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -1294,7 +1294,7 @@
    "season": 0,
    "views": 39,
    "likes": 1,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -1678,7 +1678,7 @@
    "season": 0,
    "views": 63,
    "likes": 1,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -3645,7 +3645,7 @@
    "season": 0,
    "views": 29,
    "likes": 0,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -4943,7 +4943,7 @@
    "season": 0,
    "views": 13,
    "likes": 0,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -5304,7 +5304,7 @@
    "season": 2,
    "views": 27,
    "likes": 0,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -5717,7 +5717,7 @@
    "season": 2,
    "views": 516,
    "likes": 9,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -7228,7 +7228,7 @@
    "season": 0,
    "views": 27,
    "likes": 2,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -7435,7 +7435,7 @@
    "season": 1,
    "views": 308,
    "likes": 12,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -9761,7 +9761,7 @@
    "season": 0,
    "views": 33,
    "likes": 1,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -10676,7 +10676,7 @@
    "season": 1,
    "views": 23,
    "likes": 0,
-   "comments": 0,
+   "comments": 3,
    "post": 183,
    "badge": null,
    "parts": [
@@ -12913,7 +12913,7 @@
    "first": 1795601975,
    "show": "S7",
    "season": 1,
-   "views": 310,
+   "views": 311,
    "likes": 7,
    "comments": 0,
    "post": 74,
