@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798522180,
+ "updated": 1798522610,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,10 +28,10 @@
    "first": 1798521763,
    "show": "S588",
    "season": 0,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 227,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
@@ -610,7 +610,7 @@
    "first": 1798331105,
    "show": "S584",
    "season": 0,
-   "views": 262,
+   "views": 263,
    "likes": 1,
    "comments": 0,
    "post": 220,
@@ -11664,7 +11664,7 @@
    "first": 1795710382,
    "show": "S57",
    "season": 1,
-   "views": 524,
+   "views": 525,
    "likes": 6,
    "comments": 0,
    "post": 170,
