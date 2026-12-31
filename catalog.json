@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798723455,
+ "updated": 1798723533,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,10 +28,10 @@
    "first": 1798723332,
    "show": "S595",
    "season": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 233,
    "badge": {
     "c": "red",
     "t": "ថ្មី!"
