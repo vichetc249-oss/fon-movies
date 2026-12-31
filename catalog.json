@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798705768,
+ "updated": 1798705992,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S593",
+   "title": "បង្កើតនិកាយទេព",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S593.jpg?v=1798705768",
+   "eps": 87,
+   "free_eps": 20,
+   "price": "$0.15",
+   "free_on": "07/01",
+   "free_at": 1799310568,
+   "phase": "blue",
+   "blue_at": 1798705768,
+   "rel": 1799310568,
+   "upd": 0,
+   "added": 1798705768,
+   "first": 1798705991,
+   "show": "S593",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "blue",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 40,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S592",
    "title": "ត្រឡប់ទៅកាន់ទសវត្សរ៍ ៨០ ខ្ញុំថែគ្រួសារ",
@@ -1850,7 +1889,7 @@
    "first": 1798112367,
    "show": "S43",
    "season": 10,
-   "views": 128,
+   "views": 129,
    "likes": 4,
    "comments": 0,
    "post": 173,
@@ -3651,7 +3690,7 @@
    "first": 1797506889,
    "show": "S563",
    "season": 2,
-   "views": 168,
+   "views": 169,
    "likes": 0,
    "comments": 0,
    "post": 205,
@@ -13436,7 +13475,7 @@
    "first": 1795607037,
    "show": "S7",
    "season": 3,
-   "views": 1630,
+   "views": 1631,
    "likes": 49,
    "comments": 0,
    "post": 74,
