@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798706363,
+ "updated": 1798706419,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -31,7 +31,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "post": 0,
+   "post": 226,
    "badge": {
     "c": "blue",
     "t": "ថ្មី!"
@@ -729,7 +729,7 @@
    "first": 1798465833,
    "show": "S525",
    "season": 3,
-   "views": 146,
+   "views": 147,
    "likes": 1,
    "comments": 3,
    "post": 183,
