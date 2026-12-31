@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798723333,
+ "updated": 1798723455,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -16,7 +16,7 @@
    "cat": "ancient",
    "poster": "posters/S595.jpg?v=1798723162",
    "eps": 482,
-   "free_eps": 20,
+   "free_eps": 40,
    "price": "$0.25",
    "free_on": "14/01",
    "free_at": 1799932762,
@@ -41,6 +41,13 @@
      "n": 1,
      "eps": "1-20",
      "min": 33,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 23,
      "locked": false,
      "ch": 0
     }
@@ -764,7 +771,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1785,
+   "views": 1786,
    "likes": 31,
    "comments": 0,
    "post": 229,
@@ -11064,7 +11071,7 @@
    "first": 1795797478,
    "show": "S43",
    "season": 5,
-   "views": 235,
+   "views": 236,
    "likes": 3,
    "comments": 0,
    "post": 173,
