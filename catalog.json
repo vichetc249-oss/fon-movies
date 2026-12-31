@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798707166,
+ "updated": 1798707288,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S594",
+   "title": "មេទ័ពពិការភ្នែកការពារព្រះមហាក្សត្រី",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S594.jpg?v=1798707166",
+   "eps": 132,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "14/01",
+   "free_at": 1799916766,
+   "phase": "red",
+   "blue_at": 1799311966,
+   "rel": 1799916766,
+   "upd": 0,
+   "added": 1798707166,
+   "first": 1798707288,
+   "show": "S594",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 23,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S593",
    "title": "បង្កើតនិកាយទេព",
