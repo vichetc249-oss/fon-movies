@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798682946,
+ "updated": 1798683092,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S591",
+   "title": "សិស្សរបស់ខ្ញុំសុទ្ធតែជាមហាអធិរាជ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S591.jpg?v=1798682945",
+   "eps": 190,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "14/01",
+   "free_at": 1799892545,
+   "phase": "red",
+   "blue_at": 1799287745,
+   "rel": 1799892545,
+   "upd": 0,
+   "added": 1798682945,
+   "first": 1798683091,
+   "show": "S591",
+   "season": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 26,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S590",
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រងក្រោមមេឃ",
@@ -28,7 +67,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1484,
+   "views": 1486,
    "likes": 26,
    "comments": 0,
    "post": 229,
