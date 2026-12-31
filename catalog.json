@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798724217,
+ "updated": 1798724334,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -104,6 +104,13 @@
      "n": 10,
      "eps": "181-200",
      "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 11,
+     "eps": "201-220",
+     "min": 21,
      "locked": true,
      "ch": 0
     }
@@ -8319,7 +8326,7 @@
    "first": 1796190011,
    "show": "S525",
    "season": 1,
-   "views": 323,
+   "views": 324,
    "likes": 12,
    "comments": 3,
    "post": 183,
