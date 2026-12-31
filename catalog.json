@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798694517,
+ "updated": 1798694583,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -118,6 +118,13 @@
      "n": 12,
      "eps": "221-240",
      "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 13,
+     "eps": "241-260",
+     "min": 23,
      "locked": true,
      "ch": 0
     }
@@ -3786,7 +3793,7 @@
    "first": 1797439686,
    "show": "S115",
    "season": 1,
-   "views": 308,
+   "views": 309,
    "likes": 3,
    "comments": 0,
    "post": 207,
