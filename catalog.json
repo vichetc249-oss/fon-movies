@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798692775,
+ "updated": 1798692939,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S592",
+   "title": "ត្រឡប់ទៅកាន់ទសវត្សរ៍ ៨០ ខ្ញុំថែគ្រួសារ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "modern",
+   "poster": "posters/S592.jpg?v=1798692775",
+   "eps": 364,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "14/01",
+   "free_at": 1799902375,
+   "phase": "red",
+   "blue_at": 1799297575,
+   "rel": 1799902375,
+   "upd": 0,
+   "added": 1798692775,
+   "first": 1798692938,
+   "show": "S13",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 26,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S591",
    "title": "សិស្សរបស់ខ្ញុំសុទ្ធតែជាមហាអធិរាជ",
@@ -130,8 +169,8 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1536,
-   "likes": 28,
+   "views": 1539,
+   "likes": 29,
    "comments": 0,
    "post": 229,
    "badge": {
@@ -1129,7 +1168,7 @@
    "first": 1798257882,
    "show": "S57",
    "season": 3,
-   "views": 188,
+   "views": 189,
    "likes": 2,
    "comments": 0,
    "post": 170,
