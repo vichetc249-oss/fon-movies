@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798694298,
+ "updated": 1798694434,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -110,6 +110,13 @@
     {
      "n": 11,
      "eps": "201-220",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 12,
+     "eps": "221-240",
      "min": 22,
      "locked": true,
      "ch": 0
@@ -239,7 +246,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1547,
+   "views": 1548,
    "likes": 29,
    "comments": 0,
    "post": 229,
@@ -475,10 +482,7 @@
    "likes": 0,
    "comments": 0,
    "post": 227,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
