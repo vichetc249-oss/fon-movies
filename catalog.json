@@ -1,12 +1,209 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798720824,
+ "updated": 1798721238,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S584",
+   "title": "ធ្វើឆ្កួត៣ឆ្នាំ ដើម្បីឡើងគ្រងរាជ្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S584.jpg?v=1798330920",
+   "eps": 469,
+   "free_eps": 80,
+   "price": "$0.50",
+   "free_on": null,
+   "free_at": 4951930920,
+   "phase": "gold",
+   "blue_at": null,
+   "rel": 1798721238,
+   "upd": 1798352969,
+   "added": 1798721238,
+   "first": 1798331105,
+   "show": "S584",
+   "season": 0,
+   "views": 315,
+   "likes": 4,
+   "comments": 0,
+   "post": 220,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 33,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 21,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 25,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 22,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 21,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 21,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-160",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 9,
+     "eps": "161-180",
+     "min": 24,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 10,
+     "eps": "181-200",
+     "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 11,
+     "eps": "201-220",
+     "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 12,
+     "eps": "221-240",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 13,
+     "eps": "241-260",
+     "min": 24,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 14,
+     "eps": "261-280",
+     "min": 21,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 15,
+     "eps": "281-300",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 16,
+     "eps": "301-320",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 17,
+     "eps": "321-340",
+     "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 18,
+     "eps": "341-360",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 19,
+     "eps": "361-380",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 20,
+     "eps": "381-400",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 21,
+     "eps": "401-420",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 22,
+     "eps": "421-440",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 23,
+     "eps": "441-460",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 24,
+     "eps": "461-469",
+     "min": 11,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S594",
    "title": "មេទ័ពពិការភ្នែកការពារព្រះមហាក្សត្រី",
@@ -443,7 +640,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1735,
+   "views": 1738,
    "likes": 31,
    "comments": 0,
    "post": 229,
@@ -1157,7 +1354,7 @@
    "first": 1797612765,
    "show": "S563",
    "season": 3,
-   "views": 920,
+   "views": 921,
    "likes": 22,
    "comments": 0,
    "post": 205,
@@ -1216,203 +1413,6 @@
      "n": 8,
      "eps": "141-153",
      "min": 13,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
-  {
-   "code": "S584",
-   "title": "ធ្វើឆ្កួត៣ឆ្នាំ ដើម្បីឡើងគ្រងរាជ្យ",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S584.jpg?v=1798330920",
-   "eps": 469,
-   "free_eps": 80,
-   "price": "$0.50",
-   "free_on": null,
-   "free_at": 4951930920,
-   "phase": "gold",
-   "blue_at": null,
-   "rel": 1798352970,
-   "upd": 1798352969,
-   "added": 1798352970,
-   "first": 1798331105,
-   "show": "S584",
-   "season": 0,
-   "views": 315,
-   "likes": 4,
-   "comments": 0,
-   "post": 220,
-   "badge": null,
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 33,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 21,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 25,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 22,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 22,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 21,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 21,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 8,
-     "eps": "141-160",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 9,
-     "eps": "161-180",
-     "min": 24,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 10,
-     "eps": "181-200",
-     "min": 20,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 11,
-     "eps": "201-220",
-     "min": 20,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 12,
-     "eps": "221-240",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 13,
-     "eps": "241-260",
-     "min": 24,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 14,
-     "eps": "261-280",
-     "min": 21,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 15,
-     "eps": "281-300",
-     "min": 22,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 16,
-     "eps": "301-320",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 17,
-     "eps": "321-340",
-     "min": 20,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 18,
-     "eps": "341-360",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 19,
-     "eps": "361-380",
-     "min": 22,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 20,
-     "eps": "381-400",
-     "min": 22,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 21,
-     "eps": "401-420",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 22,
-     "eps": "421-440",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 23,
-     "eps": "441-460",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 24,
-     "eps": "461-469",
-     "min": 11,
      "locked": true,
      "ch": 0
     }
@@ -11025,7 +11025,7 @@
    "first": 1795797478,
    "show": "S43",
    "season": 5,
-   "views": 234,
+   "views": 235,
    "likes": 3,
    "comments": 0,
    "post": 173,
