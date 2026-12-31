@@ -1,12 +1,97 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798721238,
+ "updated": 1798721248,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S311",
+   "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រងក្រោមមេឃ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S311.jpg?v=1797612645",
+   "eps": 153,
+   "free_eps": 60,
+   "price": "$0.15",
+   "free_on": "01/01",
+   "free_at": 1798822245,
+   "phase": "blue",
+   "blue_at": 1798217445,
+   "rel": 1798822245,
+   "upd": 0,
+   "added": 1798721248,
+   "first": 1797612765,
+   "show": "S563",
+   "season": 3,
+   "views": 921,
+   "likes": 22,
+   "comments": 0,
+   "post": 205,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 24,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 26,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 22,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 26,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 19,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-153",
+     "min": 13,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S584",
    "title": "ធ្វើឆ្កួត៣ឆ្នាំ ដើម្បីឡើងគ្រងរាជ្យ",
@@ -1328,91 +1413,6 @@
      "n": 9,
      "eps": "161-165",
      "min": 5,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
-  {
-   "code": "S311",
-   "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រងក្រោមមេឃ",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S311.jpg?v=1797612645",
-   "eps": 153,
-   "free_eps": 60,
-   "price": "$0.15",
-   "free_on": "01/01",
-   "free_at": 1798822245,
-   "phase": "blue",
-   "blue_at": 1798217445,
-   "rel": 1798822245,
-   "upd": 0,
-   "added": 1798355480,
-   "first": 1797612765,
-   "show": "S563",
-   "season": 3,
-   "views": 921,
-   "likes": 22,
-   "comments": 0,
-   "post": 205,
-   "badge": null,
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 24,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 27,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 26,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 22,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 26,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 19,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 8,
-     "eps": "141-153",
-     "min": 13,
      "locked": true,
      "ch": 0
     }
