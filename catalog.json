@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798797906,
+ "updated": 1798798220,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -28,7 +28,7 @@
    "first": 1798788788,
    "show": "S518",
    "season": 5,
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "post": 198,
@@ -1157,7 +1157,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 2052,
+   "views": 2054,
    "likes": 36,
    "comments": 0,
    "post": 229,
@@ -4127,16 +4127,16 @@
    "title": "ឃ្លោកប្រឆាំងមេឃ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S565.jpg?v=1797588361",
    "eps": 144,
-   "free_eps": 60,
-   "price": "$0.15",
-   "free_on": "01/01",
-   "free_at": 1798797961,
-   "phase": "blue",
-   "blue_at": 1798193161,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798797961,
    "upd": 0,
    "added": 1797588361,
@@ -4146,7 +4146,7 @@
    "views": 224,
    "likes": 5,
    "comments": 0,
-   "post": 202,
+   "post": 235,
    "badge": null,
    "parts": [
     {
@@ -4174,35 +4174,35 @@
      "n": 4,
      "eps": "61-80",
      "min": 21,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 20,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 22,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 8,
      "eps": "141-144",
      "min": 4,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -9313,7 +9313,7 @@
    "first": 1796084531,
    "show": "S520",
    "season": 1,
-   "views": 255,
+   "views": 256,
    "likes": 11,
    "comments": 0,
    "post": 179,
@@ -14938,7 +14938,7 @@
    "first": 1795582524,
    "show": "S32",
    "season": 3,
-   "views": 297,
+   "views": 299,
    "likes": 3,
    "comments": 0,
    "post": 189,
