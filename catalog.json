@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798774029,
+ "updated": 1798774632,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -1914,11 +1914,11 @@
    "cat": "ancient",
    "poster": "posters/S222.jpg?v=0",
    "eps": 100,
-   "free_eps": 20,
-   "price": "$0.25",
+   "free_eps": 40,
+   "price": "$0.15",
    "free_on": "08/01",
    "free_at": 1799379324,
-   "phase": "red",
+   "phase": "blue",
    "blue_at": 1798774524,
    "rel": 1799379324,
    "upd": 0,
@@ -1943,7 +1943,7 @@
      "n": 2,
      "eps": "21-40",
      "min": 26,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
@@ -13443,7 +13443,7 @@
    "first": 1795629033,
    "show": "S13",
    "season": 2,
-   "views": 165,
+   "views": 166,
    "likes": 2,
    "comments": 2,
    "post": 75,
