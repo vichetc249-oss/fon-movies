@@ -8,94 +8,6 @@
  },
  "series": [
   {
-   "code": "S597",
-   "title": "អធិរាជពិតប្រាកដ",
-   "title_en": "",
-   "intro": "",
-   "tab": "new",
-   "cat": "ancient",
-   "poster": "posters/S597.jpg?v=1798788655",
-   "eps": 157,
-   "free_eps": 20,
-   "price": "$0.25",
-   "free_on": "15/01",
-   "free_at": 1799998255,
-   "phase": "red",
-   "blue_at": 1799393455,
-   "rel": 1799998255,
-   "upd": 0,
-   "added": 1798789512,
-   "first": 1798788788,
-   "show": "S518",
-   "season": 5,
-   "views": 34,
-   "likes": 0,
-   "comments": 0,
-   "post": 198,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
-   "parts": [
-    {
-     "n": 1,
-     "eps": "1-20",
-     "min": 27,
-     "locked": false,
-     "ch": 0
-    },
-    {
-     "n": 2,
-     "eps": "21-40",
-     "min": 25,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 3,
-     "eps": "41-60",
-     "min": 25,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 4,
-     "eps": "61-80",
-     "min": 25,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 5,
-     "eps": "81-100",
-     "min": 28,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 6,
-     "eps": "101-120",
-     "min": 27,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 7,
-     "eps": "121-140",
-     "min": 28,
-     "locked": true,
-     "ch": 0
-    },
-    {
-     "n": 8,
-     "eps": "141-157",
-     "min": 23,
-     "locked": true,
-     "ch": 0
-    }
-   ]
-  },
-  {
    "code": "S596",
    "title": "កៅ យ៉ាង៖ ល្បិចគ្មានគូប្រៀប!",
    "title_en": "",
@@ -112,7 +24,7 @@
    "blue_at": 1799390013,
    "rel": 1799994813,
    "upd": 1798827641,
-   "added": 1798786998,
+   "added": 1798827642,
    "first": 1798785342,
    "show": "S596",
    "season": 8,
@@ -262,6 +174,94 @@
      "n": 20,
      "eps": "381-400",
      "min": 25,
+     "locked": true,
+     "ch": 0
+    }
+   ]
+  },
+  {
+   "code": "S597",
+   "title": "អធិរាជពិតប្រាកដ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S597.jpg?v=1798788655",
+   "eps": 157,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "15/01",
+   "free_at": 1799998255,
+   "phase": "red",
+   "blue_at": 1799393455,
+   "rel": 1799998255,
+   "upd": 0,
+   "added": 1798789512,
+   "first": 1798788788,
+   "show": "S518",
+   "season": 5,
+   "views": 34,
+   "likes": 0,
+   "comments": 0,
+   "post": 198,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    },
+    {
+     "n": 2,
+     "eps": "21-40",
+     "min": 25,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 3,
+     "eps": "41-60",
+     "min": 25,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 4,
+     "eps": "61-80",
+     "min": 25,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 5,
+     "eps": "81-100",
+     "min": 28,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 27,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 28,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-157",
+     "min": 23,
      "locked": true,
      "ch": 0
     }
