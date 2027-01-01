@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798822205,
+ "updated": 1798822544,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -444,16 +444,16 @@
    "title": "រាជ្ជទាយាទជំនួសគ្រប់គ្រងក្រោមមេឃ",
    "title_en": "",
    "intro": "",
-   "tab": "new",
+   "tab": "ancient",
    "cat": "ancient",
    "poster": "posters/S311.jpg?v=1797612645",
    "eps": 153,
-   "free_eps": 60,
-   "price": "$0.15",
-   "free_on": "01/01",
-   "free_at": 1798822245,
-   "phase": "blue",
-   "blue_at": 1798217445,
+   "free_eps": null,
+   "price": null,
+   "free_on": null,
+   "free_at": null,
+   "phase": null,
+   "blue_at": null,
    "rel": 1798822245,
    "upd": 0,
    "added": 1798721248,
@@ -463,7 +463,7 @@
    "views": 922,
    "likes": 22,
    "comments": 0,
-   "post": 205,
+   "post": 236,
    "badge": null,
    "parts": [
     {
@@ -491,35 +491,35 @@
      "n": 4,
      "eps": "61-80",
      "min": 22,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 5,
      "eps": "81-100",
      "min": 26,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 6,
      "eps": "101-120",
      "min": 23,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 7,
      "eps": "121-140",
      "min": 19,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
      "n": 8,
      "eps": "141-153",
      "min": 13,
-     "locked": true,
+     "locked": false,
      "ch": 0
     }
    ]
@@ -1157,7 +1157,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 2140,
+   "views": 2141,
    "likes": 39,
    "comments": 0,
    "post": 229,
