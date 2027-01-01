@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798785235,
+ "updated": 1798785343,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S596",
+   "title": "កៅ យ៉ាង៖ ល្បិចគ្មានគូប្រៀប!",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S596.jpg?v=1798785213",
+   "eps": 300,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "15/01",
+   "free_at": 1799994813,
+   "phase": "red",
+   "blue_at": 1799390013,
+   "rel": 1799994813,
+   "upd": 0,
+   "added": 1798785213,
+   "first": 1798785342,
+   "show": "S596",
+   "season": 8,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S595",
    "title": "សន្តិភាពនិរន្តរ៍ ម្ចាស់ក្រុងវ័យក្មេង",
@@ -932,7 +971,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 1993,
+   "views": 1994,
    "likes": 35,
    "comments": 0,
    "post": 229,
