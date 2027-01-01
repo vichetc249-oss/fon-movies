@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798788655,
+ "updated": 1798788788,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S597",
+   "title": "អធិរាជពិតប្រាកដ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S597.jpg?v=1798788655",
+   "eps": 157,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "15/01",
+   "free_at": 1799998255,
+   "phase": "red",
+   "blue_at": 1799393455,
+   "rel": 1799998255,
+   "upd": 0,
+   "added": 1798788655,
+   "first": 1798788788,
+   "show": "S518",
+   "season": 5,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S596",
    "title": "កៅ យ៉ាង៖ ល្បិចគ្មានគូប្រៀប!",
@@ -6840,7 +6879,7 @@
    "first": 1796697244,
    "show": "S525",
    "season": 2,
-   "views": 568,
+   "views": 569,
    "likes": 9,
    "comments": 3,
    "post": 183,
