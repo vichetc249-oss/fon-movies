@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798789314,
+ "updated": 1798789423,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -76,6 +76,13 @@
      "n": 6,
      "eps": "101-120",
      "min": 27,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 7,
+     "eps": "121-140",
+     "min": 28,
      "locked": true,
      "ch": 0
     }
@@ -8753,7 +8760,7 @@
    "first": 1796169755,
    "show": "S43",
    "season": 6,
-   "views": 247,
+   "views": 248,
    "likes": 4,
    "comments": 0,
    "post": 173,
