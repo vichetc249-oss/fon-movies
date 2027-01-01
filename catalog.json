@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798826902,
+ "updated": 1798827051,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -103,15 +103,15 @@
    "tab": "new",
    "cat": "ancient",
    "poster": "posters/S596.jpg?v=1798785213",
-   "eps": 300,
-   "free_eps": 60,
+   "eps": 400,
+   "free_eps": 80,
    "price": "$0.25",
    "free_on": "15/01",
    "free_at": 1799994813,
    "phase": "red",
    "blue_at": 1799390013,
    "rel": 1799994813,
-   "upd": 0,
+   "upd": 1798827050,
    "added": 1798786998,
    "first": 1798785342,
    "show": "S596",
@@ -150,7 +150,7 @@
      "n": 4,
      "eps": "61-80",
      "min": 23,
-     "locked": true,
+     "locked": false,
      "ch": 0
     },
     {
@@ -227,6 +227,13 @@
      "n": 15,
      "eps": "281-300",
      "min": 28,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 16,
+     "eps": "301-320",
+     "min": 24,
      "locked": true,
      "ch": 0
     }
@@ -1157,7 +1164,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 2158,
+   "views": 2159,
    "likes": 39,
    "comments": 0,
    "post": 229,
@@ -2576,7 +2583,7 @@
    "first": 1798085509,
    "show": "S579",
    "season": 0,
-   "views": 65,
+   "views": 66,
    "likes": 0,
    "comments": 0,
    "post": 148,
@@ -3781,8 +3788,8 @@
    "first": 1797644112,
    "show": "S0",
    "season": 12,
-   "views": 2364,
-   "likes": 73,
+   "views": 2365,
+   "likes": 72,
    "comments": 0,
    "post": 200,
    "badge": null,
