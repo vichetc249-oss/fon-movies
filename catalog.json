@@ -1,12 +1,48 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798863727,
+ "updated": 1798863856,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S223",
+   "title": "ទ្វារអាថ៌កំបាំង ស្តេចឆ្លងសម័យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S223.jpg?v=1798863727",
+   "eps": 174,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "16/01",
+   "free_at": 1800073327,
+   "phase": "red",
+   "blue_at": 1799468527,
+   "rel": 1800073327,
+   "upd": 0,
+   "added": 1798863727,
+   "first": 1798863855,
+   "show": "S585",
+   "season": 2,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": null,
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 27,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S598",
    "title": "កាំបិតកាប់អុសផ្តាច់វិញ្ញាណ",
@@ -28,7 +64,7 @@
    "first": 1798852196,
    "show": "S576",
    "season": 3,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -1284,7 +1320,7 @@
    "first": 1798550743,
    "show": "S563",
    "season": 4,
-   "views": 2184,
+   "views": 2185,
    "likes": 40,
    "comments": 0,
    "post": 229,
