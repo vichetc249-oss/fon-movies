@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798878375,
+ "updated": 1798878397,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1799482214,
    "rel": 1800087014,
    "upd": 0,
-   "added": 1798877414,
+   "added": 1798878397,
    "first": 1798877577,
    "show": "S43",
    "season": 11,
@@ -80,6 +80,13 @@
      "n": 7,
      "eps": "121-140",
      "min": 23,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 8,
+     "eps": "141-143",
+     "min": 4,
      "locked": true,
      "ch": 0
     }
