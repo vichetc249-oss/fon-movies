@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798853034,
+ "updated": 1798853114,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -24,7 +24,7 @@
    "blue_at": 1799456844,
    "rel": 1800061644,
    "upd": 0,
-   "added": 1798852044,
+   "added": 1798853114,
    "first": 1798852196,
    "show": "S576",
    "season": 3,
@@ -90,6 +90,13 @@
      "n": 8,
      "eps": "141-160",
      "min": 20,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 9,
+     "eps": "161-174",
+     "min": 13,
      "locked": true,
      "ch": 0
     }
