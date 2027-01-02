@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798912887,
+ "updated": 1798913063,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S315",
+   "title": "លាក់ខ្លួនដប់ឆ្នាំ ដើម្បីថ្ងៃនេះ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S315.jpg?v=1798912887",
+   "eps": 100,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "17/01",
+   "free_at": 1800122487,
+   "phase": "red",
+   "blue_at": 1799517687,
+   "rel": 1800122487,
+   "upd": 0,
+   "added": 1798912887,
+   "first": 1798913063,
+   "show": "S572",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 26,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S599",
    "title": "ឃ្លោកប្រឆាំងមេឃ",
@@ -28,7 +67,7 @@
    "first": 1798897615,
    "show": "S64",
    "season": 8,
-   "views": 54,
+   "views": 55,
    "likes": 2,
    "comments": 0,
    "post": 239,
@@ -293,7 +332,7 @@
    "first": 1798852196,
    "show": "S576",
    "season": 3,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "post": 109,
@@ -652,10 +691,7 @@
    "likes": 3,
    "comments": 0,
    "post": 233,
-   "badge": {
-    "c": "red",
-    "t": "ថ្មី!"
-   },
+   "badge": null,
    "parts": [
     {
      "n": 1,
@@ -2534,7 +2570,7 @@
    "first": 1798169904,
    "show": "S572",
    "season": 2,
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "post": 214,
@@ -15101,7 +15137,7 @@
    "first": 1795586190,
    "show": "S32",
    "season": 4,
-   "views": 245,
+   "views": 246,
    "likes": 3,
    "comments": 0,
    "post": 189,
@@ -15321,7 +15357,7 @@
    "first": 1795582524,
    "show": "S32",
    "season": 3,
-   "views": 308,
+   "views": 310,
    "likes": 3,
    "comments": 0,
    "post": 189,
