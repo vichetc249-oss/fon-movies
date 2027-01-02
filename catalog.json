@@ -1,6 +1,6 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798878118,
+ "updated": 1798878258,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
@@ -66,6 +66,13 @@
      "n": 5,
      "eps": "81-100",
      "min": 26,
+     "locked": true,
+     "ch": 0
+    },
+    {
+     "n": 6,
+     "eps": "101-120",
+     "min": 27,
      "locked": true,
      "ch": 0
     }
@@ -279,7 +286,7 @@
    "first": 1798785342,
    "show": "S596",
    "season": 8,
-   "views": 152,
+   "views": 153,
    "likes": 2,
    "comments": 0,
    "post": 102,
