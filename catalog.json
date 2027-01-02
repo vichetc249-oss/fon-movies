@@ -1,12 +1,51 @@
 {
  "bot": "vipmoviekh_bot",
- "updated": 1798914379,
+ "updated": 1798914382,
  "tabs": {
   "ancient": "រឿងបុរាណ",
   "modern": "រឿងសម័យ",
   "new": "រឿងថ្មី"
  },
  "series": [
+  {
+   "code": "S316",
+   "title": "ឆ្នាំងទេពប្រមូលទ្រព្យ",
+   "title_en": "",
+   "intro": "",
+   "tab": "new",
+   "cat": "ancient",
+   "poster": "posters/S316.jpg?v=1798914246",
+   "eps": 135,
+   "free_eps": 20,
+   "price": "$0.25",
+   "free_on": "17/01",
+   "free_at": 1800123846,
+   "phase": "red",
+   "blue_at": 1799519046,
+   "rel": 1800123846,
+   "upd": 0,
+   "added": 1798914246,
+   "first": 1798914381,
+   "show": "S116",
+   "season": 3,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "post": 0,
+   "badge": {
+    "c": "red",
+    "t": "ថ្មី!"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "eps": "1-20",
+     "min": 23,
+     "locked": false,
+     "ch": 0
+    }
+   ]
+  },
   {
    "code": "S315",
    "title": "លាក់ខ្លួនដប់ឆ្នាំ ដើម្បីថ្ងៃនេះ",
